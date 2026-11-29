@@ -1,155 +1,167 @@
 {
-  "date": "2026-11-28",
-  "built_at": "2026-11-28T12:45:50+00:00",
-  "daily_at": "2026-11-28T12:45:50+00:00",
+  "date": "2026-11-29",
+  "built_at": "2026-11-29T13:02:16+00:00",
+  "daily_at": "2026-11-29T13:02:16+00:00",
   "ideas": [
     {
-      "trend": "RAG Explained Simply: How AI Reads a 700-Page Book to Answer Your Question",
+      "trend": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "where": "tech",
       "pool": "tech",
-      "context": "The Problem: A 700-Page Book and One Exam Question Imagine you are a student. Your...",
-      "template_id": "100777631",
-      "template": "Is This A Pigeon",
-      "maker": "https://imgflip.com/memegenerator/100777631",
+      "context": "Hacker News",
+      "template_id": "87743020",
+      "template": "Two Buttons",
+      "maker": "https://imgflip.com/memegenerator/87743020",
       "boxes": [
-        "Devs explaining RAG",
-        "CTRL + F",
-        "Is this advanced AI?"
+        "Change prompt tone",
+        "Actually read the code",
+        "Me trying to fix a bug"
       ],
-      "caption": "Semantic search is just glorified text search with extra steps.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "RAG essentially searches through text chunks before giving context to a language model.",
+      "caption": "Anything to avoid debugging\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Two buttons format highlights the developer's desperate preference for prompt engineering over actual debugging.",
       "score": 9.0,
-      "editor": "Spot-on dev humor mocking AI buzzwords; format applied accurately.",
+      "editor": "Spot-on modern developer struggle between tweaking prompts and doing real debugging.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+      "trend": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
       "where": "tech",
       "pool": "tech",
-      "context": "Hacker News",
-      "template_id": "247113703",
-      "template": "A train hitting a school bus",
-      "maker": "https://imgflip.com/memegenerator/247113703",
+      "context": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them) I keep a...",
+      "template_id": "131940431",
+      "template": "Gru's Plan",
+      "maker": "https://imgflip.com/memegenerator/131940431",
       "boxes": [
-        "Closing Chrome",
-        "My production K8s cluster"
+        "Write strict rules for my agent",
+        "It follows them all perfectly",
+        "It invents new rules to break",
+        "It invents new rules to break"
       ],
-      "caption": "Tabernetes is great until someone hits Ctrl+Q.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Tabernetes hosts Kubernetes nodes inside browser tabs, meaning closing Chrome nukes your whole cluster.",
+      "caption": "The prompt engineering cycle never ends\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Gru's plan format captures the endless loop of trying to get AI agents to behave.",
       "score": 8.0,
-      "editor": "Hilarious concept; format is executed perfectly and closing Chrome destroying prod K8s hits instantly.",
+      "editor": "Gru format executed cleanly; unexpected twist about agents inventing rules to break.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "where": "tech",
-      "pool": "tech",
-      "context": "Hacker News",
-      "template_id": "178591752",
-      "template": "Tuxedo Winnie The Pooh",
-      "maker": "https://imgflip.com/memegenerator/178591752",
+      "trend": "anna faris",
+      "where": "US",
+      "pool": "current",
+      "context": "Happy 50th Birthday, Anna Faris! See the Actress’s Rare Photos with Son Jack Pratt",
+      "template_id": "247375501",
+      "template": "Buff Doge vs. Cheems",
+      "maker": "https://imgflip.com/memegenerator/247375501",
       "boxes": [
-        "Running Linux in Docker",
-        "Compiling the kernel into WebAssembly"
+        "Legacy codebase",
+        "Written in pure C by a genius who left",
+        "Current codebase",
+        "Three microservices just to check if user exists"
       ],
-      "caption": "Because containerization just was not overengineered enough.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Unkernel compiles an entire Linux kernel to WebAssembly for browser/WASM environments.",
-      "score": 7.0,
-      "editor": "Great use of Tuxedo Pooh to mock extreme overengineering in WebAssembly.",
+      "caption": "Progress is a funny thing.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Contrasts the lean efficiency of older systems with the bloat of modern app architecture.",
+      "score": 8.0,
+      "editor": "Great comparison of legendary fast legacy code versus modern microservice bloat.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "betis vs rayo",
+      "title": "jeremie frimpong",
       "where": "IN"
     },
     {
-      "title": "shadab khan",
+      "title": "amrinder singh",
       "where": "IN"
     },
     {
-      "title": "cat admit card",
+      "title": "parineeti chopra",
       "where": "IN"
     },
     {
-      "title": "lincoln city vs wolves",
+      "title": "gate",
       "where": "IN"
     },
     {
-      "title": "syed modi international",
+      "title": "valencia vs osasuna",
       "where": "IN"
     },
     {
-      "title": "real betis - rayo vallecano",
+      "title": "rohit pawar",
+      "where": "IN"
+    },
+    {
+      "title": "aibe 22 answer key",
+      "where": "IN"
+    },
+    {
+      "title": "prince william news",
       "where": "US"
     },
     {
-      "title": "jerry jones brian schottenheimer cowboys",
+      "title": "atlanta braves",
       "where": "US"
     },
     {
-      "title": "usaid",
+      "title": "valencia c. f. - osasuna",
       "where": "US"
     },
     {
-      "title": "delcy rodríguez",
+      "title": "anna faris",
       "where": "US"
     },
     {
-      "title": "epicentro",
+      "title": "democrats h-1b visa debate",
       "where": "US"
     },
     {
-      "title": "mega millions",
+      "title": "j j mccarthy",
       "where": "US"
     },
     {
-      "title": "candice swanepoel",
+      "title": "jurickson profar",
       "where": "US"
     },
     {
-      "title": "What If Every AI Model Was a Pokémon? I Built It.",
+      "title": "gasoline",
+      "where": "US"
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
       "where": "tech"
     },
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
       "where": "tech"
     },
     {
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "where": "tech"
     },
     {
-      "title": "GPT 6.2 Astra solves a historical mystery",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "where": "tech"
     },
     {
-      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
+      "title": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
       "where": "tech"
     },
     {
-      "title": "Build an n8n AI Agent with GMI Cloud's community node",
+      "title": "I gave Claude Code a poisoned setup guide. What stopped it, and what would not have",
       "where": "tech"
     },
     {
-      "title": "RAG Explained Simply: How AI Reads a 700-Page Book to Answer Your Question",
-      "where": "tech"
-    },
-    {
-      "title": "\"What's Claude's fursona?\" and other questions",
+      "title": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
       "where": "tech"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 6/10 (Relatable comparison, though div centering jokes are a bit cliché.): I Bet He's Thinking About Other Women, I bet he's thinking about other women / AI solving ancient mysteries while I str",
-    "editor 7/10 (Solid use of format reflecting the current fatigue of rapid AI model releases.): Distracted Boyfriend, A new AI model variant / Me / The model I fine-tuned yesterday",
-    "editor 3/10 (Misuses the two buttons format for a forced pun on a trending search term.): Two Buttons, Studying for CAT exam / Typing cat in terminal / Dev seeing CAT trending",
-    "editor 4/10 (Generic lottery joke that just tags 'Dev' on without a real developer hook.): Left Exit 12 Off Ramp, Index funds / Buying Mega Millions / Dev after 1st paycheck",
-    "editor 2/10 (Requires reading the caption to make any sense at all; the meme image itself fails without context.): Always Has Been, Wait, Betis vs Rayo is just a match? / Always has been"
+    "editor 7/10 (Funny and relatable use of Drake format for AI agent resource waste.): Drake Hotline Bling, Using a regular API call / Burning 4x quota on a custom agent",
+    "editor 8/10 (Instantly recognizable joke about AI bug sabotage; format used perfectly.): Always Has Been, Wait, the AI was sabotaging us on purpose? / Always has been",
+    "editor 7/10 (Good usage of Doge format contrasting old clean code with modern over-engineered AI Rust.): Buff Doge vs. Cheems, Senior dev in 2010 / Wrote clean, readable, maintainable C++ / Me today / Using ",
+    "editor 6/10 (Relatable trope about avoiding docs, though a bit familiar.): Drake Hotline Bling, Reading the official documentation / Watching a 60-day YouTube crash course",
+    "editor 4/10 (Roll Safe format logic is clunky and doesn't quite make sense.): Roll Safe Think About It, Build takes 45 minutes / If you never close your IDE and lock your laptop"
   ]
 }

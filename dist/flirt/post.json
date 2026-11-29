@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "cascade-delete",
-  "term": "ON DELETE CASCADE",
-  "headline": "You left, and everything we built vanished in an ON DELETE CASCADE.",
-  "caption": "You left, and everything we built vanished in an ON DELETE CASCADE.\n\n—\nON DELETE CASCADE: deleting the parent row deletes every child row that referenced it.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
-  "date": "2026-11-28",
-  "built_at": "2026-11-28T12:45:05+00:00",
+  "concept": "keep-alive",
+  "term": "KEEP-ALIVE",
+  "headline": "You text me 'hey' every few days just to hold the connection open. That's not love, that's a KEEP-ALIVE.",
+  "caption": "You text me 'hey' every few days just to hold the connection open. That's not love, that's a KEEP-ALIVE.\n\n—\nKEEP-ALIVE: holds a connection open between requests instead of starting over each time.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "date": "2026-11-29",
+  "built_at": "2026-11-29T12:58:49+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true

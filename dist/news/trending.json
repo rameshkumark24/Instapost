@@ -1,10 +1,35 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "stories": [
     {
-      "title": "What If Every AI Model Was a Pokémon? I Built It.",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
       "publication": "DEV",
-      "summary": "Every week, there's a new AI model. GPT, Claude, Gemini, DeepSeek... and then comes Pro, Flash,..."
+      "summary": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them) I keep a..."
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "publication": "TechCrunch",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
+      "publication": "Lobsters",
+      "summary": ""
+    },
+    {
+      "title": "I gave Claude Code a poisoned setup guide. What stopped it, and what would not have",
+      "publication": "DEV",
+      "summary": "On 26 November The Hacker News posted about research from AIR: AI coding agents can pick up malicious..."
     },
     {
       "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
@@ -12,34 +37,9 @@
       "summary": ""
     },
     {
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "GPT 6.2 Astra solves a historical mystery",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
+      "title": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
       "publication": "DEV",
-      "summary": "Why we don't code by majority vote, opening our 375-ticket empirical ledger (including what broke), Barry Boehm's $1 : $500 : $25,000 token defect curve, the 4-Layer Verification Stack that lets you…"
-    },
-    {
-      "title": "Build an n8n AI Agent with GMI Cloud's community node",
-      "publication": "DEV",
-      "summary": "I wanted an n8n AI Agent that talks to GMI Cloud without me pasting a custom OpenAI base URL into the..."
-    },
-    {
-      "title": "RAG Explained Simply: How AI Reads a 700-Page Book to Answer Your Question",
-      "publication": "DEV",
-      "summary": "The Problem: A 700-Page Book and One Exam Question Imagine you are a student. Your..."
-    },
-    {
-      "title": "\"What's Claude's fursona?\" and other questions",
-      "publication": "Hacker News",
-      "summary": ""
+      "summary": "Ollama speaks Anthropic's Messages API since v0.14. Pull a coding model, map every model tier, fix the context window, test it in a throwaway worktree."
     }
   ]
 }

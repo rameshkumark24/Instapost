@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-10-30",
-    "trend": "A trojanized Claude Code extension plants an SSH backdoor: the 7-point audit for your machine",
-    "template_id": "181913649"
-  },
-  {
-    "date": "2026-10-30",
-    "trend": "Wikipedia’s operator says a bad AI copyright ruling could threaten the open web",
-    "template_id": "112126428"
-  },
-  {
-    "date": "2026-10-30",
-    "trend": "sensex index",
-    "template_id": "188390779"
-  },
-  {
     "date": "2026-10-31",
     "trend": "Rewrite Everything in Java: Not Rust",
     "template_id": "178591752"
@@ -463,5 +448,20 @@
     "date": "2026-11-28",
     "trend": "Unkernel: Real Linux kernel, compiled to WebAssembly",
     "template_id": "178591752"
+  },
+  {
+    "date": "2026-11-29",
+    "trend": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "template_id": "87743020"
+  },
+  {
+    "date": "2026-11-29",
+    "trend": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+    "template_id": "131940431"
+  },
+  {
+    "date": "2026-11-29",
+    "trend": "anna faris",
+    "template_id": "247375501"
   }
 ]
