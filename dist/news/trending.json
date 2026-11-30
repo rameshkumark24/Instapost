@@ -1,45 +1,45 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "stories": [
     {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
       "publication": "Hacker News",
       "summary": ""
     },
     {
-      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
-      "publication": "DEV",
-      "summary": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them) I keep a..."
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "publication": "Hacker News",
+      "summary": ""
     },
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "How a Language Made Me Cry Before I Even Started Learning It",
+      "publication": "DEV",
+      "summary": "I've never worked with C, C++, or Rust before. My programming experience has mostly been around..."
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
       "publication": "TechCrunch",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered…"
     },
     {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
-      "publication": "Lobsters",
-      "summary": ""
-    },
-    {
-      "title": "I gave Claude Code a poisoned setup guide. What stopped it, and what would not have",
+      "title": "LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?",
       "publication": "DEV",
-      "summary": "On 26 November The Hacker News posted about research from AIR: AI coding agents can pick up malicious..."
+      "summary": "LiteLLM Rust has entered the AI gateway conversation with some ambitious performance claims. But if..."
     },
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "publication": "Hacker News",
-      "summary": ""
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "publication": "The Verge",
+      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace."
     },
     {
-      "title": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
+      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
       "publication": "DEV",
-      "summary": "Ollama speaks Anthropic's Messages API since v0.14. Pull a coding model, map every model tier, fix the context window, test it in a throwaway worktree."
+      "summary": "There's a lot of talk about how AI is changing the job market and how coding agents can now do things..."
     }
   ]
 }

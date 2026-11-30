@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "trend": "Rewrite Everything in Java: Not Rust",
-    "template_id": "178591752"
-  },
-  {
-    "date": "2026-10-31",
-    "trend": "Claude Code VS Code extension with backdoor released on Cursor marketplace",
-    "template_id": "247113703"
-  },
-  {
-    "date": "2026-10-31",
-    "trend": "mcdonalds pokemon happy meals",
-    "template_id": "110163934"
-  },
-  {
     "date": "2026-11-01",
     "trend": "Anthropic takes steps to block Claude from reverse-engineering video games",
     "template_id": "148909805"
@@ -463,5 +448,20 @@
     "date": "2026-11-29",
     "trend": "anna faris",
     "template_id": "247375501"
+  },
+  {
+    "date": "2026-11-30",
+    "trend": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "template_id": "135256802"
+  },
+  {
+    "date": "2026-11-30",
+    "trend": "People report Claude sabotages any ML-related projects/tasks",
+    "template_id": "188390779"
+  },
+  {
+    "date": "2026-11-30",
+    "trend": "dunkin donuts free coffee",
+    "template_id": "99683372"
   }
 ]

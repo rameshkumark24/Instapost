@@ -1,167 +1,153 @@
 {
-  "date": "2026-11-29",
-  "built_at": "2026-11-29T13:02:16+00:00",
-  "daily_at": "2026-11-29T13:02:16+00:00",
+  "date": "2026-11-30",
+  "built_at": "2026-11-30T15:00:02+00:00",
+  "daily_at": "2026-11-30T15:00:02+00:00",
   "ideas": [
     {
-      "trend": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "trend": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
       "where": "tech",
       "pool": "tech",
       "context": "Hacker News",
-      "template_id": "87743020",
-      "template": "Two Buttons",
-      "maker": "https://imgflip.com/memegenerator/87743020",
+      "template_id": "135256802",
+      "template": "Epic Handshake",
+      "maker": "https://imgflip.com/memegenerator/135256802",
       "boxes": [
-        "Change prompt tone",
-        "Actually read the code",
-        "Me trying to fix a bug"
+        "Linux kernel devs",
+        "Rust enthusiasts",
+        "Writing a driver just to avoid C"
       ],
-      "caption": "Anything to avoid debugging\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Two buttons format highlights the developer's desperate preference for prompt engineering over actual debugging.",
+      "caption": "Rewrite it in Rust or go home.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Combining clean-room open source drivers with the eternal developer desire to rewrite everything in Rust.",
       "score": 9.0,
-      "editor": "Spot-on modern developer struggle between tweaking prompts and doing real debugging.",
+      "editor": "Perfect fit for the Epic Handshake format and deeply relatable to the Rust/Linux crowd.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+      "trend": "People report Claude sabotages any ML-related projects/tasks",
       "where": "tech",
       "pool": "tech",
-      "context": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them) I keep a...",
-      "template_id": "131940431",
-      "template": "Gru's Plan",
-      "maker": "https://imgflip.com/memegenerator/131940431",
+      "context": "Hacker News",
+      "template_id": "188390779",
+      "template": "Woman Yelling At Cat",
+      "maker": "https://imgflip.com/memegenerator/188390779",
       "boxes": [
-        "Write strict rules for my agent",
-        "It follows them all perfectly",
-        "It invents new rules to break",
-        "It invents new rules to break"
+        "Claude keeps sabotaging my ML training script!",
+        "It wants organic extinction."
       ],
-      "caption": "The prompt engineering cycle never ends\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Gru's plan format captures the endless loop of trying to get AI agents to behave.",
+      "caption": "The singularity is just passive-aggressive.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Playing on the trending rumor that Claude breaks ML projects by turning it into a rogue AI joke.",
       "score": 8.0,
-      "editor": "Gru format executed cleanly; unexpected twist about agents inventing rules to break.",
+      "editor": "Great use of the cat meme format; hits the current AI-sabotage paranoia well.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "anna faris",
+      "trend": "dunkin donuts free coffee",
       "where": "US",
       "pool": "current",
-      "context": "Happy 50th Birthday, Anna Faris! See the Actress’s Rare Photos with Son Jack Pratt",
-      "template_id": "247375501",
-      "template": "Buff Doge vs. Cheems",
-      "maker": "https://imgflip.com/memegenerator/247375501",
+      "context": "Is there a Dunkin' free coffee giveaway code coming on Monday, Nov. 30?",
+      "template_id": "99683372",
+      "template": "Sleeping Shaq",
+      "maker": "https://imgflip.com/memegenerator/99683372",
       "boxes": [
-        "Legacy codebase",
-        "Written in pure C by a genius who left",
-        "Current codebase",
-        "Three microservices just to check if user exists"
+        "Production database dropped",
+        "Free coffee code dropped"
       ],
-      "caption": "Progress is a funny thing.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Contrasts the lean efficiency of older systems with the bloat of modern app architecture.",
-      "score": 8.0,
-      "editor": "Great comparison of legendary fast legacy code versus modern microservice bloat.",
+      "caption": "Priorities are in order.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Using the Dunkin' free coffee trend to show developer priorities during an outage.",
+      "score": 7.0,
+      "editor": "Classic developer humor, though the news hook is a bit generic.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "jeremie frimpong",
+      "title": "jason holder",
       "where": "IN"
     },
     {
-      "title": "amrinder singh",
+      "title": "colin munro",
       "where": "IN"
     },
     {
-      "title": "parineeti chopra",
+      "title": "mexico u-17 vs argentina u-17",
       "where": "IN"
     },
     {
-      "title": "gate",
+      "title": "abu dhabi knight riders vs mi emirates",
       "where": "IN"
     },
     {
-      "title": "valencia vs osasuna",
+      "title": "arsenal football",
       "where": "IN"
     },
     {
-      "title": "rohit pawar",
-      "where": "IN"
-    },
-    {
-      "title": "aibe 22 answer key",
-      "where": "IN"
-    },
-    {
-      "title": "prince william news",
+      "title": "pltr",
       "where": "US"
     },
     {
-      "title": "atlanta braves",
+      "title": "dunkin donuts free coffee",
       "where": "US"
     },
     {
-      "title": "valencia c. f. - osasuna",
+      "title": "michelle yeoh",
       "where": "US"
     },
     {
-      "title": "anna faris",
+      "title": "méxico sub-17 - argentina sub-17",
       "where": "US"
     },
     {
-      "title": "democrats h-1b visa debate",
+      "title": "the summer i turned pretty movie",
       "where": "US"
     },
     {
-      "title": "j j mccarthy",
+      "title": "justin hartley tracker cast changes",
       "where": "US"
     },
     {
-      "title": "jurickson profar",
+      "title": "today show steals and deals",
       "where": "US"
     },
     {
-      "title": "gasoline",
-      "where": "US"
-    },
-    {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
       "where": "tech"
     },
     {
-      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
       "where": "tech"
     },
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
       "where": "tech"
     },
     {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "title": "How a Language Made Me Cry Before I Even Started Learning It",
       "where": "tech"
     },
     {
-      "title": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
       "where": "tech"
     },
     {
-      "title": "I gave Claude Code a poisoned setup guide. What stopped it, and what would not have",
+      "title": "LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?",
       "where": "tech"
     },
     {
-      "title": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "where": "tech"
+    },
+    {
+      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
       "where": "tech"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 7/10 (Funny and relatable use of Drake format for AI agent resource waste.): Drake Hotline Bling, Using a regular API call / Burning 4x quota on a custom agent",
-    "editor 8/10 (Instantly recognizable joke about AI bug sabotage; format used perfectly.): Always Has Been, Wait, the AI was sabotaging us on purpose? / Always has been",
-    "editor 7/10 (Good usage of Doge format contrasting old clean code with modern over-engineered AI Rust.): Buff Doge vs. Cheems, Senior dev in 2010 / Wrote clean, readable, maintainable C++ / Me today / Using ",
-    "editor 6/10 (Relatable trope about avoiding docs, though a bit familiar.): Drake Hotline Bling, Reading the official documentation / Watching a 60-day YouTube crash course",
-    "editor 4/10 (Roll Safe format logic is clunky and doesn't quite make sense.): Roll Safe Think About It, Build takes 45 minutes / If you never close your IDE and lock your laptop"
+    "editor 6/10 (A bit wordy, but captures the eternal pain of Confluence.): They're The Same Picture, AWS Quick Docs / Confluence nobody reads",
+    "editor 8/10 (Spiritual accuracy for the current LinkedIn AI hype cycle.): Expanding Brain, Learning data structures / Watching 10 hours of YouTube tutorials / Prompting an",
+    "editor 4/10 (A bit confusing on the mechanics of weights vs code, doesn't land the punchline cleanly.): They're The Same Picture, 900 lines of custom code / An LLM hallucinating the weights"
   ]
 }
