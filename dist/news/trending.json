@@ -1,45 +1,45 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "stories": [
     {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "How a Language Made Me Cry Before I Even Started Learning It",
-      "publication": "DEV",
-      "summary": "I've never worked with C, C++, or Rust before. My programming experience has mostly been around..."
-    },
-    {
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
       "publication": "TechCrunch",
-      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered…"
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt…"
     },
     {
-      "title": "LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
       "publication": "DEV",
-      "summary": "LiteLLM Rust has entered the AI gateway conversation with some ambitious performance claims. But if..."
+      "summary": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs."
     },
     {
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "publication": "The Verge",
-      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace."
-    },
-    {
-      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
+      "title": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
       "publication": "DEV",
-      "summary": "There's a lot of talk about how AI is changing the job market and how coding agents can now do things..."
+      "summary": "3,500 supplier emails a week, 800 order acknowledgements checked line by line against an on-prem ERP. The LLMs were slow, expensive, and couldn't say when they were unsure."
+    },
+    {
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "publication": "Hacker News",
+      "summary": ""
     }
   ]
 }

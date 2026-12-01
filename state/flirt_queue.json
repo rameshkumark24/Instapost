@@ -1059,8 +1059,9 @@
    "REVERT"
   ],
   "score": 9.0,
-  "status": "pending",
-  "drafted_at": "2026-11-20T12:39:58+00:00"
+  "status": "sent",
+  "drafted_at": "2026-11-20T12:39:58+00:00",
+  "sent_at": "2026-12-01T22:17:26+00:00"
  },
  {
   "concept": "zombie-process",

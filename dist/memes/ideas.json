@@ -1,153 +1,171 @@
 {
-  "date": "2026-11-30",
-  "built_at": "2026-11-30T15:00:02+00:00",
-  "daily_at": "2026-11-30T15:00:02+00:00",
+  "date": "2026-12-02",
+  "built_at": "2026-12-01T22:20:27+00:00",
+  "daily_at": "2026-12-01T22:20:27+00:00",
   "ideas": [
     {
-      "trend": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "trend": "Ty 1.0: Fast Python type checker and language server",
       "where": "tech",
       "pool": "tech",
       "context": "Hacker News",
-      "template_id": "135256802",
-      "template": "Epic Handshake",
-      "maker": "https://imgflip.com/memegenerator/135256802",
+      "template_id": "110163934",
+      "template": "I Bet He's Thinking About Other Women",
+      "maker": "https://imgflip.com/memegenerator/110163934",
       "boxes": [
-        "Linux kernel devs",
-        "Rust enthusiasts",
-        "Writing a driver just to avoid C"
+        "I bet he's thinking about other women",
+        "Is Ty 1.0 actually faster than my current setup?"
       ],
-      "caption": "Rewrite it in Rust or go home.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Combining clean-room open source drivers with the eternal developer desire to rewrite everything in Rust.",
-      "score": 9.0,
-      "editor": "Perfect fit for the Epic Handshake format and deeply relatable to the Rust/Linux crowd.",
+      "caption": "Type checkers rule the world.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Python developers obsessing over a new type checker release.",
+      "score": 7.0,
+      "editor": "Format used correctly; every dev has lost sleep comparing obscure tool benchmarks.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "People report Claude sabotages any ML-related projects/tasks",
+      "trend": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
       "where": "tech",
       "pool": "tech",
-      "context": "Hacker News",
-      "template_id": "188390779",
-      "template": "Woman Yelling At Cat",
-      "maker": "https://imgflip.com/memegenerator/188390779",
+      "context": "3,500 supplier emails a week, 800 order acknowledgements checked line by line against an on-prem ERP. The LLMs were slow, expensive, and couldn't say when they were unsure.",
+      "template_id": "178591752",
+      "template": "Tuxedo Winnie The Pooh",
+      "maker": "https://imgflip.com/memegenerator/178591752",
       "boxes": [
-        "Claude keeps sabotaging my ML training script!",
-        "It wants organic extinction."
+        "Replacing LLMs with an if statement",
+        "Making the workflow 100x cheaper and faster"
       ],
-      "caption": "The singularity is just passive-aggressive.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Playing on the trending rumor that Claude breaks ML projects by turning it into a rogue AI joke.",
-      "score": 8.0,
-      "editor": "Great use of the cat meme format; hits the current AI-sabotage paranoia well.",
+      "caption": "Turns out basic logic is the real AI breakthrough.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Jokes on teams spending thousands on LLM calls when a simple conditional check was faster and free.",
+      "score": 6.0,
+      "editor": "Funny dev sentiment about LLMs vs if-statements, but Tuxedo Pooh requires sophisticated rephrasing of the same idea, not",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "dunkin donuts free coffee",
+      "trend": "2011 nba finals",
       "where": "US",
       "pool": "current",
-      "context": "Is there a Dunkin' free coffee giveaway code coming on Monday, Nov. 30?",
-      "template_id": "99683372",
-      "template": "Sleeping Shaq",
-      "maker": "https://imgflip.com/memegenerator/99683372",
+      "context": "LeBron James admits he ‘wasn’t ready’ for 2011 NBA Finals: ‘I was happy to be there’ - The Athletic",
+      "template_id": "322841258",
+      "template": "Anakin Padme 4 Panel",
+      "maker": "https://imgflip.com/memegenerator/322841258",
       "boxes": [
-        "Production database dropped",
-        "Free coffee code dropped"
+        "You're taking over the prod deploy",
+        "You know the codebase, right?",
+        "You know the codebase, right?"
       ],
-      "caption": "Priorities are in order.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Using the Dunkin' free coffee trend to show developer priorities during an outage.",
-      "score": 7.0,
-      "editor": "Classic developer humor, though the news hook is a bit generic.",
+      "caption": "I was not ready.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Adapts LeBron's 2011 Finals quote about not being ready to the terrifying feeling of leading a major production deploy unexpectedly.",
+      "score": 9.0,
+      "editor": "Perfect format execution, instantly recognizable horror of taking over a prod deploy without domain context.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "jason holder",
+      "title": "chess",
       "where": "IN"
     },
     {
-      "title": "colin munro",
+      "title": "numancia vs athletic",
       "where": "IN"
     },
     {
-      "title": "mexico u-17 vs argentina u-17",
+      "title": "cambridge united vs leicester city",
       "where": "IN"
     },
     {
-      "title": "abu dhabi knight riders vs mi emirates",
+      "title": "yogi babu",
       "where": "IN"
     },
     {
-      "title": "arsenal football",
+      "title": "street fighter movie",
       "where": "IN"
     },
     {
-      "title": "pltr",
+      "title": "sony playstation",
+      "where": "IN"
+    },
+    {
+      "title": "noah codjo-evora",
+      "where": "IN"
+    },
+    {
+      "title": "inter vs genoa",
+      "where": "IN"
+    },
+    {
+      "title": "jason pinnock",
       "where": "US"
     },
     {
-      "title": "dunkin donuts free coffee",
+      "title": "boston college basketball",
       "where": "US"
     },
     {
-      "title": "michelle yeoh",
+      "title": "2011 nba finals",
       "where": "US"
     },
     {
-      "title": "méxico sub-17 - argentina sub-17",
+      "title": "bobby wagner",
       "where": "US"
     },
     {
-      "title": "the summer i turned pretty movie",
+      "title": "jonathan roumie",
       "where": "US"
     },
     {
-      "title": "justin hartley tracker cast changes",
+      "title": "john wayne airport name change",
       "where": "US"
     },
     {
-      "title": "today show steals and deals",
+      "title": "yoan moncada",
       "where": "US"
     },
     {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "title": "kiyomi mcmiller",
+      "where": "US"
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
       "where": "tech"
     },
     {
-      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
       "where": "tech"
     },
     {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "title": "Amazon releases its first open-weight model, Ergo",
       "where": "tech"
     },
     {
-      "title": "How a Language Made Me Cry Before I Even Started Learning It",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "where": "tech"
     },
     {
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
       "where": "tech"
     },
     {
-      "title": "LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?",
+      "title": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
       "where": "tech"
     },
     {
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "title": "Anthropic suspended us in the busiest week of the year",
       "where": "tech"
     },
     {
-      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
+      "title": "Ty 1.0: Fast Python type checker and language server",
       "where": "tech"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 6/10 (A bit wordy, but captures the eternal pain of Confluence.): They're The Same Picture, AWS Quick Docs / Confluence nobody reads",
-    "editor 8/10 (Spiritual accuracy for the current LinkedIn AI hype cycle.): Expanding Brain, Learning data structures / Watching 10 hours of YouTube tutorials / Prompting an",
-    "editor 4/10 (A bit confusing on the mechanics of weights vs code, doesn't land the punchline cleanly.): They're The Same Picture, 900 lines of custom code / An LLM hallucinating the weights"
+    "editor 4/10 (Drake format is backwards or confusing—picking the shorter 5-minute cache over 30-minute doesn't make an obvious dev jok): Drake Hotline Bling, GPT 30-minute prompt cache / Claude 5-minute cache",
+    "editor 3/10 (Just retells the announcement headline via Bernie instead of making a real joke.): Bernie I Am Once Again Asking For Your Support, for you to use our new open-weight model",
+    "editor 4/10 (Format misused: box 4 is an outcome ('bankrupt') rather than the final step in a sequence of increasingly bad self-delud): Clown Applying Makeup, Exposing the AI endpoint / Skipping rate limits / A quick 10-request test / Your",
+    "editor 7/10 (Solid comparison of exploring legacy code vs open-world games; easy smile for devs.): Two guys on a bus, Legacy monolith codebases / Open world games",
+    "editor 8/10 (Great use of format; legacy payment services crushing whoever is filling in on-call is instantly relatable and funny.): A train hitting a school bus, The legacy payment service / The dev filling in today"
   ]
 }
