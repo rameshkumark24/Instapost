@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "git-revert",
-  "term": "REVERT",
-  "headline": "You can try to REVERT what you did, but it's still part of our history.",
-  "caption": "You can try to REVERT what you did, but it's still part of our history.\n\n—\nREVERT: undoes a commit by adding a new one, leaving the original in history.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "concept": "zombie-process",
+  "term": "ZOMBIE PROCESS",
+  "headline": "We're done, but you never acknowledged my exit status. You left me lingering as a ZOMBIE PROCESS.",
+  "caption": "We're done, but you never acknowledged my exit status. You left me lingering as a ZOMBIE PROCESS.\n\n—\nZOMBIE PROCESS: finished, but still listed, because nothing collected its exit status.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
   "date": "2026-12-02",
-  "built_at": "2026-12-01T22:17:26+00:00",
+  "built_at": "2026-12-02T06:43:49+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true

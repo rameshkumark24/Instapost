@@ -433,5 +433,20 @@
     "date": "2026-12-02",
     "trend": "2011 nba finals",
     "template_id": "322841258"
+  },
+  {
+    "date": "2026-12-02",
+    "trend": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+    "template_id": "131940431"
+  },
+  {
+    "date": "2026-12-02",
+    "trend": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "template_id": "181913649"
+  },
+  {
+    "date": "2026-12-02",
+    "trend": "Amazon releases its first open-weight model, Ergo",
+    "template_id": "124822590"
   }
 ]

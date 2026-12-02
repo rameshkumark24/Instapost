@@ -2,18 +2,23 @@
   "date": "2026-12-02",
   "stories": [
     {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "publication": "TechCrunch",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt…"
-    },
-    {
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
       "publication": "Hacker News",
       "summary": ""
     },
     {
+      "title": "Introducing Laravel Rust",
+      "publication": "Lobsters",
+      "summary": ""
+    },
+    {
       "title": "Amazon releases its first open-weight model, Ergo",
       "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "Shokado GPU Compiler Infrastructure",
+      "publication": "Lobsters",
       "summary": ""
     },
     {
@@ -27,19 +32,14 @@
       "summary": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs."
     },
     {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "publication": "TechCrunch",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+    },
+    {
       "title": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
       "publication": "DEV",
       "summary": "3,500 supplier emails a week, 800 order acknowledgements checked line by line against an on-prem ERP. The LLMs were slow, expensive, and couldn't say when they were unsure."
-    },
-    {
-      "title": "Anthropic suspended us in the busiest week of the year",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "publication": "Hacker News",
-      "summary": ""
     }
   ]
 }
