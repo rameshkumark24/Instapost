@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "trend": "Anthropic's internal AI use, at retail prices, now exceeds its employee pay",
-    "template_id": "180190441"
-  },
-  {
-    "date": "2026-11-03",
-    "trend": "Building a gemini server in python",
-    "template_id": "188390779"
-  },
-  {
-    "date": "2026-11-03",
-    "trend": "Gemma 4 in Rust on TorchTPU: Hands On With Colab",
-    "template_id": "93895088"
-  },
-  {
     "date": "2026-11-04",
     "trend": "After 5 years, Wasp 1.0 is coming: a 6-month plan for our full-stack JS framework",
     "template_id": "322841258"
@@ -448,5 +433,20 @@
     "date": "2026-12-02",
     "trend": "Amazon releases its first open-weight model, Ergo",
     "template_id": "124822590"
+  },
+  {
+    "date": "2026-12-03",
+    "trend": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+    "template_id": "195515965"
+  },
+  {
+    "date": "2026-12-03",
+    "trend": "AWS is making Anthropic Claude available on-premises for the first time",
+    "template_id": "252600902"
+  },
+  {
+    "date": "2026-12-03",
+    "trend": "salesforce share price",
+    "template_id": "99683372"
   }
 ]

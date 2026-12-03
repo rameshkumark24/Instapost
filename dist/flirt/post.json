@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "zombie-process",
-  "term": "ZOMBIE PROCESS",
-  "headline": "We're done, but you never acknowledged my exit status. You left me lingering as a ZOMBIE PROCESS.",
-  "caption": "We're done, but you never acknowledged my exit status. You left me lingering as a ZOMBIE PROCESS.\n\n—\nZOMBIE PROCESS: finished, but still listed, because nothing collected its exit status.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
-  "date": "2026-12-02",
-  "built_at": "2026-12-02T06:43:49+00:00",
+  "concept": "canary-release",
+  "term": "CANARY RELEASE",
+  "headline": "I'm only giving you a tiny piece of my heart first to see if it breaks. Consider this a CANARY RELEASE.",
+  "caption": "I'm only giving you a tiny piece of my heart first to see if it breaks. Consider this a CANARY RELEASE.\n\n—\nCANARY RELEASE: a change shown to a small group first, to see whether it breaks before everyone gets it.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "date": "2026-12-03",
+  "built_at": "2026-12-03T03:29:00+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true

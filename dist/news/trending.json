@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "stories": [
     {
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "title": "Anthropic and OpenAI should release their secret internal models",
       "publication": "Hacker News",
       "summary": ""
     },
     {
-      "title": "Introducing Laravel Rust",
-      "publication": "Lobsters",
-      "summary": ""
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "Shokado GPU Compiler Infrastructure",
-      "publication": "Lobsters",
-      "summary": ""
-    },
-    {
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
-      "publication": "DEV",
-      "summary": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs."
-    },
-    {
-      "title": "You can now use Claude by talking to your Apple Watch",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
       "publication": "TechCrunch",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
     },
     {
-      "title": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "publication": "TechCrunch",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "publication": "TechCrunch",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
+    },
+    {
+      "title": "Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory",
       "publication": "DEV",
-      "summary": "3,500 supplier emails a week, 800 order acknowledgements checked line by line against an on-prem ERP. The LLMs were slow, expensive, and couldn't say when they were unsure."
+      "summary": "Once upon a time, a little robot forgot everything Once upon a time, in a cozy village..."
+    },
+    {
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "publication": "TechCrunch",
+      "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents."
+    },
+    {
+      "title": "What Managing Humans Taught Me About Managing Agents",
+      "publication": "DEV",
+      "summary": "What Managing Humans Taught Me About Managing Agents Two decades of managing engineers..."
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "publication": "The Verge",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation."
     }
   ]
 }

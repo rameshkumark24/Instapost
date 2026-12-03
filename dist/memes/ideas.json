@@ -1,159 +1,177 @@
 {
-  "date": "2026-12-02",
-  "built_at": "2026-12-02T06:44:51+00:00",
-  "daily_at": "2026-12-02T06:44:51+00:00",
+  "date": "2026-12-03",
+  "built_at": "2026-12-03T03:29:30+00:00",
+  "daily_at": "2026-12-03T03:29:30+00:00",
   "ideas": [
     {
-      "trend": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+      "trend": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
       "where": "tech",
       "pool": "tech",
-      "context": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs.",
-      "template_id": "131940431",
-      "template": "Gru's Plan",
-      "maker": "https://imgflip.com/memegenerator/131940431",
+      "context": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+      "template_id": "195515965",
+      "template": "Clown Applying Makeup",
+      "maker": "https://imgflip.com/memegenerator/195515965",
       "boxes": [
-        "Deploy our new public AI endpoint",
-        "It only costs pennies per request",
-        "A botnet found it at 3 AM",
-        "A botnet found it at 3 AM"
+        "I'll build a quick MVP",
+        "I'll write my own framework",
+        "I'll train my own models from scratch",
+        "I have raised 1.2 billion dollars"
       ],
-      "caption": "Your monthly cloud bill is about to look like a phone number\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Gru's plan fails instantly when unthrottled endpoints meet the internet.",
+      "caption": "The startup journey.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Clown Makeup tracks the absurd escalation from a simple idea to a massive over-engineered funding round.",
+      "score": 10.0,
+      "editor": "Masterclass in escalating poor tech decisions ending with a massive funding punchline.",
+      "scored": true,
+      "drawn": true
+    },
+    {
+      "trend": "AWS is making Anthropic Claude available on-premises for the first time",
+      "where": "tech",
+      "pool": "tech",
+      "context": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "template_id": "252600902",
+      "template": "Always Has Been",
+      "maker": "https://imgflip.com/memegenerator/252600902",
+      "boxes": [
+        "Wait, the cloud is just someone else's data center?",
+        "Always has been"
+      ],
+      "caption": "Back to bare metal.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "The irony of on-premises AI bringing back old-school infrastructure",
       "score": 9.0,
-      "editor": "Painfully accurate cloud-native startup nightmare. The Gru format is executed precisely and hits a universal fear.",
+      "editor": "Classic realization format used brilliantly for a foundational infrastructure joke.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "where": "tech",
-      "pool": "tech",
-      "context": "Hacker News",
-      "template_id": "181913649",
-      "template": "Drake Hotline Bling",
-      "maker": "https://imgflip.com/memegenerator/181913649",
+      "trend": "salesforce share price",
+      "where": "IN",
+      "pool": "current",
+      "context": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "template_id": "99683372",
+      "template": "Sleeping Shaq",
+      "maker": "https://imgflip.com/memegenerator/99683372",
       "boxes": [
-        "Optimizing database queries",
-        "Writing a prompt that caches for 30 minutes"
+        "Stock price drops 10 percent",
+        "A typo in the error message log"
       ],
-      "caption": "Efficiency is just avoiding real work for longer\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Drake prefers the lazy AI caching workaround over real DB tuning.",
+      "caption": "Priorities are clear.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Sleeping Shaq shows a dev completely ignoring massive corporate news to focus on petty syntax issues.",
       "score": 8.0,
-      "editor": "Instant dev humor: avoiding actual DB work by tinkering with prompt caching configs is deeply relatable.",
-      "scored": true,
-      "drawn": true
-    },
-    {
-      "trend": "Amazon releases its first open-weight model, Ergo",
-      "where": "tech",
-      "pool": "tech",
-      "context": "Hacker News",
-      "template_id": "124822590",
-      "template": "Left Exit 12 Off Ramp",
-      "maker": "https://imgflip.com/memegenerator/124822590",
-      "boxes": [
-        "Use established LLM APIs",
-        "Deploy Amazon Ergo locally",
-        "Me"
-      ],
-      "caption": "Always download the new weights immediately\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Left Exit 12 driver swerving straight toward the new open-weight model.",
-      "score": 7.0,
-      "editor": "Classic format usage, perfectly capturing the irresistible urge to download random new open-weight models locally.",
+      "editor": "Hits the developer psyche perfectly: ignore finance, obsess over trivial logs.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "sanju samson",
+      "title": "new england revolution vs philadelphia union standings",
       "where": "IN"
     },
     {
-      "title": "satyanarayana raju",
+      "title": "aaj ka panchang",
       "where": "IN"
     },
     {
-      "title": "baroda cricket team vs kerala cricket team match scorecard",
+      "title": "bucks vs knicks",
       "where": "IN"
     },
     {
-      "title": "mis",
+      "title": "data center",
       "where": "IN"
     },
     {
-      "title": "raj vs ap",
+      "title": "vice admiral",
       "where": "IN"
     },
     {
-      "title": "scoot henderson",
+      "title": "john wick",
+      "where": "IN"
+    },
+    {
+      "title": "salesforce share price",
+      "where": "IN"
+    },
+    {
+      "title": "austin reaves",
       "where": "US"
     },
     {
-      "title": "mel gibson",
+      "title": "allen graves",
       "where": "US"
     },
     {
-      "title": "yaroslav amosov",
+      "title": "nfl thanksgiving eve game ratings",
       "where": "US"
     },
     {
-      "title": "ayo dosunmu",
+      "title": "ivica zubac",
       "where": "US"
     },
     {
-      "title": "joan beringer",
+      "title": "cillian murphy",
       "where": "US"
     },
     {
-      "title": "wolves",
+      "title": "toronto raptors",
       "where": "US"
     },
     {
-      "title": "zyon pullin",
+      "title": "desean jackson",
       "where": "US"
     },
     {
-      "title": "trey lyles",
+      "title": "christmas with snoop",
       "where": "US"
     },
     {
-      "title": "sebastian stan",
+      "title": "nicole scherzinger",
       "where": "US"
     },
     {
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "title": "Anthropic and OpenAI should release their secret internal models",
       "where": "tech"
     },
     {
-      "title": "Introducing Laravel Rust",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
       "where": "tech"
     },
     {
-      "title": "Amazon releases its first open-weight model, Ergo",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "where": "tech"
     },
     {
-      "title": "Shokado GPU Compiler Infrastructure",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
       "where": "tech"
     },
     {
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "title": "Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory",
       "where": "tech"
     },
     {
-      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
       "where": "tech"
     },
     {
-      "title": "You can now use Claude by talking to your Apple Watch",
+      "title": "What Managing Humans Taught Me About Managing Agents",
+      "where": "tech"
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
       "where": "tech"
     }
   ],
   "problems": [],
   "rejects": [
-    "Expanding Brain: 'the most absurd way, presented as enlightenment' runs to 59 characters, limit 40",
-    "editor 6/10 (Relies slightly on the meta-joke that everything is rewriting in Rust, but lands well enough for PHP/Rust crossover.): Always Has Been, Wait, every language is just rewriting Rust eventually? / Always has been",
-    "editor 8/10 (Great niche compiler humor. The legacy C++ template pain hits the exact target audience of systems devs.): Gru's Plan, Add Shokado GPU Compiler Infrastructure / Performance increases by 400% / It onl"
+    "Two Buttons: 'who has to choose' runs to 50 characters, limit 28",
+    "Two guys on a bus: 'the happy side (facing the view)' runs to 51 characters, limit 40",
+    "Bernie I Am Once Again Asking For Your Support: 'how 'I am once again asking...' ends' runs to 52 characters, limit 40",
+    "editor 6/10 (Valid joke about mobile app bloat, though a bit generic.): Woman Yelling At Cat, Why is there a new tab for dots in the mobile app? / To hide the missing feature",
+    "editor 5/10 (Okay, but relies on a slightly dated year for the docs.): Sleeping Shaq, Documentation written in 2019 / An AI model that speaks before you finish your s",
+    "editor 8/10 (Great use of the format, hits home with how AI wrappers actually work.): Always Has Been, Wait, the secret models are just prompt templates? / Always has been",
+    "editor 2/10 (Nonsensical mashup of unrelated tech news and a tired trope.): They're The Same Picture, Deleting node_modules / Fixing code",
+    "editor 7/10 (Solid solidarity between juniors and seniors over operational mystery.): Epic Handshake, Junior devs / Senior devs / Forgetting why the server crashed",
+    "editor 7/10 (Good relatable panic over massive over-engineering for simple tasks.): Two Buttons, Build own data center / Just use a free tier / Me starting a simple blog",
+    "editor 3/10 (Uses a celebrity breakup headline to force an unrelated git joke.): Monkey Puppet, When you check git history and find your own commit from seven years ago"
   ]
 }
