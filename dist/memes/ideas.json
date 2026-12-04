@@ -1,177 +1,165 @@
 {
-  "date": "2026-12-03",
-  "built_at": "2026-12-03T03:29:30+00:00",
-  "daily_at": "2026-12-03T03:29:30+00:00",
+  "date": "2026-12-04",
+  "built_at": "2026-12-04T05:22:22+00:00",
+  "daily_at": "2026-12-04T05:22:22+00:00",
   "ideas": [
     {
-      "trend": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "trend": "Deploying Apache Kafka with Strimzi on Kubernetes as a Self-Hosted Azure Event Hubs Alternative",
       "where": "tech",
       "pool": "tech",
-      "context": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
-      "template_id": "195515965",
-      "template": "Clown Applying Makeup",
-      "maker": "https://imgflip.com/memegenerator/195515965",
+      "context": "Azure Event Hubs is a fully managed event streaming platform with partitioned streams, consumer...",
+      "template_id": "247113703",
+      "template": "A train hitting a school bus",
+      "maker": "https://imgflip.com/memegenerator/247113703",
       "boxes": [
-        "I'll build a quick MVP",
-        "I'll write my own framework",
-        "I'll train my own models from scratch",
-        "I have raised 1.2 billion dollars"
+        "Self-hosting Kafka on K8s",
+        "My weekend"
       ],
-      "caption": "The startup journey.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Clown Makeup tracks the absurd escalation from a simple idea to a massive over-engineered funding round.",
+      "caption": "Saved $50 on Azure Event Hubs though.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "The pain of setting up self-hosted Kafka on Kubernetes just to avoid cloud service fees.",
       "score": 10.0,
-      "editor": "Masterclass in escalating poor tech decisions ending with a massive funding punchline.",
+      "editor": "Perfection. Exactly captures the pain of self-hosting enterprise tools on Kubernetes for fun.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "AWS is making Anthropic Claude available on-premises for the first time",
+      "trend": "Deploying Beszel Open-Source Lightweight Server Monitoring Platform",
       "where": "tech",
       "pool": "tech",
-      "context": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-      "template_id": "252600902",
-      "template": "Always Has Been",
-      "maker": "https://imgflip.com/memegenerator/252600902",
+      "context": "Beszel is an open-source, lightweight server monitoring platform that tracks system metrics, Docker...",
+      "template_id": "112126428",
+      "template": "Distracted Boyfriend",
+      "maker": "https://imgflip.com/memegenerator/112126428",
       "boxes": [
-        "Wait, the cloud is just someone else's data center?",
-        "Always has been"
+        "A new lightweight monitor",
+        "Me",
+        "htop running in a tmux window"
       ],
-      "caption": "Back to bare metal.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "The irony of on-premises AI bringing back old-school infrastructure",
+      "caption": "It has been serving me fine for 8 years, but look at those graphs.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Devs abandoning rock-solid terminal tools the second a slick open-source web dashboard trends.",
       "score": 9.0,
-      "editor": "Classic realization format used brilliantly for a foundational infrastructure joke.",
+      "editor": "Deeply relatable for anyone who refuses to replace their ancient CLI monitoring habits.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "salesforce share price",
-      "where": "IN",
-      "pool": "current",
-      "context": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-      "template_id": "99683372",
-      "template": "Sleeping Shaq",
-      "maker": "https://imgflip.com/memegenerator/99683372",
+      "trend": "Wax: A User-Friendly Syntax for WebAssembly",
+      "where": "tech",
+      "pool": "tech",
+      "context": "Lobsters",
+      "template_id": "93895088",
+      "template": "Expanding Brain",
+      "maker": "https://imgflip.com/memegenerator/93895088",
       "boxes": [
-        "Stock price drops 10 percent",
-        "A typo in the error message log"
+        "Writing JavaScript",
+        "Writing Rust compiled to WASM",
+        "Learning Wax for WASM",
+        "Transpiling JS to Wax to WASM to JS"
       ],
-      "caption": "Priorities are clear.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Sleeping Shaq shows a dev completely ignoring massive corporate news to focus on petty syntax issues.",
+      "caption": "The web dev stack is a complete circle.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "WebAssembly abstractions adding endless syntax layers just to run web apps.",
       "score": 8.0,
-      "editor": "Hits the developer psyche perfectly: ignore finance, obsess over trivial logs.",
+      "editor": "Instantly funny to anyone who has stared too long at modern web dev tooling stacks.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "new england revolution vs philadelphia union standings",
+      "title": "punjab vs andhra",
       "where": "IN"
     },
     {
-      "title": "aaj ka panchang",
+      "title": "rate hike",
       "where": "IN"
     },
     {
-      "title": "bucks vs knicks",
+      "title": "axis bank share price",
       "where": "IN"
     },
     {
-      "title": "data center",
+      "title": "maharashtra",
       "where": "IN"
     },
     {
-      "title": "vice admiral",
-      "where": "IN"
-    },
-    {
-      "title": "john wick",
-      "where": "IN"
-    },
-    {
-      "title": "salesforce share price",
-      "where": "IN"
-    },
-    {
-      "title": "austin reaves",
+      "title": "uc san diego basketball",
       "where": "US"
     },
     {
-      "title": "allen graves",
+      "title": "ana de armas",
       "where": "US"
     },
     {
-      "title": "nfl thanksgiving eve game ratings",
+      "title": "carrie coon",
       "where": "US"
     },
     {
-      "title": "ivica zubac",
+      "title": "gwyneth paltrow",
       "where": "US"
     },
     {
-      "title": "cillian murphy",
+      "title": "goop",
       "where": "US"
     },
     {
-      "title": "toronto raptors",
+      "title": "cam thomas",
       "where": "US"
     },
     {
-      "title": "desean jackson",
+      "title": "jensen huang security clearance",
       "where": "US"
     },
     {
-      "title": "christmas with snoop",
+      "title": "darryn peterson",
       "where": "US"
     },
     {
-      "title": "nicole scherzinger",
+      "title": "thomas massie",
       "where": "US"
     },
     {
-      "title": "Anthropic and OpenAI should release their secret internal models",
+      "title": "arnold schwarzenegger",
+      "where": "US"
+    },
+    {
+      "title": "T. Rowe Price raises $880M for late-stage startups",
       "where": "tech"
     },
     {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
       "where": "tech"
     },
     {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
       "where": "tech"
     },
     {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
       "where": "tech"
     },
     {
-      "title": "Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory",
+      "title": "Deploying Beszel Open-Source Lightweight Server Monitoring Platform",
       "where": "tech"
     },
     {
-      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "where": "tech"
     },
     {
-      "title": "What Managing Humans Taught Me About Managing Agents",
+      "title": "Deploying Apache Kafka with Strimzi on Kubernetes as a Self-Hosted Azure Event Hubs Alternative",
       "where": "tech"
     },
     {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "title": "How far behind are open-weight models?",
       "where": "tech"
     }
   ],
   "problems": [],
   "rejects": [
-    "Two Buttons: 'who has to choose' runs to 50 characters, limit 28",
-    "Two guys on a bus: 'the happy side (facing the view)' runs to 51 characters, limit 40",
-    "Bernie I Am Once Again Asking For Your Support: 'how 'I am once again asking...' ends' runs to 52 characters, limit 40",
-    "editor 6/10 (Valid joke about mobile app bloat, though a bit generic.): Woman Yelling At Cat, Why is there a new tab for dots in the mobile app? / To hide the missing feature",
-    "editor 5/10 (Okay, but relies on a slightly dated year for the docs.): Sleeping Shaq, Documentation written in 2019 / An AI model that speaks before you finish your s",
-    "editor 8/10 (Great use of the format, hits home with how AI wrappers actually work.): Always Has Been, Wait, the secret models are just prompt templates? / Always has been",
-    "editor 2/10 (Nonsensical mashup of unrelated tech news and a tired trope.): They're The Same Picture, Deleting node_modules / Fixing code",
-    "editor 7/10 (Solid solidarity between juniors and seniors over operational mystery.): Epic Handshake, Junior devs / Senior devs / Forgetting why the server crashed",
-    "editor 7/10 (Good relatable panic over massive over-engineering for simple tasks.): Two Buttons, Build own data center / Just use a free tier / Me starting a simple blog",
-    "editor 3/10 (Uses a celebrity breakup headline to force an unrelated git joke.): Monkey Puppet, When you check git history and find your own commit from seven years ago"
+    "editor 6/10 (Solid use of the format, though the joke relies slightly on the headline context rather than pure dev culture.): Is This A Pigeon, 89-year-old fund manager / A late-stage startup / Is this a safe dividend stock?",
+    "editor 7/10 (Good, accurate hit on the absurd speed of current AI startup funding rounds.): Bernie I Am Once Again Asking For Your Support, for another $3B bump in valuation",
+    "editor 3/10 (Mixes up economic rate hikes with HTTP rate limiting; a bit forced and factually confused.): Woman Yelling At Cat, You can't just hike the rate limit! / 429 Too Many Requests",
+    "editor 4/10 (A stretch. Pun on 'actor' doesn't quite land naturally between spy thrillers and prod logs.): Epic Handshake, Spy thriller fans / Devs reading prod logs / Spotting a rogue actor",
+    "editor 2/10 (Retells a Gwyneth Paltrow headline with barely a developer spin on it.): Two guys on a bus, Almost ran out of money / We called it a pivot"
   ]
 }

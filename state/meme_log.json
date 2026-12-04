@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-04",
-    "trend": "After 5 years, Wasp 1.0 is coming: a 6-month plan for our full-stack JS framework",
-    "template_id": "322841258"
-  },
-  {
-    "date": "2026-11-04",
-    "trend": "We're Building AI to Replace Ourselves. What's the Plan?",
-    "template_id": "87743020"
-  },
-  {
-    "date": "2026-11-04",
-    "trend": "ramayana movie review",
-    "template_id": "135256802"
-  },
-  {
     "date": "2026-11-05",
     "trend": "Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding",
     "template_id": "112126428"
@@ -448,5 +433,20 @@
     "date": "2026-12-03",
     "trend": "salesforce share price",
     "template_id": "99683372"
+  },
+  {
+    "date": "2026-12-04",
+    "trend": "Deploying Apache Kafka with Strimzi on Kubernetes as a Self-Hosted Azure Event Hubs Alternative",
+    "template_id": "247113703"
+  },
+  {
+    "date": "2026-12-04",
+    "trend": "Deploying Beszel Open-Source Lightweight Server Monitoring Platform",
+    "template_id": "112126428"
+  },
+  {
+    "date": "2026-12-04",
+    "trend": "Wax: A User-Friendly Syntax for WebAssembly",
+    "template_id": "93895088"
   }
 ]

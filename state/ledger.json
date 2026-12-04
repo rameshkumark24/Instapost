@@ -754,5 +754,12 @@
   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
   "source": "hn",
   "posted_at": "2026-12-03T03:28:55+00:00"
+ },
+ {
+  "key": "arxiv.org/abs/2612.06134v1",
+  "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
+  "url": "https://arxiv.org/abs/2612.06134v1",
+  "source": "arxiv",
+  "posted_at": "2026-12-04T05:19:54+00:00"
  }
 ]

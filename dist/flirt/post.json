@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "canary-release",
-  "term": "CANARY RELEASE",
-  "headline": "I'm only giving you a tiny piece of my heart first to see if it breaks. Consider this a CANARY RELEASE.",
-  "caption": "I'm only giving you a tiny piece of my heart first to see if it breaks. Consider this a CANARY RELEASE.\n\n—\nCANARY RELEASE: a change shown to a small group first, to see whether it breaks before everyone gets it.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
-  "date": "2026-12-03",
-  "built_at": "2026-12-03T03:29:00+00:00",
+  "concept": "redirect-loop",
+  "term": "REDIRECT LOOP",
+  "headline": "You tell me to leave, then text me to come back. Babe, we're stuck in a REDIRECT LOOP.",
+  "caption": "You tell me to leave, then text me to come back. Babe, we're stuck in a REDIRECT LOOP.\n\n—\nREDIRECT LOOP: each page sends you to another that sends you straight back, forever.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "date": "2026-12-04",
+  "built_at": "2026-12-04T05:19:59+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true

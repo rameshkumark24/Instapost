@@ -1098,8 +1098,9 @@
    "REDIRECT LOOP"
   ],
   "score": 10.0,
-  "status": "pending",
-  "drafted_at": "2026-11-25T14:01:10+00:00"
+  "status": "sent",
+  "drafted_at": "2026-11-25T14:01:10+00:00",
+  "sent_at": "2026-12-04T05:19:59+00:00"
  },
  {
   "concept": "alert-fatigue",

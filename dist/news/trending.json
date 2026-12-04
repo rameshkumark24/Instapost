@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "stories": [
     {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "publication": "Hacker News",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "publication": "TechCrunch",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
+    },
+    {
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "publication": "Lobsters",
       "summary": ""
     },
     {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "publication": "TechCrunch",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
+      "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
+      "publication": "Lobsters",
+      "summary": ""
     },
     {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
       "publication": "TechCrunch",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation."
     },
     {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "publication": "TechCrunch",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
-    },
-    {
-      "title": "Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory",
+      "title": "Deploying Beszel Open-Source Lightweight Server Monitoring Platform",
       "publication": "DEV",
-      "summary": "Once upon a time, a little robot forgot everything Once upon a time, in a cozy village..."
+      "summary": "Beszel is an open-source, lightweight server monitoring platform that tracks system metrics, Docker..."
     },
     {
-      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-      "publication": "TechCrunch",
-      "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents."
-    },
-    {
-      "title": "What Managing Humans Taught Me About Managing Agents",
-      "publication": "DEV",
-      "summary": "What Managing Humans Taught Me About Managing Agents Two decades of managing engineers..."
-    },
-    {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "publication": "The Verge",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation."
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council…"
+    },
+    {
+      "title": "Deploying Apache Kafka with Strimzi on Kubernetes as a Self-Hosted Azure Event Hubs Alternative",
+      "publication": "DEV",
+      "summary": "Azure Event Hubs is a fully managed event streaming platform with partitioned streams, consumer..."
+    },
+    {
+      "title": "How far behind are open-weight models?",
+      "publication": "Hacker News",
+      "summary": ""
     }
   ]
 }
