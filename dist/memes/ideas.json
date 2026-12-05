@@ -1,165 +1,165 @@
 {
-  "date": "2026-12-04",
-  "built_at": "2026-12-04T05:22:22+00:00",
-  "daily_at": "2026-12-04T05:22:22+00:00",
+  "date": "2026-12-05",
+  "built_at": "2026-12-05T13:01:46+00:00",
+  "daily_at": "2026-12-05T13:01:46+00:00",
   "ideas": [
     {
-      "trend": "Deploying Apache Kafka with Strimzi on Kubernetes as a Self-Hosted Azure Event Hubs Alternative",
+      "trend": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
       "where": "tech",
       "pool": "tech",
-      "context": "Azure Event Hubs is a fully managed event streaming platform with partitioned streams, consumer...",
-      "template_id": "247113703",
-      "template": "A train hitting a school bus",
-      "maker": "https://imgflip.com/memegenerator/247113703",
+      "context": "Hacker News",
+      "template_id": "131940431",
+      "template": "Gru's Plan",
+      "maker": "https://imgflip.com/memegenerator/131940431",
       "boxes": [
-        "Self-hosting Kafka on K8s",
-        "My weekend"
+        "Deploy AI agent to start a business",
+        "It builds the entire MVP in minutes",
+        "It spends $50k on AWS by Tuesday",
+        "It spends $50k on AWS by Tuesday"
       ],
-      "caption": "Saved $50 on Azure Event Hubs though.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "The pain of setting up self-hosted Kafka on Kubernetes just to avoid cloud service fees.",
-      "score": 10.0,
-      "editor": "Perfection. Exactly captures the pain of self-hosting enterprise tools on Kubernetes for fun.",
-      "scored": true,
-      "drawn": true
-    },
-    {
-      "trend": "Deploying Beszel Open-Source Lightweight Server Monitoring Platform",
-      "where": "tech",
-      "pool": "tech",
-      "context": "Beszel is an open-source, lightweight server monitoring platform that tracks system metrics, Docker...",
-      "template_id": "112126428",
-      "template": "Distracted Boyfriend",
-      "maker": "https://imgflip.com/memegenerator/112126428",
-      "boxes": [
-        "A new lightweight monitor",
-        "Me",
-        "htop running in a tmux window"
-      ],
-      "caption": "It has been serving me fine for 8 years, but look at those graphs.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Devs abandoning rock-solid terminal tools the second a slick open-source web dashboard trends.",
+      "caption": "Benchmark passed, bank account empty.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Autonomous AI startups inevitably hit the reality of unmonitored cloud spending.",
       "score": 9.0,
-      "editor": "Deeply relatable for anyone who refuses to replace their ancient CLI monitoring habits.",
+      "editor": "Gru's plan fits the surprise $50k AWS bill perfectly. Instantly relatable and very funny for anyone who has deployed clo",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "Wax: A User-Friendly Syntax for WebAssembly",
+      "trend": "My OpenAI Dot made a discovery without me asking",
       "where": "tech",
       "pool": "tech",
-      "context": "Lobsters",
-      "template_id": "93895088",
-      "template": "Expanding Brain",
-      "maker": "https://imgflip.com/memegenerator/93895088",
+      "context": "Hacker News",
+      "template_id": "181913649",
+      "template": "Drake Hotline Bling",
+      "maker": "https://imgflip.com/memegenerator/181913649",
       "boxes": [
-        "Writing JavaScript",
-        "Writing Rust compiled to WASM",
-        "Learning Wax for WASM",
-        "Transpiling JS to Wax to WASM to JS"
+        "AI discovering new laws of physics",
+        "AI centering a div on the first try"
       ],
-      "caption": "The web dev stack is a complete circle.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "WebAssembly abstractions adding endless syntax layers just to run web apps.",
+      "caption": "We have priorities.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Developers care far more about solving daily CSS friction than high-level theoretical discoveries.",
       "score": 8.0,
-      "editor": "Instantly funny to anyone who has stared too long at modern web dev tooling stacks.",
+      "editor": "Centering a div on the first try vs advanced math/physics is a classic dev trope, and the Drake format is used correctly",
+      "scored": true,
+      "drawn": true
+    },
+    {
+      "trend": "6 december",
+      "where": "IN",
+      "pool": "current",
+      "context": "Kal Ka Rashifal 6 December 2026: कल इन 5 राशियों के घर आएगा पैसा, मां लक्ष्मी होंगी मेहरबान, जानें आपके लिए कैसा होगा दिन",
+      "template_id": "100777631",
+      "template": "Is This A Pigeon",
+      "maker": "https://imgflip.com/memegenerator/100777631",
+      "boxes": [
+        "Backend developer",
+        "A green checkmark in CI",
+        "Is this a sign from the universe?"
+      ],
+      "caption": "Astrology for software engineers.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Developers look at passing CI builds with the same mystical hope people bring to horoscopes.",
+      "score": 8.0,
+      "editor": "Treating a green CI checkmark like divine intervention is great dev humor and fits the Pigeon format well.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "punjab vs andhra",
+      "title": "víctor muñoz",
       "where": "IN"
     },
     {
-      "title": "rate hike",
+      "title": "marco palestra",
       "where": "IN"
     },
     {
-      "title": "axis bank share price",
+      "title": "nova",
       "where": "IN"
     },
     {
-      "title": "maharashtra",
+      "title": "danny welbeck",
       "where": "IN"
     },
     {
-      "title": "uc san diego basketball",
+      "title": "6 december",
+      "where": "IN"
+    },
+    {
+      "title": "racing santander vs deportivo",
+      "where": "IN"
+    },
+    {
+      "title": "st jude marathon 2026",
       "where": "US"
     },
     {
-      "title": "ana de armas",
+      "title": "grand theft auto",
       "where": "US"
     },
     {
-      "title": "carrie coon",
+      "title": "middlesbrough vs derby county",
       "where": "US"
     },
     {
-      "title": "gwyneth paltrow",
+      "title": "jazz chisholm jr.",
       "where": "US"
     },
     {
-      "title": "goop",
+      "title": "new york yankees",
       "where": "US"
     },
     {
-      "title": "cam thomas",
+      "title": "fencing",
       "where": "US"
     },
     {
-      "title": "jensen huang security clearance",
+      "title": "illinois lottery",
       "where": "US"
     },
     {
-      "title": "darryn peterson",
+      "title": "college board",
       "where": "US"
     },
     {
-      "title": "thomas massie",
-      "where": "US"
-    },
-    {
-      "title": "arnold schwarzenegger",
-      "where": "US"
-    },
-    {
-      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "title": "My OpenAI Dot made a discovery without me asking",
       "where": "tech"
     },
     {
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
       "where": "tech"
     },
     {
-      "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
+      "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
       "where": "tech"
     },
     {
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
       "where": "tech"
     },
     {
-      "title": "Deploying Beszel Open-Source Lightweight Server Monitoring Platform",
+      "title": "Claude still falls for old jailbreak exploits",
       "where": "tech"
     },
     {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "where": "tech"
     },
     {
-      "title": "Deploying Apache Kafka with Strimzi on Kubernetes as a Self-Hosted Azure Event Hubs Alternative",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
       "where": "tech"
     },
     {
-      "title": "How far behind are open-weight models?",
+      "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
       "where": "tech"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 6/10 (Solid use of the format, though the joke relies slightly on the headline context rather than pure dev culture.): Is This A Pigeon, 89-year-old fund manager / A late-stage startup / Is this a safe dividend stock?",
-    "editor 7/10 (Good, accurate hit on the absurd speed of current AI startup funding rounds.): Bernie I Am Once Again Asking For Your Support, for another $3B bump in valuation",
-    "editor 3/10 (Mixes up economic rate hikes with HTTP rate limiting; a bit forced and factually confused.): Woman Yelling At Cat, You can't just hike the rate limit! / 429 Too Many Requests",
-    "editor 4/10 (A stretch. Pun on 'actor' doesn't quite land naturally between spy thrillers and prod logs.): Epic Handshake, Spy thriller fans / Devs reading prod logs / Spotting a rogue actor",
-    "editor 2/10 (Retells a Gwyneth Paltrow headline with barely a developer spin on it.): Two guys on a bus, Almost ran out of money / We called it a pivot"
+    "editor 8/10 (The 'pretend to be my grandma' jailbreak reference is iconic in AI dev circles, and the cat format delivers the punchlin): Woman Yelling At Cat, You passed all our safety red teaming! / But they asked me to pretend to be gran",
+    "editor 8/10 (Spot-on contrast between bloated buzzwords and reckless disk permissions using Tuxedo Pooh correctly.): Tuxedo Winnie The Pooh, Letting an AI edit my local disk / Zero-Knowledge MCP Bridge for Local Code Sync",
+    "editor 5/10 (Slightly misuses the Two Buttons format; AI models aren't agonizing over a choice, it's highlighting a capability parado): Two Buttons, Disprove math theorem / Fix undefined error / AI reasoning models",
+    "editor 4/10 (Uses Buff Doge vs Cheems incorrectly by comparing marathon runners to developers rather than past vs present versions of): Buff Doge vs. Cheems, Marathon runners / Run 26 miles for endurance / Developers / Exhausted after typ",
+    "editor 8/10 (Accurately mocks cybersecurity media hype vs reality using the Pam format correctly.): They're The Same Picture, AI-powered cyberattack / Brute force script in a loop"
   ]
 }

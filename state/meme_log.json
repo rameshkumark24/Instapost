@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "trend": "Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding",
-    "template_id": "112126428"
-  },
-  {
-    "date": "2026-11-05",
-    "trend": "How to speed up the Rust compiler in November 2026",
-    "template_id": "181913649"
-  },
-  {
-    "date": "2026-11-05",
-    "trend": "portugal",
-    "template_id": "99683372"
-  },
-  {
     "date": "2026-11-06",
     "trend": "Prisma ORM 7's Rust-free query engine speeds up queries and slows down cold starts",
     "template_id": "226297822"
@@ -448,5 +433,20 @@
     "date": "2026-12-04",
     "trend": "Wax: A User-Friendly Syntax for WebAssembly",
     "template_id": "93895088"
+  },
+  {
+    "date": "2026-12-05",
+    "trend": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "template_id": "131940431"
+  },
+  {
+    "date": "2026-12-05",
+    "trend": "My OpenAI Dot made a discovery without me asking",
+    "template_id": "181913649"
+  },
+  {
+    "date": "2026-12-05",
+    "trend": "6 december",
+    "template_id": "100777631"
   }
 ]

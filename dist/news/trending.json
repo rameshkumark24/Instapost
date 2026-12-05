@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "stories": [
     {
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "publication": "TechCrunch",
-      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
-    },
-    {
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "publication": "Lobsters",
-      "summary": ""
-    },
-    {
-      "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
-      "publication": "Lobsters",
-      "summary": ""
-    },
-    {
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "publication": "TechCrunch",
-      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation."
-    },
-    {
-      "title": "Deploying Beszel Open-Source Lightweight Server Monitoring Platform",
-      "publication": "DEV",
-      "summary": "Beszel is an open-source, lightweight server monitoring platform that tracks system metrics, Docker..."
-    },
-    {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "publication": "The Verge",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council…"
-    },
-    {
-      "title": "Deploying Apache Kafka with Strimzi on Kubernetes as a Self-Hosted Azure Event Hubs Alternative",
-      "publication": "DEV",
-      "summary": "Azure Event Hubs is a fully managed event streaming platform with partitioned streams, consumer..."
-    },
-    {
-      "title": "How far behind are open-weight models?",
+      "title": "My OpenAI Dot made a discovery without me asking",
       "publication": "Hacker News",
       "summary": ""
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
+      "publication": "DEV",
+      "summary": "TL;DR Welcome back to Dev Opportunity Radar! This is a weekly series where I share..."
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "publication": "TechCrunch",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+      "publication": "DEV",
+      "summary": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a..."
     }
   ]
 }

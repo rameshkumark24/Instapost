@@ -761,5 +761,12 @@
   "url": "https://arxiv.org/abs/2612.06134v1",
   "source": "arxiv",
   "posted_at": "2026-12-04T05:19:54+00:00"
+ },
+ {
+  "key": "github.com/wrong-nebula/forma",
+  "title": "forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+  "url": "https://github.com/wrong-nebula/forma",
+  "source": "github",
+  "posted_at": "2026-12-05T13:00:06+00:00"
  }
 ]

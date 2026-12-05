@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "redirect-loop",
-  "term": "REDIRECT LOOP",
-  "headline": "You tell me to leave, then text me to come back. Babe, we're stuck in a REDIRECT LOOP.",
-  "caption": "You tell me to leave, then text me to come back. Babe, we're stuck in a REDIRECT LOOP.\n\n—\nREDIRECT LOOP: each page sends you to another that sends you straight back, forever.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
-  "date": "2026-12-04",
-  "built_at": "2026-12-04T05:19:59+00:00",
+  "concept": "alert-fatigue",
+  "term": "ALERT FATIGUE",
+  "headline": "You gave me so many red flags that I stopped noticing the real ones. Classic ALERT FATIGUE.",
+  "caption": "You gave me so many red flags that I stopped noticing the real ones. Classic ALERT FATIGUE.\n\n—\nALERT FATIGUE: so many warnings that the important ones start being ignored.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "date": "2026-12-05",
+  "built_at": "2026-12-05T13:00:14+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true
