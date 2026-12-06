@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "trend": "Prisma ORM 7's Rust-free query engine speeds up queries and slows down cold starts",
-    "template_id": "226297822"
-  },
-  {
-    "date": "2026-11-06",
-    "trend": "Perplexity launches its own take on AI agents for work",
-    "template_id": "100777631"
-  },
-  {
-    "date": "2026-11-06",
-    "trend": "crm",
-    "template_id": "178591752"
-  },
-  {
     "date": "2026-11-07",
     "trend": "Claude Code Diff Verification in 2026: How to Make Your Agent Assert Its Own Edits Did Not Break the Build",
     "template_id": "322841258"
@@ -448,5 +433,20 @@
     "date": "2026-12-05",
     "trend": "6 december",
     "template_id": "100777631"
+  },
+  {
+    "date": "2026-12-06",
+    "trend": "Why not rewrite ESLint in Rust?",
+    "template_id": "178591752"
+  },
+  {
+    "date": "2026-12-06",
+    "trend": "I gave Claude a $100 drone and some instructions",
+    "template_id": "322841258"
+  },
+  {
+    "date": "2026-12-06",
+    "trend": "initial public offering",
+    "template_id": "124822590"
   }
 ]

@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "stories": [
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "publication": "Hacker News",
+      "title": "Embedded Rust from Scratch",
+      "publication": "Lobsters",
       "summary": ""
     },
     {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
+      "title": "One Research Loop on Three Native Agent Stacks: Google ADK, Strands and Microsoft Agent Framework Compared",
       "publication": "DEV",
-      "summary": "TL;DR Welcome back to Dev Opportunity Radar! This is a weekly series where I share..."
+      "summary": "The same researcher, judge and course builder loop on Google ADK with Gemini on Vertex AI, Strands with Nova 2 Lite on Bedrock, and Microsoft Agent Framework with Phi-4-mini on Azure AI Foundry."
     },
     {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "title": "Anthropic is not living up to its ideals",
       "publication": "Hacker News",
       "summary": ""
     },
     {
-      "title": "Claude still falls for old jailbreak exploits",
+      "title": "The bitter lesson for agent memory",
       "publication": "Hacker News",
       "summary": ""
     },
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "Why not rewrite ESLint in Rust?",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "publication": "TechCrunch",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
-    },
-    {
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
-      "publication": "DEV",
-      "summary": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a..."
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
     }
   ]
 }

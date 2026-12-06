@@ -1,165 +1,176 @@
 {
-  "date": "2026-12-05",
-  "built_at": "2026-12-05T13:01:46+00:00",
-  "daily_at": "2026-12-05T13:01:46+00:00",
+  "date": "2026-12-06",
+  "built_at": "2026-12-06T13:04:07+00:00",
+  "daily_at": "2026-12-06T13:04:07+00:00",
   "ideas": [
     {
-      "trend": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "trend": "Why not rewrite ESLint in Rust?",
       "where": "tech",
       "pool": "tech",
       "context": "Hacker News",
-      "template_id": "131940431",
-      "template": "Gru's Plan",
-      "maker": "https://imgflip.com/memegenerator/131940431",
+      "template_id": "178591752",
+      "template": "Tuxedo Winnie The Pooh",
+      "maker": "https://imgflip.com/memegenerator/178591752",
       "boxes": [
-        "Deploy AI agent to start a business",
-        "It builds the entire MVP in minutes",
-        "It spends $50k on AWS by Tuesday",
-        "It spends $50k on AWS by Tuesday"
+        "Rewriting your tooling in Rust",
+        "Procrastinating with high-performance syntax"
       ],
-      "caption": "Benchmark passed, bank account empty.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Autonomous AI startups inevitably hit the reality of unmonitored cloud spending.",
-      "score": 9.0,
-      "editor": "Gru's plan fits the surprise $50k AWS bill perfectly. Instantly relatable and very funny for anyone who has deployed clo",
-      "scored": true,
-      "drawn": true
-    },
-    {
-      "trend": "My OpenAI Dot made a discovery without me asking",
-      "where": "tech",
-      "pool": "tech",
-      "context": "Hacker News",
-      "template_id": "181913649",
-      "template": "Drake Hotline Bling",
-      "maker": "https://imgflip.com/memegenerator/181913649",
-      "boxes": [
-        "AI discovering new laws of physics",
-        "AI centering a div on the first try"
-      ],
-      "caption": "We have priorities.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Developers care far more about solving daily CSS friction than high-level theoretical discoveries.",
+      "caption": "Every JS framework maintainer at 2am.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Developers rewrite tools in Rust to delay working on actual features.",
       "score": 8.0,
-      "editor": "Centering a div on the first try vs advanced math/physics is a classic dev trope, and the Drake format is used correctly",
+      "editor": "Perfect format match; framing Rust rewrites as fancy procrastination lands great with devs.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "6 december",
+      "trend": "I gave Claude a $100 drone and some instructions",
+      "where": "tech",
+      "pool": "tech",
+      "context": "Hacker News",
+      "template_id": "322841258",
+      "template": "Anakin Padme 4 Panel",
+      "maker": "https://imgflip.com/memegenerator/322841258",
+      "boxes": [
+        "I connected Claude to a $100 drone",
+        "It stays in the room right?",
+        "It stays in the room right?"
+      ],
+      "caption": "The neighbor's window is wide open.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Giving autonomous hardware access to LLMs usually ends in real-world destruction.",
+      "score": 8.0,
+      "editor": "Format used correctly and tells an instantly visual, funny story about autonomous AI tools.",
+      "scored": true,
+      "drawn": true
+    },
+    {
+      "trend": "initial public offering",
       "where": "IN",
       "pool": "current",
-      "context": "Kal Ka Rashifal 6 December 2026: कल इन 5 राशियों के घर आएगा पैसा, मां लक्ष्मी होंगी मेहरबान, जानें आपके लिए कैसा होगा दिन",
-      "template_id": "100777631",
-      "template": "Is This A Pigeon",
-      "maker": "https://imgflip.com/memegenerator/100777631",
+      "context": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
+      "template_id": "124822590",
+      "template": "Left Exit 12 Off Ramp",
+      "maker": "https://imgflip.com/memegenerator/124822590",
       "boxes": [
-        "Backend developer",
-        "A green checkmark in CI",
-        "Is this a sign from the universe?"
+        "Vest and wait for IPO",
+        "Rage quit over PR review",
+        "Senior Dev"
       ],
-      "caption": "Astrology for software engineers.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Developers look at passing CI builds with the same mystical hope people bring to horoscopes.",
+      "caption": "Unvested equity means nothing when someone leaves tabs in your codebase.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Engineers throw away huge financial payoffs over tiny daily code frustrations.",
       "score": 8.0,
-      "editor": "Treating a green CI checkmark like divine intervention is great dev humor and fits the Pigeon format well.",
+      "editor": "Extremely relatable senior dev trope; format executed properly.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "víctor muñoz",
+      "title": "satyanarayana raju",
       "where": "IN"
     },
     {
-      "title": "marco palestra",
+      "title": "madurai",
       "where": "IN"
     },
     {
-      "title": "nova",
+      "title": "lottery live",
       "where": "IN"
     },
     {
-      "title": "danny welbeck",
+      "title": "initial public offering",
       "where": "IN"
     },
     {
-      "title": "6 december",
+      "title": "ravi pradosh vrat katha",
       "where": "IN"
     },
     {
-      "title": "racing santander vs deportivo",
+      "title": "athletic vs real madrid",
       "where": "IN"
     },
     {
-      "title": "st jude marathon 2026",
+      "title": "chor nikal ke bhaga 2",
+      "where": "IN"
+    },
+    {
+      "title": "collier wnba",
       "where": "US"
     },
     {
-      "title": "grand theft auto",
+      "title": "nfl week 13",
       "where": "US"
     },
     {
-      "title": "middlesbrough vs derby county",
+      "title": "crypto bitcoin",
       "where": "US"
     },
     {
-      "title": "jazz chisholm jr.",
+      "title": "tomorrows-top 25 today",
       "where": "US"
     },
     {
-      "title": "new york yankees",
+      "title": "gta vi game",
       "where": "US"
     },
     {
-      "title": "fencing",
+      "title": "san antonio marathon",
       "where": "US"
     },
     {
-      "title": "illinois lottery",
+      "title": "the gilded age episode 6",
       "where": "US"
     },
     {
-      "title": "college board",
+      "title": "page six",
       "where": "US"
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
+      "title": "osasuna vs elche",
+      "where": "US"
+    },
+    {
+      "title": "usher & chris brown",
+      "where": "US"
+    },
+    {
+      "title": "Embedded Rust from Scratch",
       "where": "tech"
     },
     {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "title": "One Research Loop on Three Native Agent Stacks: Google ADK, Strands and Microsoft Agent Framework Compared",
       "where": "tech"
     },
     {
-      "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
+      "title": "Anthropic is not living up to its ideals",
       "where": "tech"
     },
     {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "title": "The bitter lesson for agent memory",
       "where": "tech"
     },
     {
-      "title": "Claude still falls for old jailbreak exploits",
+      "title": "I gave Claude a $100 drone and some instructions",
       "where": "tech"
     },
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
       "where": "tech"
     },
     {
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "title": "Why not rewrite ESLint in Rust?",
       "where": "tech"
     },
     {
-      "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "where": "tech"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 8/10 (The 'pretend to be my grandma' jailbreak reference is iconic in AI dev circles, and the cat format delivers the punchlin): Woman Yelling At Cat, You passed all our safety red teaming! / But they asked me to pretend to be gran",
-    "editor 8/10 (Spot-on contrast between bloated buzzwords and reckless disk permissions using Tuxedo Pooh correctly.): Tuxedo Winnie The Pooh, Letting an AI edit my local disk / Zero-Knowledge MCP Bridge for Local Code Sync",
-    "editor 5/10 (Slightly misuses the Two Buttons format; AI models aren't agonizing over a choice, it's highlighting a capability parado): Two Buttons, Disprove math theorem / Fix undefined error / AI reasoning models",
-    "editor 4/10 (Uses Buff Doge vs Cheems incorrectly by comparing marathon runners to developers rather than past vs present versions of): Buff Doge vs. Cheems, Marathon runners / Run 26 miles for endurance / Developers / Exhausted after typ",
-    "editor 8/10 (Accurately mocks cybersecurity media hype vs reality using the Pam format correctly.): They're The Same Picture, AI-powered cyberattack / Brute force script in a loop"
+    "editor 8/10 (Great contrast between ancient Perl monoliths and fragile modern AI context windows.): Buff Doge vs. Cheems, Legacy codebase / Built in 2012 by one guy in Perl / AI coding agent / OOMs on l",
+    "editor 8/10 (Spot-on Roll Safe logic applied cleanly to embedded dev struggles.): Roll Safe Think About It, Can't suffer memory leaks in production / If the chip doesn't have enough RAM to",
+    "editor 5/10 (Gets a mild smile, but the third panel punchline feels a bit generic.): Panik Kalm Panik, New crypto vulnerability dropped / Vendors say it is not urgent / They said that",
+    "editor 4/10 (The logic breaks down—pushing an API key doesn't crash global Bitcoin market prices.): Woman Yelling At Cat, Bitcoin dropped because of AI encryption fears! / I dropped it by pushing my API",
+    "editor 5/10 (Format is fine, but missing deadlines is a pretty generic joke.): Epic Handshake, GTA VI developers / Enterprise web developers / Missing release deadlines"
   ]
 }

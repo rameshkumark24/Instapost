@@ -1124,8 +1124,9 @@
    "TRANSACTION"
   ],
   "score": 10.0,
-  "status": "pending",
-  "drafted_at": "2026-11-25T14:01:10+00:00"
+  "status": "sent",
+  "drafted_at": "2026-11-25T14:01:10+00:00",
+  "sent_at": "2026-12-06T13:02:41+00:00"
  },
  {
   "concept": "stack",
@@ -1222,5 +1223,65 @@
   "score": 8.0,
   "status": "pending",
   "drafted_at": "2026-11-25T14:01:10+00:00"
+ },
+ {
+  "concept": "undefined",
+  "term": "UNDEFINED",
+  "domain": "code",
+  "text": "You declared us a thing, but never gave us any real value. We're UNDEFINED.",
+  "terms": [
+   "UNDEFINED"
+  ],
+  "score": 10.0,
+  "status": "pending",
+  "drafted_at": "2026-12-06T13:02:37+00:00"
+ },
+ {
+  "concept": "left-join",
+  "term": "LEFT JOIN",
+  "domain": "sql",
+  "text": "I kept all my love for you, even when you brought nothing back to me. Classic LEFT JOIN.",
+  "terms": [
+   "LEFT JOIN"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-06T13:02:37+00:00"
+ },
+ {
+  "concept": "memory-leak",
+  "term": "MEMORY LEAK",
+  "domain": "systems",
+  "text": "I never stopped holding onto you, and now you're slowly draining everything I have left. Total MEMORY LEAK.",
+  "terms": [
+   "MEMORY LEAK"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-06T13:02:37+00:00"
+ },
+ {
+  "concept": "type-error",
+  "term": "TYPE ERROR",
+  "domain": "code",
+  "text": "I tried treating you like boyfriend material, but that was a TYPE ERROR.",
+  "terms": [
+   "TYPE ERROR"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-06T13:02:37+00:00"
+ },
+ {
+  "concept": "phishing",
+  "term": "PHISHING",
+  "domain": "security",
+  "text": "You pretended to be someone I could trust just to get my secrets. That wasn't love, that was PHISHING.",
+  "terms": [
+   "PHISHING"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-06T13:02:37+00:00"
  }
 ]
