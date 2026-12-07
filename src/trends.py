@@ -1,7 +1,7 @@
 """What people in India and the US are searching for today, for the memes.
 
 Google Trends' daily RSS, one feed per country, official and keyless: the
-searches that spiked today, each with a headline saying why. Until 7 Dec 2026
+searches that spiked today, each with the headlines saying why. Until 7 Dec 2026
 the memes also read the day's top tech stories, which the news build left
 behind for them.
 
@@ -29,7 +29,7 @@ _HT = "{https://trends.google.com/trending/rss}"
 class Trend:
     title: str
     where: str              # the country it is trending in: "IN" or "US"
-    context: str = ""       # a headline saying why it is trending
+    context: str = ""       # the headlines saying why it is trending, " / " between them
     traffic: str = ""       # Google's rough search count, such as "200K+"
 
 
@@ -57,10 +57,13 @@ def parse_trends(xml: bytes, geo: str) -> list[Trend]:
         title = (item.findtext("title") or "").strip()
         if not title:
             continue
-        # Only the first headline: feeds list the English one first, and one is
-        # enough for the model to know what the search is about.
-        news = item.find(f"{_HT}news_item")
-        context = (news.findtext(f"{_HT}news_item_title") or "").strip() if news is not None else ""
+        # Every headline Google gives, each once, not only the first: the first
+        # is often about another story, and a tragedy may show only in the
+        # last. On 7 Dec 2026 "spain u-17 vs argentina u-17" led with a betting
+        # tip on Italy and Brazil, and only the third headline on "gary hall
+        # jr." said he had lost his home in the LA fires.
+        heads = ((n.findtext(f"{_HT}news_item_title") or "").strip() for n in item.iter(f"{_HT}news_item"))
+        context = " / ".join(dict.fromkeys(h for h in heads if h))
         traffic = (item.findtext(f"{_HT}approx_traffic") or "").strip()
         out.append(Trend(title=title, where=geo, context=context, traffic=traffic))
     return out[: cfg.MEME_TRENDS_PER_GEO]

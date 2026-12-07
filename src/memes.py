@@ -215,7 +215,7 @@ def _item(n: int, idea: dict) -> str:
     fmt = BY_ID[idea["template_id"]]
     story = idea["trend"] + (f" -- {idea['context']}" if idea.get("context") else "")
     where = COUNTRY.get(idea["where"], idea["where"])
-    lines = [f"Candidate {n}: {fmt.name}. {fmt.how}", f'  trending in {where}: "{story[:400]}"']
+    lines = [f"Candidate {n}: {fmt.name}. {fmt.how}", f'  trending in {where}: "{story[:600]}"']
     lines += [f'  box {i} ({b.role}): "{t}"' for i, (b, t) in enumerate(zip(fmt.boxes, idea["boxes"]), 1)]
     lines.append(f'  caption: "{idea["caption"].split(chr(10))[0]}"')
     return "\n".join(lines)
