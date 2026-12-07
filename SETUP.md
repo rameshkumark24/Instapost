@@ -15,7 +15,7 @@ laptop, and that file is the clone-and-go guide.
 |---|---|
 | Late afternoon (the free scheduler runs hours late) | GitHub Actions builds both cards and Telegram sends each one: the image as a file, then the caption as its own message |
 | Whenever suits you | Save the image, hold the caption to copy it, post on Instagram |
-| Right after | Up to three finished memes about developer life, the editor's best: usually two on today's tech news and one on a trending search, though a stronger joke on either side takes a weaker one's place. Each arrives as an image with the editor's mark out of 10, then its caption |
+| Right after | Up to two finished memes on today's trends: one on what India is searching for, one on the US, each written for the people there. Only a meme the editor scores 7/10 or more goes out, and a stronger joke from one country takes the other's place when that one has none. Each arrives as an image with the editor's mark out of 10, then its caption. A day with nothing that good sends "No meme today" instead |
 | When one makes you laugh | Save the image and post it with the caption |
 | When fewer than ten wait | A batch of tech-metaphor cards is drafted and scored by the editor; you see each one on the day it goes out |
 
@@ -110,10 +110,9 @@ Tune `WEIGHTS`, `NICHE_TERMS` and `state/blocklist.txt` based on what you see.
 **Force a build now** — Actions → build-nightly-post → Run workflow. The card
 arrives on Telegram a few minutes later.
 
-**Get another three memes now** — Actions → meme-ideas-now → Run workflow.
-Only the meme step runs, so no news story or tech-metaphor card is spent.
-Before the day's build has run, all three hang on search trends; after it,
-the usual two on tech news and one on a trend. Changing
+**Get another two memes now** — Actions → meme-ideas-now → Run workflow.
+Only the meme step runs, so no news story or tech-metaphor card is spent, and
+trends already memed this week are left for others. Changing
 [`.github/run-memes`](.github/run-memes) in a commit and pushing starts the same run.
 
 **See why a candidate was left out** —
@@ -137,8 +136,11 @@ drafts only when fewer than ten cards are waiting, through the same editor.
 from `state/meme_log.json`. A trend gets one meme a week and a template rests
 for three days; both are set in [`src/config.py`](src/config.py).
 
-**Change the split, the countries or the off-limits subjects** — `MEME_MIX`,
-`MEME_TREND_GEOS` and `MEME_SENSITIVE` in [`src/config.py`](src/config.py).
+**Change the countries, the split, the bar or the off-limits subjects** —
+`MEME_MIX` (which also sets the countries fetched), `MEME_MIN_SCORE` and
+`MEME_SENSITIVE` in [`src/config.py`](src/config.py). A new country also needs
+its name in `COUNTRY` in [`src/memes.py`](src/memes.py) and its hashtags in
+`MEME_COUNTRY_HASHTAGS`.
 
 **Send a tech-metaphor card again** — set its entry in `state/flirt_queue.json`
 back to `"status": "pending"`.
@@ -152,9 +154,10 @@ back to `"status": "pending"`.
 | No Telegram message at all | Build failed or the run was dropped | Check the Actions log; re-run via Run workflow |
 | `Instapost skipped tonight` | No story cleared the bar, or the card queue is empty | Normal on a thin news day. If it repeats, tune the scoring. |
 | `Drafting failed` | The AI model or key is not working | The message names the reason |
+| `No meme today` | Nothing the editor scored 7/10 or more | Normal on a thin day: the message says how close the best came and lists the trends, so you can make one yourself |
 | `Meme ideas failed` | No model answered, or every idea failed a check | The message still lists today's trends, so you can make one yourself |
 | `Missing today: could not draw idea …` in the meme message | A blank template could not be fetched, or the text was too long for its box | That meme still arrives as text, with a link to make it in Imgflip |
-| `Meme ideas skipped` | Google Trends unreachable and no tech stories, or every trend was off-limits | Nothing; tomorrow is a new list |
+| `Meme ideas skipped` | Google Trends unreachable, or every trend was off-limits | Nothing; tomorrow is a new list |
 | `webfonts did not load` | Google Fonts unreachable in CI | Re-run. If it recurs, vendor the fonts into `templates/` as base64 `@font-face`. |
 | `headline is N chars, over the limit` | Compose produced over-long copy | Working as designed — it refused rather than ship a bad card. |
 

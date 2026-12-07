@@ -86,8 +86,8 @@ what you want while experimenting. Never commit them.
    `git push -u origin main`.
 3. Add the secrets (next section).
 4. Actions tab, enable workflows if GitHub asks.
-5. Actions, `build-nightly-post`, **Run workflow**. Two cards and three meme
-   ideas should reach Telegram within a few minutes.
+5. Actions, `build-nightly-post`, **Run workflow**. Two cards and up to two
+   memes (or a "No meme today" note) should reach Telegram within a few minutes.
 6. Leave the repository variable `LIVE` **unset**. It is the lock that keeps the
    parked publisher from ever posting. Nothing in the hand-posting flow needs it.
 
@@ -120,6 +120,7 @@ reach you again.
 |---|---|---|
 | No Telegram message at all, all day | The build never ran. **Silence is the only real alarm.** | Actions tab: is the workflow disabled? Any red run? Run it by hand. |
 | `Instapost skipped tonight` | No story cleared the bar, or the card queue is empty | Nothing. Normal on a thin news day. |
+| `No meme today` | No meme scored 7/10 or more | Nothing. Fewer, better memes: the message lists the day's trends if you want to make one. |
 | `Drafting failed` | The AI key or model isn't working | The message says why. The build still runs without it. |
 | `Instapost failed` | A build step broke | Open the Actions log for that run and send it to me. |
 | Cards arrive at an odd hour | GitHub's free scheduler drifts by hours | Expected. Post whenever suits you. |
@@ -147,14 +148,17 @@ Read RECOVER.md, README.md and SETUP.md first.
 Current mode: hand-posting. GitHub Actions builds two 1080x1350 cards a day
 (news + tech-as-romance) and Telegram sends each as a file plus the caption as
 a separate message. I post them myself on @veralevelnanba.meme, about 2 minutes a day.
-A third segment sends up to three finished memes, all dev jokes: usually two on
-the day's tech news and one on a Google trend (IN, US), though a stronger joke on
-either side takes a weaker one's place and nothing under 5/10 goes out on a day
-with better. A writer drafts eight on 23 measured formats (src/meme_formats.py),
-an editor call scores them with the story in view, and the best are drawn here
-(src/meme_render.py), 1080 wide; Telegram shows each one's mark. No Imgflip
-key: its image host only supplies the blank templates. The 2-to-1 split is
-MEME_MIX in src/config.py. Two crons run daily; a day is a UTC day, and the
+A third segment sends up to two finished memes on today's Google trends, one
+for India and one for the US, each about the trend itself and written for the
+people there. No tech or developer jokes: those stopped landing, and were
+dropped on 7 Dec 2026. A writer drafts eight on 23 measured formats
+(src/meme_formats.py), an editor call scores them as someone in that country
+would, with the trend's headlines in view, and only 7/10 or better is drawn
+here (src/meme_render.py), 1080 wide; Telegram shows each one's mark. A country
+with none gives its place to a stronger joke from the other; a day with none
+sends "No meme today" and the trends. No Imgflip key: its image host only
+supplies the blank templates. The split is MEME_MIX and the bar MEME_MIN_SCORE
+in src/config.py. Two crons run daily; a day is a UTC day, and the
 second makes only what the first missed (src/guard.py).
 The tech-metaphor cards are flirty double-meaning lines about love, drafted to
 the brief in src/flirt.py and scored by an editor before they join the queue.

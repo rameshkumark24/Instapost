@@ -20,16 +20,19 @@ A second card is built the same way for the tech-metaphor account: lines are
 drafted in batches from a bank of 226 programming concepts, and the oldest one
 that has not gone out yet becomes the day's card.
 
-The third segment is three finished memes about developer life. Two hang on
-today's tech news -- the Hacker News, Lobsters, DEV, TechCrunch, Ars Technica
-and The Verge stories the news build has already scored -- and one on a search
-trending in India or the US, turned into a dev joke.
+The third segment is up to two finished memes on what people are searching for
+today: one on a Google trend in India, one on a trend in the US. Each is about
+the trend itself -- the match, the film, the sale, the exam, the holiday --
+written for the people in that country, with no jokes that need a job in tech
+to get. Until 7 Dec 2026 they were developer jokes, three a day, and they had
+stopped landing.
 
 They are made the way a meme page makes them. A writer drafts eight candidates
 on 23 classic formats, each shown with what the format means, what goes in each
-box and a worked example; an editor, in a second call, scores them as a working
-developer would in their feed, and the best three go out -- a passable joke on
-the news or on a trend gives its place to a stronger one on the other. Every
+box and a worked example; an editor, in a second call, scores them as someone
+in that country would in their feed. Only a meme scored 7/10 or more goes out:
+a country without one gives its place to a stronger joke from the other, and a
+day without any sends a note listing the trends instead. Every
 meme is then drawn here, not by Imgflip: each format's boxes were measured on
 the template, so the text lands on the right person or panel, in one bold meme
 font, 1080 pixels wide, with the page's handle in a corner no text uses. Each
@@ -95,7 +98,7 @@ The Cloudflare publisher in `worker/` is not deployed, so it costs nothing eithe
 | [`src/queue.py`](src/queue.py) | The queue of drafted cards, oldest batch first |
 | [`src/pipeline_flirt.py`](src/pipeline_flirt.py) | Orchestrates the tech-metaphor card, and tops up the queue |
 | [`src/draft_cards.py`](src/draft_cards.py) | Drafts tech-metaphor cards outside the daily build |
-| [`src/trends.py`](src/trends.py) | Google Trends and today's tech stories |
+| [`src/trends.py`](src/trends.py) | Google Trends for India and the US, with each trend's headlines |
 | [`src/meme_formats.py`](src/meme_formats.py) | The 23 meme formats: where every box goes, what it means, a worked example |
 | [`src/memes.py`](src/memes.py) | The writer, the editor, and every check on what comes back |
 | [`src/meme_render.py`](src/meme_render.py) | Draws each meme on its blank template, 1080 wide |
