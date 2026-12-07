@@ -16,12 +16,11 @@ from pathlib import Path
 
 from . import config as cfg
 from . import notify, preflight
-from .compose import _clean, _trim_to, compose
+from .compose import compose
 from .harvest import harvest_all
 from .ledger import Ledger
 from .render import render
-from .score import rank, select
-from .trends import latin
+from .score import select
 
 logging.basicConfig(
     level=logging.INFO,
@@ -34,8 +33,6 @@ ROOT = Path(__file__).resolve().parent.parent
 CHANNEL = cfg.CHANNELS["news"]
 DIST = ROOT / "dist" / CHANNEL["dist"]
 POST_JSON = DIST / "post.json"
-TRENDING_JSON = DIST / "trending.json"
-MEME_SUMMARY_MAX = 200                # enough to say what a story is; the prompt carries eight
 HOLD_FLAG = ROOT / "state" / "hold.flag"
 
 
@@ -52,7 +49,6 @@ def main() -> int:
 
         stage = "select"
         ledger = Ledger()
-        _save_trending(items, ledger, today)
         try:
             winner = select(items, ledger)
         except LookupError as exc:
@@ -110,39 +106,6 @@ def main() -> int:
         log.exception("failed during %s", stage)
         notify.failure(stage, exc)
         return 1
-
-
-def _save_trending(items, ledger: Ledger, today: datetime) -> None:
-    """Today's top tech stories, for the meme ideas built after this card.
-
-    Written before selection, so a night with no card still leaves them, and
-    never allowed to fail the build: the meme step manages without them.
-    """
-    try:
-        stories = []
-        for i in rank(items, ledger):
-            if i.source not in cfg.MEME_TECH_SOURCES or i.score_parts.get("fit", 0) < cfg.MEME_MIN_FIT:
-                continue
-            # Cleaned first, then judged: feeds send HTML and entities
-            # ("<p>", "Pok&#233;mon"), and "&#x8FD0;" reads as Latin letters.
-            title = _clean(i.title)
-            if not latin(title):
-                continue
-            summary = _trim_to(_clean(i.summary or ""), MEME_SUMMARY_MAX)
-            if summary.casefold().startswith(title.casefold()):
-                rest = summary[len(title):].strip(" ,.;:-–—|")
-                if len(rest.split()) < 3:
-                    summary = ""        # it only repeats the title
-            stories.append({"title": title, "publication": i.publication, "summary": summary})
-            if len(stories) >= cfg.MEME_TECH_STORIES:
-                break
-        TRENDING_JSON.parent.mkdir(parents=True, exist_ok=True)
-        TRENDING_JSON.write_text(json.dumps({
-            "date": today.strftime("%Y-%m-%d"),
-            "stories": stories,
-        }, indent=2, ensure_ascii=False), encoding="utf-8")
-    except Exception as exc:
-        log.warning("could not save today's tech stories for the meme ideas: %s", exc)
 
 
 def _mark_skipped(today: datetime, reason: str) -> None:

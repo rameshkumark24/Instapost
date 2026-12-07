@@ -1869,67 +1869,13 @@ class MemeIdeas(unittest.TestCase):
         hindi = self.trends.Trend("आज का मौसम", "IN")
         self.assertNotIn(hindi, self.memes.usable(self.found + [hindi], set()))
 
-    def test_only_todays_tech_stories_count(self):
-        import json, tempfile
-        from datetime import date
-        path = Path(tempfile.mkdtemp()) / "trending.json"
-        path.write_text(json.dumps({"date": "2026-09-26", "stories": [{"title": "Old news"}]}), encoding="utf-8")
-        with mock.patch.object(self.trends, "TECH_FILE", path):
-            self.assertEqual(self.trends.tech_stories(date(2026, 9, 27)), [])
-            self.assertEqual(len(self.trends.tech_stories(date(2026, 9, 26))), 1)
-
-    def saved_stories(self, items):
-        import tempfile
-        from src import pipeline
-        path = Path(tempfile.mkdtemp()) / "trending.json"
-        ledger = mock.MagicMock(contains=lambda k: False, blocked=lambda t: False,
-                                recent_titles=lambda d: [], recent_sources=lambda n: [], last_from=lambda s: None)
-        today = datetime.now(cfg.TZ)
-        with mock.patch.object(pipeline, "TRENDING_JSON", path), mock.patch.object(self.trends, "TECH_FILE", path):
-            pipeline._save_trending(items, ledger, today)
-            return {s.title: s for s in self.trends.tech_stories(today.date())}
-
-    def story(self, title, source="hn", summary="", engagement=300):
-        from src.harvest import Item
-        return Item(title=title, url=f"https://example.com/{abs(hash(title))}", source=source,
-                    publication={"hn": "Hacker News", "rss": "The Verge"}.get(source, source),
-                    published=datetime.now(timezone.utc), engagement=engagement, summary=summary)
-
-    def test_the_stories_the_news_build_leaves_are_the_ones_the_memes_read(self):
-        stories = self.saved_stories([
-            self.story("Postgres 19 ships a new planner",
-                       summary="<p>The planner\n now   rewrites joins, <a href='https://x'>caf&#233;</a> style.</p>"),
-            self.story("Rust 2.0 announced", summary="Rust 2.0 announced."),
-            self.story("Python 4 lands", summary="Python 4 lands, with free threading on by default"),
-            self.story("jev-ultrafast: fastest LLM web agent", source="github", engagement=900),
-            self.story("A new LLM inference benchmark", source="arxiv"),
-            self.story("I'm the mom in that viral Giants clip", engagement=900),
-            self.story("装在手机上的对话副驾 LLM"),
-            self.story("LLM &#x8FD0;&#x884C;&#x65F6;&#x8FD0;&#x884C;&#x65F6;"),
-        ])
-        self.assertEqual(set(stories), {"Postgres 19 ships a new planner", "Rust 2.0 announced", "Python 4 lands"})
-        self.assertEqual(stories["Postgres 19 ships a new planner"].context, "The planner now rewrites joins, café style.")
-        self.assertEqual(stories["Rust 2.0 announced"].context, "Hacker News")
-        self.assertEqual(stories["Python 4 lands"].context, "Python 4 lands, with free threading on by default")
-
-    def test_a_story_that_only_sounds_technical_is_not_a_tech_hook(self):
-        stories = self.saved_stories([self.story(
-            "Pokémon card resellers have turned collecting into an online blood sport", source="rss",
-            summary="Fans are enraged as new sets are released and resold within minutes.")])
-        self.assertEqual(stories, {})
-
-    def test_the_news_card_never_fails_over_the_meme_stories(self):
-        from src import pipeline
-        with mock.patch.object(pipeline, "rank", side_effect=RuntimeError("boom")):
-            pipeline._save_trending([], None, datetime.now(cfg.TZ))     # logs, does not raise
-
     def test_the_memes_read_google_trends_and_nothing_else(self):
         # Until 7 Dec 2026 they also read the day's tech stories, from a file
         # the news build left: here, one that would say there were some today.
         import json
         today = {"date": datetime.now(cfg.TZ).date().isoformat(), "stories": [{"title": "Rust 2.0 announced"}]}
         with mock.patch.object(self.trends, "_get", side_effect=RuntimeError("offline")), \
-                mock.patch.object(self.trends.Path, "read_text", return_value=json.dumps(today)):
+                mock.patch("pathlib.Path.read_text", return_value=json.dumps(today)):
             found, problems = self.trends.gather()
         self.assertEqual(found, [])
         self.assertEqual(len(problems), len(cfg.MEME_TREND_GEOS))

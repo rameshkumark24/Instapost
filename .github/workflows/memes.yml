@@ -2,15 +2,14 @@ name: meme-ideas-now
 
 # The meme step on its own: a fresh batch without building the two cards again.
 # The daily build (build.yml) already runs it once a day; this is for "send me
-# another three" without spending a news story and a tech-metaphor card.
+# another two" without spending a news story and a tech-metaphor card. Trends
+# memed in the last week are not offered again, so a second batch hangs on
+# other trends than the first.
 #
 # Two ways to start it:
 #   - Actions tab -> meme-ideas-now -> Run workflow;
 #   - change .github/run-memes in a commit and push. That way exists so it can
 #     be started with nothing but a git push.
-#
-# Run before the day's build, all three ideas hang on search trends: today's
-# tech stories are left behind by that build. After it, the usual two and one.
 
 on:
   workflow_dispatch:

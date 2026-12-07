@@ -87,9 +87,8 @@ jobs:
           TG_CHAT: ${{ secrets.TG_CHAT }}
         run: python -m src.pipeline_flirt
 
-      # Today's trends turned into three finished memes. Runs whatever happened
-      # above -- it reads the tech stories the news step left, and manages on
-      # Google Trends alone when there are none.
+      # India's and the US's trends today, turned into up to two finished memes.
+      # Runs whatever happened above: it reads nothing the cards leave behind.
       - name: Build meme ideas
         if: steps.guard.outputs.memes != 'done' && !cancelled()
         env:

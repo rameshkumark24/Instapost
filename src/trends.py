@@ -2,21 +2,18 @@
 
 Google Trends' daily RSS, one feed per country, official and keyless: the
 searches that spiked today, each with a headline saying why. Until 7 Dec 2026
-the memes also read the day's tech stories, which the news build leaves in
-dist/news/trending.json; they no longer do.
+the memes also read the day's top tech stories, which the news build left
+behind for them.
 
 The formats the memes are drawn on are not fetched: they are a fixed, measured
 set in meme_formats.py. A feed that fails is logged and left out.
 """
 from __future__ import annotations
 
-import json
 import logging
 import unicodedata
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
-from datetime import date
-from pathlib import Path
 
 import requests
 
@@ -26,9 +23,6 @@ log = logging.getLogger(__name__)
 
 TRENDS_URL = "https://trends.google.com/trending/rss?geo={geo}"
 _HT = "{https://trends.google.com/trending/rss}"
-
-ROOT = Path(__file__).resolve().parent.parent
-TECH_FILE = ROOT / "dist" / "news" / "trending.json"
 
 
 @dataclass(frozen=True)
@@ -70,22 +64,6 @@ def parse_trends(xml: bytes, geo: str) -> list[Trend]:
         traffic = (item.findtext(f"{_HT}approx_traffic") or "").strip()
         out.append(Trend(title=title, where=geo, context=context, traffic=traffic))
     return out[: cfg.MEME_TRENDS_PER_GEO]
-
-
-def tech_stories(today: date) -> list[Trend]:
-    """Today's top tech stories, if the news build ran today and left them."""
-    try:
-        data = json.loads(TECH_FILE.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return []
-    if data.get("date") != today.isoformat():
-        return []           # yesterday's stories are not today's talk
-    # The summary tells the model what the story is; the site name alone rarely does.
-    return [
-        Trend(title=s["title"], where="tech", context=s.get("summary") or s.get("publication", ""))
-        for s in data.get("stories", [])[: cfg.MEME_TECH_STORIES]
-        if s.get("title")
-    ]
 
 
 def gather() -> tuple[list[Trend], list[str]]:

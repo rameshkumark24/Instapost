@@ -227,16 +227,6 @@ MEME_IDEAS = sum(MEME_MIX.values())
 # Google Trends countries: the same two, so no country is fetched without a share.
 MEME_TREND_GEOS = list(MEME_MIX)
 MEME_TRENDS_PER_GEO = 10            # the daily feed carries ten
-MEME_TECH_STORIES = 8               # top-scored stories the news build leaves behind
-# Where tech meme hooks come from: Hacker News, Lobsters, DEV, and the tech
-# sites in RSS_FEEDS. GitHub repos and arXiv papers score well as news but make
-# poor hooks: a repo name means nothing to someone scrolling. A story must also
-# hit NICHE_TERMS -- a viral human-interest post on Hacker News is busy, not tech.
-MEME_TECH_SOURCES = {"hn", "lobsters", "devto", "rss"}
-# At least one topic term. The news verbs ("release", "ships", "launches",
-# 0.20 and under) lift a story that is already on topic; alone they let
-# "cards are released and resold" pass for tech news.
-MEME_MIN_FIT = 0.25
 MEME_ATTEMPTS = 2                   # writer calls a day before giving up
 
 # The writer drafts more than the day needs -- three times each country's
