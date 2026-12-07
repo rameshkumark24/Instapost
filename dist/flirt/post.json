@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "transaction",
-  "term": "TRANSACTION",
-  "headline": "Either you commit to me, or we roll back to strangers. It's all or nothing in a TRANSACTION.",
-  "caption": "Either you commit to me, or we roll back to strangers. It's all or nothing in a TRANSACTION.\n\n—\nTRANSACTION: a group of changes that either all happen or none do.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
-  "date": "2026-12-06",
-  "built_at": "2026-12-06T13:02:41+00:00",
+  "concept": "stack",
+  "term": "STACK",
+  "headline": "I was the last one you let in, so I shouldn't be surprised I'm the first one out. Classic STACK.",
+  "caption": "I was the last one you let in, so I shouldn't be surprised I'm the first one out. Classic STACK.\n\n—\nSTACK: the last thing put on is the first thing taken off.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "date": "2026-12-07",
+  "built_at": "2026-12-07T14:44:18+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true

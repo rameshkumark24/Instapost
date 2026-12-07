@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "trend": "Claude Code Diff Verification in 2026: How to Make Your Agent Assert Its Own Edits Did Not Break the Build",
-    "template_id": "322841258"
-  },
-  {
-    "date": "2026-11-07",
-    "trend": "Rune: A native GPU-rendered Rust UI framework for macOS, Windows, Linux and web",
-    "template_id": "252600902"
-  },
-  {
-    "date": "2026-11-07",
-    "trend": "zelda ocarina of time remake",
-    "template_id": "135256802"
-  },
-  {
     "date": "2026-11-08",
     "trend": "Measuring Gemma & On-Device Latency on 16GB Apple Silicon for Agent Workflows",
     "template_id": "247113703"
@@ -448,5 +433,20 @@
     "date": "2026-12-06",
     "trend": "initial public offering",
     "template_id": "124822590"
+  },
+  {
+    "date": "2026-12-07",
+    "trend": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+    "template_id": "247375501"
+  },
+  {
+    "date": "2026-12-07",
+    "trend": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "template_id": "188390779"
+  },
+  {
+    "date": "2026-12-07",
+    "trend": "renaissance",
+    "template_id": "93895088"
   }
 ]

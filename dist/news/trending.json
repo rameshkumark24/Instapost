@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "stories": [
     {
-      "title": "Embedded Rust from Scratch",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "publication": "Hacker News",
+      "summary": ""
+    },
+    {
+      "title": "The Last Human Release of SQLite",
       "publication": "Lobsters",
       "summary": ""
     },
     {
-      "title": "One Research Loop on Three Native Agent Stacks: Google ADK, Strands and Microsoft Agent Framework Compared",
+      "title": "Testing bug reports that never touched a SQLite database",
       "publication": "DEV",
-      "summary": "The same researcher, judge and course builder loop on Google ADK with Gemini on Vertex AI, Strands with Nova 2 Lite on Bedrock, and Microsoft Agent Framework with Phi-4-mini on Azure AI Foundry."
+      "summary": "I had a fresh AI instance read SQLite's own documentation and write seven bug reports without running any code, then checked each one against real SQLite: three held up, two were false alarms, and…"
     },
     {
-      "title": "Anthropic is not living up to its ideals",
+      "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+      "publication": "Lobsters",
+      "summary": ""
+    },
+    {
+      "title": "9 Best LLM Gateways",
+      "publication": "DEV",
+      "summary": "Best LLM gateways compared: nine options judged on routing, budgets, failover, data controls, and deployment, plus how to test them."
+    },
+    {
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
       "publication": "Hacker News",
       "summary": ""
     },
     {
-      "title": "The bitter lesson for agent memory",
-      "publication": "Hacker News",
-      "summary": ""
+      "title": "Build a Production E-Commerce AI Agent with MCP, Claude, and AWS Strands",
+      "publication": "DEV",
+      "summary": "A standard LLM can only talk. It can't look up live data, it can't check inventory, and it definitely..."
     },
     {
-      "title": "I gave Claude a $100 drone and some instructions",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "Why not rewrite ESLint in Rust?",
-      "publication": "Hacker News",
-      "summary": ""
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "publication": "TechCrunch",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+      "title": "Claude Code Function Calling vs MCP Tools in 2026: Why the Protocol Matters More Than the Model",
+      "publication": "DEV",
+      "summary": "Function calling and MCP tools look similar on the surface but operate at entirely different layers."
     }
   ]
 }

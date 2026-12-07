@@ -1,91 +1,77 @@
 {
-  "date": "2026-12-06",
-  "built_at": "2026-12-06T13:04:07+00:00",
-  "daily_at": "2026-12-06T13:04:07+00:00",
+  "date": "2026-12-07",
+  "built_at": "2026-12-07T14:44:54+00:00",
+  "daily_at": "2026-12-07T14:44:54+00:00",
   "ideas": [
     {
-      "trend": "Why not rewrite ESLint in Rust?",
+      "trend": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
       "where": "tech",
       "pool": "tech",
       "context": "Hacker News",
-      "template_id": "178591752",
-      "template": "Tuxedo Winnie The Pooh",
-      "maker": "https://imgflip.com/memegenerator/178591752",
+      "template_id": "247375501",
+      "template": "Buff Doge vs. Cheems",
+      "maker": "https://imgflip.com/memegenerator/247375501",
       "boxes": [
-        "Rewriting your tooling in Rust",
-        "Procrastinating with high-performance syntax"
+        "WebAssembly in 2026",
+        "Runs Android 17 in a browser tab",
+        "My React web app",
+        "Out of memory opening a modal"
       ],
-      "caption": "Every JS framework maintainer at 2am.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Developers rewrite tools in Rust to delay working on actual features.",
-      "score": 8.0,
-      "editor": "Perfect format match; framing Rust rewrites as fancy procrastination lands great with devs.",
+      "caption": "An entire OS in a tab while basic forms crash.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "WASM can compile Linux and Android while frontend web apps struggle with basic DOM operations.",
+      "score": 9.0,
+      "editor": "Classic developer self-deprecating humor using the format precisely right for browser memory bloat.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "I gave Claude a $100 drone and some instructions",
+      "trend": "Claude now burns your own tokens preparing bug reports for Anthropic",
       "where": "tech",
       "pool": "tech",
       "context": "Hacker News",
-      "template_id": "322841258",
-      "template": "Anakin Padme 4 Panel",
-      "maker": "https://imgflip.com/memegenerator/322841258",
+      "template_id": "188390779",
+      "template": "Woman Yelling At Cat",
+      "maker": "https://imgflip.com/memegenerator/188390779",
       "boxes": [
-        "I connected Claude to a $100 drone",
-        "It stays in the room right?",
-        "It stays in the room right?"
+        "Why did you spend $4 of API credits?",
+        "I wrote a nice bug report for Anthropic"
       ],
-      "caption": "The neighbor's window is wide open.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Giving autonomous hardware access to LLMs usually ends in real-world destruction.",
+      "caption": "Paying to submit QA diagnostics.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "Anthropic gets automated bug reports paid for out of your token budget.",
       "score": 8.0,
-      "editor": "Format used correctly and tells an instantly visual, funny story about autonomous AI tools.",
+      "editor": "Instantly funny and hits the exact pain point of AI tools burning user tokens for telemetry.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "initial public offering",
-      "where": "IN",
+      "trend": "renaissance",
+      "where": "US",
       "pool": "current",
-      "context": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
-      "template_id": "124822590",
-      "template": "Left Exit 12 Off Ramp",
-      "maker": "https://imgflip.com/memegenerator/124822590",
+      "context": "Most beautiful subway station Bronx",
+      "template_id": "93895088",
+      "template": "Expanding Brain",
+      "maker": "https://imgflip.com/memegenerator/93895088",
       "boxes": [
-        "Vest and wait for IPO",
-        "Rage quit over PR review",
-        "Senior Dev"
+        "jQuery spaghetti",
+        "React SPA bundle",
+        "Micro-frontend mesh",
+        "Vanilla HTML server response"
       ],
-      "caption": "Unvested equity means nothing when someone leaves tabs in your codebase.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
-      "why": "Engineers throw away huge financial payoffs over tiny daily code frustrations.",
-      "score": 8.0,
-      "editor": "Extremely relatable senior dev trope; format executed properly.",
+      "caption": "The web dev framework renaissance.\n\n#programmerhumor #techmemes #codingmemes #devlife #memes",
+      "why": "The full cycle of frontend development returning to plain server-rendered HTML after years of framework complexity.",
+      "score": 6.0,
+      "editor": "Fun subversion of the expanding brain format, ending on raw HTML as the ultimate tech.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "satyanarayana raju",
+      "title": "gukesh vs sindarov game 11",
       "where": "IN"
     },
     {
-      "title": "madurai",
-      "where": "IN"
-    },
-    {
-      "title": "lottery live",
-      "where": "IN"
-    },
-    {
-      "title": "initial public offering",
-      "where": "IN"
-    },
-    {
-      "title": "ravi pradosh vrat katha",
-      "where": "IN"
-    },
-    {
-      "title": "athletic vs real madrid",
+      "title": "mie vs gg",
       "where": "IN"
     },
     {
@@ -93,84 +79,84 @@
       "where": "IN"
     },
     {
-      "title": "collier wnba",
+      "title": "nicola coughlan",
       "where": "US"
     },
     {
-      "title": "nfl week 13",
+      "title": "taxes",
       "where": "US"
     },
     {
-      "title": "crypto bitcoin",
+      "title": "kate flannery",
       "where": "US"
     },
     {
-      "title": "tomorrows-top 25 today",
+      "title": "ncaa net rankings",
       "where": "US"
     },
     {
-      "title": "gta vi game",
+      "title": "net rankings college basketball",
       "where": "US"
     },
     {
-      "title": "san antonio marathon",
+      "title": "net rankings",
       "where": "US"
     },
     {
-      "title": "the gilded age episode 6",
+      "title": "emily blunt",
       "where": "US"
     },
     {
-      "title": "page six",
+      "title": "college basketball top 25",
       "where": "US"
     },
     {
-      "title": "osasuna vs elche",
+      "title": "renaissance",
       "where": "US"
     },
     {
-      "title": "usher & chris brown",
+      "title": "nebraska cornhuskers women's volleyball",
       "where": "US"
     },
     {
-      "title": "Embedded Rust from Scratch",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
       "where": "tech"
     },
     {
-      "title": "One Research Loop on Three Native Agent Stacks: Google ADK, Strands and Microsoft Agent Framework Compared",
+      "title": "The Last Human Release of SQLite",
       "where": "tech"
     },
     {
-      "title": "Anthropic is not living up to its ideals",
+      "title": "Testing bug reports that never touched a SQLite database",
       "where": "tech"
     },
     {
-      "title": "The bitter lesson for agent memory",
+      "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
       "where": "tech"
     },
     {
-      "title": "I gave Claude a $100 drone and some instructions",
+      "title": "9 Best LLM Gateways",
       "where": "tech"
     },
     {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
       "where": "tech"
     },
     {
-      "title": "Why not rewrite ESLint in Rust?",
+      "title": "Build a Production E-Commerce AI Agent with MCP, Claude, and AWS Strands",
       "where": "tech"
     },
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "title": "Claude Code Function Calling vs MCP Tools in 2026: Why the Protocol Matters More Than the Model",
       "where": "tech"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 8/10 (Great contrast between ancient Perl monoliths and fragile modern AI context windows.): Buff Doge vs. Cheems, Legacy codebase / Built in 2012 by one guy in Perl / AI coding agent / OOMs on l",
-    "editor 8/10 (Spot-on Roll Safe logic applied cleanly to embedded dev struggles.): Roll Safe Think About It, Can't suffer memory leaks in production / If the chip doesn't have enough RAM to",
-    "editor 5/10 (Gets a mild smile, but the third panel punchline feels a bit generic.): Panik Kalm Panik, New crypto vulnerability dropped / Vendors say it is not urgent / They said that",
-    "editor 4/10 (The logic breaks down—pushing an API key doesn't crash global Bitcoin market prices.): Woman Yelling At Cat, Bitcoin dropped because of AI encryption fears! / I dropped it by pushing my API",
-    "editor 5/10 (Format is fine, but missing deadlines is a pretty generic joke.): Epic Handshake, GTA VI developers / Enterprise web developers / Missing release deadlines"
+    "editor 5/10 (A decent smile about SQLite's legendary maintenance, though the format is a bit dry.): Always Has Been, Wait, SQLite was written by a human? / Always has been",
+    "editor 6/10 (Solid commentary on the endless meta-layers of AI-generated repository files.): They're The Same Picture, AI-generated code / AI-generated AGENTS.md",
+    "editor 4/10 (A bit wordy and relies on the caption to land the joke about standard API plumbing.): Two Buttons, Function calling / MCP tools protocol / Dev picking JSON syntax",
+    "editor 2/10 (Retells a tax headline rather than a developer-specific joke; GPUs for compiles is a weak stretch.): Panik Kalm Panik, It is tax season / I can write off my desk setup / IRS asks why I need 4 GPUs",
+    "editor 3/10 (Forces a random chess headline into a template where it doesn't quite fit naturally.): I Bet He's Thinking About Other Women, I bet he's thinking about other women / If I blunder this PR do I resign like in"
   ]
 }
