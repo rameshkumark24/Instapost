@@ -1947,7 +1947,7 @@ class MemeIdeas(unittest.TestCase):
         drake = self.BY_ID[DRAKE]
         self.assertIn(drake.how, text)
         self.assertIn("1) what he refuses: the sensible option, up to 45 characters", text)
-        self.assertIn('Example: "Fixing the flaky test" / "Adding a retry and moving on"', text)
+        self.assertIn('Example: "Going to bed on time" / "One more episode at 2 AM"', text)
         for tid in ("[T1]", "[T2]", "[T3]", "[G1]"):
             self.assertIn(tid, text)
         self.assertIn("Write 5 candidates", text)
@@ -2357,6 +2357,19 @@ class MemeFormatsLibrary(unittest.TestCase):
                 geo = meme_render.layout(f)
                 self.assertEqual(geo["cw"], 1080)
                 self.assertTrue(preflight.ratio_ok(geo["cw"], geo["ch"]))
+
+    def test_no_worked_example_is_a_developer_joke(self):
+        # The examples teach the writer the page's voice. Until 7 Dec 2026 every
+        # one was a developer joke, and so was every meme, even those on a trend.
+        import re
+        dev = re.compile(r"\b(code|coding|bugs?|deploy\w*|prod|production|PRs?|tests?|git|APIs?|framework|"
+                         r"server|CI|docs|README|npm|compil\w*|refactor\w*|rollback|merge|commits?|"
+                         r"stack overflow|JS|javascript|AI|ChatGPT|backend|frontend|devs?|developers?|"
+                         r"programm\w*|database|node_modules|flaky|error message|auth|if statements?|machine)\b",
+                         re.I)
+        for f in self.formats:
+            with self.subTest(f.name):
+                self.assertIsNone(dev.search(" / ".join(f.example)))
 
     def test_no_format_is_named_for_an_off_limits_subject(self):
         for f in self.formats:
