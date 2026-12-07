@@ -1,4 +1,4 @@
-"""Daily memes: trends in, the editor's best three out to Telegram, drawn.
+"""Daily memes: India's and the US's trends in, the editor's best two out to Telegram, drawn.
 
 Runs after the two cards, and never touches Instagram. Each meme arrives as a
 finished image with its caption; one that cannot be drawn to standard arrives
@@ -38,7 +38,7 @@ def main() -> int:
         log.info("meme ideas for %s", today)
 
         stage = "trends"
-        found, problems = trends.gather(today)
+        found, problems = trends.gather()
         entries = memes.load_log()
         fresh = memes.usable(found, memes.recent(entries, "trend", cfg.MEME_TREND_COOLDOWN_DAYS, today))
         if not fresh:
@@ -92,7 +92,7 @@ def main() -> int:
 def _render(ideas: list[dict], problems: list[str], draw=None) -> dict[int, Path]:
     """Finished images by idea number, for the memes that could be drawn.
 
-    Kept out of dist/: the images go to Telegram and nowhere else, and three a
+    Kept out of dist/: the images go to Telegram and nowhere else, and two a
     day committed to git would grow the repo for nothing. The drawing is
     deterministic, so ideas.json is enough to draw any of them again. A meme
     that cannot be drawn -- or a browser that will not start -- costs the day

@@ -1,13 +1,12 @@
-"""What people are talking about today, for the memes.
+"""What people in India and the US are searching for today, for the memes.
 
-Two inputs, both official and keyless:
-
-  * Google Trends' daily RSS, per country: the searches that spiked today;
-  * today's top tech stories, which the news build has already harvested and
-    scored, and leaves in dist/news/trending.json.
+Google Trends' daily RSS, one feed per country, official and keyless: the
+searches that spiked today, each with a headline saying why. Until 7 Dec 2026
+the memes also read the day's tech stories, which the news build leaves in
+dist/news/trending.json; they no longer do.
 
 The formats the memes are drawn on are not fetched: they are a fixed, measured
-set in meme_formats.py. A source that fails is logged and left out.
+set in meme_formats.py. A feed that fails is logged and left out.
 """
 from __future__ import annotations
 
@@ -35,7 +34,7 @@ TECH_FILE = ROOT / "dist" / "news" / "trending.json"
 @dataclass(frozen=True)
 class Trend:
     title: str
-    where: str              # "IN", "US", or "tech"
+    where: str              # the country it is trending in: "IN" or "US"
     context: str = ""       # a headline saying why it is trending
     traffic: str = ""       # Google's rough search count, such as "200K+"
 
@@ -89,7 +88,7 @@ def tech_stories(today: date) -> list[Trend]:
     ]
 
 
-def gather(today: date) -> tuple[list[Trend], list[str]]:
+def gather() -> tuple[list[Trend], list[str]]:
     """Every trend that could be fetched, and what could not."""
     trends: list[Trend] = []
     problems: list[str] = []
@@ -101,8 +100,4 @@ def gather(today: date) -> tuple[list[Trend], list[str]]:
         except Exception as exc:
             log.warning("google trends %s failed: %s", geo, exc)
             problems.append(f"Google Trends {geo} unavailable ({type(exc).__name__})")
-
-    tech = tech_stories(today)
-    log.info("tech stories from today's news build: %d", len(tech))
-    trends += tech
     return trends, problems

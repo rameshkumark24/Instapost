@@ -211,22 +211,22 @@ FLIRT_HASHTAGS = [
 ]
 
 # --- memes -------------------------------------------------------------------
-# The third segment. Every meme is a joke about developer life, hung on
-# something people are talking about today, on a format they already know --
-# drawn here, ready to post. The formats themselves, and where every word
-# goes on each, are in meme_formats.py.
+# The third segment. Every meme is about something people in India or the US
+# are searching for today, written for the people there, on a format they
+# already know -- drawn here, ready to post. The formats themselves, and where
+# every word goes on each, are in meme_formats.py. Until 7 Dec 2026 they were
+# developer jokes, three a day, and they had stopped landing.
 
-# How many ideas come from each pool: today's tech news (the stories the news
-# build scored), and searches trending outside tech, turned into a dev joke.
-# When a pool is empty on the day -- Google unreachable, say -- the other one
-# makes up the total.
-MEME_MIX = {"tech": 2, "current": 1}
+# Memes a day from each country's trends, in the order they arrive. India is
+# home; the US sets most of the internet's meme agenda. Two a day, not three:
+# fewer and better. When one country's feed is empty on the day -- Google
+# unreachable, say -- the other makes up the total.
+MEME_MIX = {"IN": 1, "US": 1}
 MEME_IDEAS = sum(MEME_MIX.values())
 
-# Google Trends countries. India is home; the US sets most of the internet's
-# meme agenda.
-MEME_TREND_GEOS = ["IN", "US"]
-MEME_TRENDS_PER_GEO = 10            # the daily feed carries about ten
+# Google Trends countries: the same two, so no country is fetched without a share.
+MEME_TREND_GEOS = list(MEME_MIX)
+MEME_TRENDS_PER_GEO = 10            # the daily feed carries ten
 MEME_TECH_STORIES = 8               # top-scored stories the news build leaves behind
 # Where tech meme hooks come from: Hacker News, Lobsters, DEV, and the tech
 # sites in RSS_FEEDS. GitHub repos and arXiv papers score well as news but make
@@ -239,13 +239,14 @@ MEME_TECH_SOURCES = {"hn", "lobsters", "devto", "rss"}
 MEME_MIN_FIT = 0.25
 MEME_ATTEMPTS = 2                   # writer calls a day before giving up
 
-# The writer drafts more than the day needs -- twice each pool's share, plus
-# one -- and the editor's scores pick the day's memes from them. A pool keeps
-# its share only with memes scored GOOD or better; every other place goes to
-# the best of the rest from either pool, so a passable joke on one side gives
-# its place to a stronger one on the other. Below FLOOR a meme goes out only
-# on a day that would otherwise have none.
-MEME_CANDIDATES_PER_IDEA = 2
+# The writer drafts more than the day needs -- three times each country's
+# share, plus one: eight for the day's two places -- and the editor's scores
+# pick the day's memes from them. A country keeps its share only with memes
+# scored GOOD or better; every other place goes to the best of the rest from
+# either country, so a passable joke on one side gives its place to a stronger
+# one on the other. Below FLOOR a meme goes out only on a day that would
+# otherwise have none.
+MEME_CANDIDATES_PER_IDEA = 3
 MEME_GOOD_SCORE = 6
 # The editor's rubric puts 1 to 4 in its "bad" band: a retold headline, a
 # format used backwards, a fact wrong. Five 4/10 memes went out between 3 and
@@ -254,7 +255,7 @@ MEME_GOOD_SCORE = 6
 MEME_FLOOR_SCORE = 5
 
 # Fewer valid candidates than this and the writer is asked once more, for
-# stories it has not used yet: the editor needs a real choice. On the 6 of 18
+# trends it has not used yet: the editor needs a real choice. On the 6 of 18
 # days from 2 to 19 Nov 2026 that came back with five or fewer, the weakest
 # meme sent averaged 4.7/10; on the other 12, 6.75.
 MEME_MIN_CANDIDATES = 6
@@ -269,7 +270,10 @@ MEME_TEMPLATE_COOLDOWN_DAYS = 3     # a format used this week is not offered aga
 MEME_MIN_FORMATS = 10               # ...unless that would leave fewer than this
 MEME_LOG_DAYS = 30
 
-MEME_HASHTAGS = ["#programmerhumor", "#techmemes", "#codingmemes", "#devlife", "#memes"]
+# A meme's caption carries its country's tags, then the general ones,
+# HASHTAG_COUNT in all: the country's come first, so the count never cuts them.
+MEME_HASHTAGS = ["#memes", "#funnymemes", "#relatable", "#memesdaily", "#trending"]
+MEME_COUNTRY_HASHTAGS = {"IN": ["#indianmemes", "#desimemes"], "US": ["#americanmemes", "#usa"]}
 
 # What a meme page never jokes about, however the model frames it. Checked
 # against each trend, its headline, and every word of every idea -- and the

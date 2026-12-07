@@ -72,7 +72,7 @@ def handoff(post: dict, image: Path) -> None:
     _post("sendMessage", {"text": post["caption"], "disable_web_page_preview": "true"})
 
 
-_WHERE = {"IN": "India", "US": "US", "tech": "Tech"}
+_WHERE = {"IN": "India", "US": "US"}
 
 
 def meme_ideas(ideas: list[dict], trends: list, day, problems: list[str],
@@ -87,7 +87,7 @@ def meme_ideas(ideas: list[dict], trends: list, day, problems: list[str],
     images = images or {}
     lines = [f"<b>Meme ideas · {day:%a %d %b}</b>"]
     for where, label in _WHERE.items():
-        titles = [_short(t.title) for t in trends if t.where == where][: 4 if where == "tech" else 6]
+        titles = [_short(t.title) for t in trends if t.where == where][:6]
         if titles:
             lines.append(f"<i>{label}:</i> {_esc(' · '.join(titles))}")
     if problems:
@@ -107,8 +107,7 @@ def _idea_lines(n: int, idea: dict, with_why: bool = True) -> list[str]:
     # 4/10 used to arrive looking exactly like a 9/10.
     lines = [
         f"<b>{n}. {_esc(idea['template'])}</b> · {_mark(idea)}",
-        f"on <i>{_esc(idea['trend'])}</i> "
-        f"({'tech news' if idea['pool'] == 'tech' else 'trending in ' + _esc(_WHERE.get(idea['where'], idea['where']))})",
+        f"on <i>{_esc(idea['trend'])}</i> (trending in {_esc(_WHERE.get(idea['where'], idea['where']))})",
         "",
         *(f"Box {i}: <code>{_esc(b)}</code>" for i, b in enumerate(idea["boxes"], 1)),
     ]

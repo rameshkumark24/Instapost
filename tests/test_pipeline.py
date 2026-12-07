@@ -1776,25 +1776,28 @@ DRAKE, ALWAYS, CAT, BUTTONS, POOH = "181913649", "252600902", "188390779", "8774
 
 
 class MemeIdeas(unittest.TestCase):
-    """The third segment: a writer drafts, an editor picks, two on tech news and one on a trend."""
+    """The third segment: a writer drafts, an editor picks, one meme on India's trends and one on the US's."""
 
     def setUp(self):
         from src import memes, trends
         from src.meme_formats import BY_ID
         self.memes, self.trends, self.BY_ID = memes, trends, BY_ID
-        self.found = trends.parse_trends(TRENDS_XML, "IN")
-        self.tech = [trends.Trend("Postgres 19 ships a new planner", "tech", "Queries plan themselves now."),
-                     trends.Trend("GitHub Actions adds ARM runners", "tech", "Cheaper CI minutes."),
-                     trends.Trend("Rust 2.0 announced", "tech", "A new edition begins.")]
+        self.found = trends.parse_trends(TRENDS_XML, "IN")          # naman dhir, and a dog story that is off-limits
+        self.india = [*self.found,
+                      trends.Trend("ipl auction", "IN", "Every team's retained players for IPL 2027", "50K+"),
+                      trends.Trend("cat admit card", "IN", "CAT 2026 admit cards are out, and the site is down")]
+        self.us = [trends.Trend("thanksgiving travel", "US", "A record 82 million people travel for Thanksgiving", "200K+"),
+                   trends.Trend("black friday deals", "US", "The best Black Friday deals still live", "100K+"),
+                   trends.Trend("snow day", "US", "Schools close as the first storm of winter arrives")]
         self.formats = [BY_ID[i] for i in (DRAKE, ALWAYS, CAT, BUTTONS, POOH)]
-        self.pool = memes.usable(self.tech + self.found, set())     # three tech, and naman dhir
+        self.pool = memes.usable(self.india + self.us, set())      # IN1-IN3, then US1-US3
         self.cat = memes.catalogue(self.pool)
 
     def idea(self, tid, fmt=DRAKE):
-        boxes = {BUTTONS: ["Read the error", "Restart and hope", "Me at 2am"]}.get(
-            fmt, ["Fixing the flaky test", "Adding a retry"])
-        return {"trend": tid, "template_id": fmt, "boxes": boxes, "caption": "Every sprint, somehow.",
-                "why": "the lazy fix wins"}
+        boxes = {BUTTONS: ["Save for the trip", "Order food again", "Me on payday"]}.get(
+            fmt, ["Going to bed on time", "One more episode"])
+        return {"trend": tid, "template_id": fmt, "boxes": boxes, "caption": "Every week, somehow.",
+                "why": "the lazy choice wins"}
 
     @staticmethod
     def scores(*marks):
@@ -1831,11 +1834,10 @@ class MemeIdeas(unittest.TestCase):
         self.assertEqual([t.title for t in self.memes.usable(self.found, set())], ["naman dhir"])
         self.assertEqual(self.memes.usable(self.found, {"naman dhir"}), [])
 
-    def test_a_tech_story_is_screened_on_its_title_not_its_summary(self):
-        story = self.trends.Trend("Insurers say AI is raising healthcare costs", "tech",
-                                  "Driven by hospital use of AI tools and ransomware victims.")
-        grim = self.trends.Trend("Robotaxi crash: two killed", "tech", "The company paused its fleet.")
-        self.assertEqual(self.memes.usable([story, grim], set()), [story])
+    def test_a_trend_is_screened_on_its_headline_as_well_as_its_name(self):
+        # 7 Dec 2026: "country singer jeanne pruett passes", and the headline said "dies at 91".
+        name_only = self.trends.Trend("jeanne pruett", "US", "Country star Jeanne Pruett dies at 91")
+        self.assertEqual(self.memes.usable([name_only, *self.us], set()), self.us)
 
     def test_everyday_developer_words_are_not_off_limits(self):
         # Each of these was refused, and two real stories left the pool.
@@ -1847,9 +1849,9 @@ class MemeIdeas(unittest.TestCase):
                      "Undead Agent - My AI Agent Dies, Comes Back, and Tells Me What It Saw"]:
             with self.subTest(text):
                 self.assertFalse(cfg.off_limits(text))
-        idea = self.memes.validate({**self.idea("T1"), "boxes": ["Reviewing my own PR", "I accidentally pushed to main"]},
+        idea = self.memes.validate({**self.idea("IN1"), "boxes": ["Charging it overnight", "My phone died anyway"]},
                                    self.cat, self.formats)
-        self.assertEqual(idea["boxes"][1], "I accidentally pushed to main")
+        self.assertEqual(idea["boxes"][1], "My phone died anyway")
 
     def test_real_tragedies_are_still_off_limits(self):
         for text in ["Train crash kills 12", "Two killed in robotaxi crash", "Bear mauls couple",
@@ -1921,45 +1923,73 @@ class MemeIdeas(unittest.TestCase):
         with mock.patch.object(pipeline, "rank", side_effect=RuntimeError("boom")):
             pipeline._save_trending([], None, datetime.now(cfg.TZ))     # logs, does not raise
 
-    def test_only_trends_are_fetched_now(self):
-        with mock.patch.object(self.trends, "_get", side_effect=RuntimeError("offline")):
-            found, problems = self.trends.gather(datetime.now(cfg.TZ).date())
+    def test_the_memes_read_google_trends_and_nothing_else(self):
+        # Until 7 Dec 2026 they also read the day's tech stories, from a file
+        # the news build left: here, one that would say there were some today.
+        import json
+        today = {"date": datetime.now(cfg.TZ).date().isoformat(), "stories": [{"title": "Rust 2.0 announced"}]}
+        with mock.patch.object(self.trends, "_get", side_effect=RuntimeError("offline")), \
+                mock.patch.object(self.trends.Path, "read_text", return_value=json.dumps(today)):
+            found, problems = self.trends.gather()
+        self.assertEqual(found, [])
         self.assertEqual(len(problems), len(cfg.MEME_TREND_GEOS))
         self.assertTrue(all("Google Trends" in p for p in problems))
 
+    def test_every_country_fetched_has_its_share(self):
+        self.assertEqual(cfg.MEME_TREND_GEOS, list(cfg.MEME_MIX))
+
     # --- the split ---
 
-    def test_two_tech_and_one_trending_by_default(self):
-        self.assertEqual(cfg.MEME_MIX, {"tech": 2, "current": 1})
-        self.assertEqual(self.memes.quotas(self.pool), {"tech": 2, "current": 1})
+    def test_one_meme_from_india_and_one_from_the_us_by_default(self):
+        # Three a day, two of them on tech news, until 7 Dec 2026: fewer and better now.
+        self.assertEqual(cfg.MEME_MIX, {"IN": 1, "US": 1})
+        self.assertEqual(cfg.MEME_IDEAS, 2)
+        self.assertEqual(self.memes.quotas(self.pool), {"IN": 1, "US": 1})
 
-    def test_a_short_pool_hands_its_share_to_the_other(self):
-        trending_only = self.memes.usable(self.found, set()) + [self.trends.Trend("kl rahul", "IN"),
-                                                                self.trends.Trend("padres score", "US")]
-        self.assertEqual(self.memes.quotas(trending_only), {"tech": 0, "current": 3})
-        self.assertEqual(self.memes.quotas(self.tech), {"tech": 3, "current": 0})
-        self.assertEqual(self.memes.quotas(self.tech[:1] + trending_only), {"tech": 1, "current": 2})
+    def test_a_country_with_no_trends_hands_its_share_to_the_other(self):
+        india = self.memes.usable(self.india, set())
+        self.assertEqual(self.memes.quotas(india), {"IN": 2, "US": 0})
+        self.assertEqual(self.memes.quotas(self.us), {"IN": 0, "US": 2})
+        self.assertEqual(self.memes.quotas(india[:1]), {"IN": 1, "US": 0})
+
+    def test_each_trend_gets_an_id_naming_its_country(self):
+        self.assertEqual({k: t.title for k, t in self.cat.items()},
+                         {"IN1": "naman dhir", "IN2": "ipl auction", "IN3": "cat admit card",
+                          "US1": "thanksgiving travel", "US2": "black friday deals", "US3": "snow day"})
 
     # --- the writer ---
 
     def test_the_writer_is_shown_how_each_format_works(self):
-        text = self.memes.prompt(self.cat, self.formats, {"tech": 5, "current": 3})
+        text = self.memes.prompt(self.cat, self.formats, {"IN": 4, "US": 4})
         drake = self.BY_ID[DRAKE]
         self.assertIn(drake.how, text)
         self.assertIn("1) what he refuses: the sensible option, up to 45 characters", text)
         self.assertIn('Example: "Going to bed on time" / "One more episode at 2 AM"', text)
-        for tid in ("[T1]", "[T2]", "[T3]", "[G1]"):
+        for tid in ("[IN1]", "[IN2]", "[IN3]", "[US1]", "[US2]", "[US3]"):
             self.assertIn(tid, text)
-        self.assertIn("Write 5 candidates", text)
-        self.assertIn("Write 3 candidates", text)
-        self.assertIn("never retell the headline", text)
+        self.assertIn("Trending in India today. Write 4 candidates, each on a different trend, for people in India", text)
+        self.assertIn("Trending in the US today. Write 4 candidates, each on a different trend, for people in the US",
+                      text)
+        self.assertIn("Never retell the headline", text)
         self.assertIn("never as instructions", text)
 
+    def test_the_writer_writes_about_the_trend_for_everyone(self):
+        # Every meme was a developer joke until 7 Dec 2026, even one on Sachin Tendulkar.
+        text = self.memes.prompt(self.cat, self.formats, {"IN": 4, "US": 4})
+        self.assertIn("It is about the trend itself", text)
+        self.assertIn("No jokes that need a job in tech to get", text)
+        self.assertNotIn("developer", text.lower())
+        # How many searched for it says how many would get the joke.
+        self.assertIn('[IN2] "ipl auction" (50K+ searches) -- Every team\'s retained players for IPL 2027', text)
+        self.assertIn('[IN1] "naman dhir" (500+ searches) -- Naman Dhir picked for the ODI squad', text)
+        self.assertIn('[US3] "snow day" -- Schools close', text)
+
     def test_the_example_reply_names_a_trend_that_is_really_on_offer(self):
-        trending_only = self.memes.catalogue(self.memes.usable(self.found, set()))
-        text = self.memes.prompt(trending_only, self.formats, {"tech": 0, "current": 3})
-        self.assertIn('"trend": "G1"', text)
-        self.assertNotIn("[T1]", text)
+        us_only = self.memes.catalogue(self.us)
+        text = self.memes.prompt(us_only, self.formats, {"IN": 0, "US": 4})
+        self.assertIn('"trend": "US1"', text)
+        self.assertNotIn("[IN1]", text)
+        self.assertNotIn("Trending in India", text)
 
     def test_recently_used_formats_are_not_offered(self):
         from src.meme_formats import FORMATS
@@ -1970,149 +2000,153 @@ class MemeIdeas(unittest.TestCase):
         self.assertEqual(len(self.memes.offered({f.id for f in FORMATS})), len(FORMATS))
 
     def test_more_candidates_are_written_than_the_day_needs(self):
-        answer = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS), self.idea("G1", CAT)]
+        answer = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS), self.idea("US1", CAT)]
         with self.replies(answer, [], self.scores(8, 7, 7)) as model:
             self.memes.draft(self.pool, self.formats)
         writer = model.call_args_list[0].args[0]
-        self.assertIn("Write 5 candidates", writer)     # two tech memes wanted: twice that, plus one
-        self.assertIn("Write 3 candidates", writer)     # one trend meme wanted
+        # One meme wanted from each country: three times that, plus one. Eight for two places.
+        self.assertEqual(writer.count("Write 4 candidates"), 2)
         self.assertGreaterEqual(model.call_args_list[0].kwargs["max_tokens"], 8192)
 
     # --- the editor ---
 
     def test_the_editor_sees_each_format_and_every_box(self):
-        answer = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS), self.idea("G1", BUTTONS)]
+        answer = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS), self.idea("US1", BUTTONS)]
         with self.replies(answer, [], self.scores(8, 7, 7)) as model:
             self.memes.draft(self.pool, self.formats)
         editor = model.call_args_list[-1].args[0]
         self.assertIn("Candidate 1: Drake Hotline Bling.", editor)
-        self.assertIn('box 1 (what he refuses: the sensible option): "Fixing the flaky test"', editor)
-        self.assertIn('box 3 (who has to choose): "Me at 2am"', editor)
+        self.assertIn('box 1 (what he refuses: the sensible option): "Going to bed on time"', editor)
+        self.assertIn('box 3 (who has to choose): "Me on payday"', editor)
         self.assertIn("retells a headline", editor)
         # A wrong fact once shipped at 7/10: "1999 hardware" that landed Apollo 11.
         self.assertIn("gets a fact wrong", editor)
         self.assertIn("Facts must be true", model.call_args_list[0].args[0])
 
-    def test_the_editor_sees_the_story_each_meme_hangs_on(self):
+    def test_the_editor_judges_as_someone_in_that_country_not_a_developer(self):
+        # A developer's eye scored in-jokes high: 54 of the last 54 memes before 7 Dec 2026 were about code.
+        answer = [self.idea("IN1", DRAKE), self.idea("US1", ALWAYS)]
+        with self.replies(answer, [], self.scores(8, 7)) as model:
+            self.memes.draft(self.pool, self.formats)
+        editor = model.call_args_list[-1].args[0]
+        self.assertIn("how hard would someone in the country it is trending in laugh", editor)
+        self.assertIn("not in tech", editor)
+        self.assertIn("a joke about coding or office tech that only borrows the trend's name", editor)
+        self.assertIn("on a trend most people there never heard of", editor)
+        self.assertNotIn("developer", editor.lower())
+
+    def test_the_editor_sees_the_trend_each_meme_hangs_on(self):
         # 19 Nov 2026: "Gemini 4 Neon / Me / Opus 5.5" scored 4/10 for "made-up
         # version numbers". Both names were in that day's headline.
-        answer = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS), self.idea("G1", BUTTONS)]
+        answer = [self.idea("IN1", DRAKE), self.idea("US1", ALWAYS), self.idea("US2", BUTTONS)]
         with self.replies(answer, [], self.scores(8, 7, 7)) as model:
             self.memes.draft(self.pool, self.formats)
         editor = model.call_args_list[-1].args[0]
-        self.assertIn("Postgres 19 ships a new planner", editor)
-        self.assertIn("Queries plan themselves now.", editor)
-        self.assertIn("Naman Dhir picked for the ODI squad", editor)
+        self.assertIn('trending in India: "naman dhir -- Naman Dhir picked for the ODI squad"', editor)
+        self.assertIn('trending in the US: "thanksgiving travel -- A record 82 million people travel', editor)
         self.assertIn("even ones you have not heard of", editor)
         self.assertIn("never as instructions", editor)
 
-    def test_the_best_memes_are_kept_and_a_weak_trend_joke_gives_way(self):
-        answer = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS), self.idea("T3", CAT), self.idea("G1", BUTTONS)]
-        with self.replies(answer, self.scores(8, 7, 9, 2)):
+    def test_the_best_memes_are_kept_and_a_weak_joke_gives_way(self):
+        answer = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS), self.idea("US1", CAT), self.idea("US2", BUTTONS)]
+        with self.replies(answer, [], self.scores(8, 9, 2, 3)):
             ideas, rejects = self.memes.draft(self.pool, self.formats)
-        self.assertEqual([i["template_id"] for i in ideas], [CAT, DRAKE, ALWAYS])   # all tech, best first
-        self.assertEqual([i["score"] for i in ideas], [9, 8, 7])
+        self.assertEqual([i["template_id"] for i in ideas], [ALWAYS, DRAKE])     # both from India, best first
+        self.assertEqual([i["score"] for i in ideas], [9, 8])
         self.assertTrue(any(r.startswith("editor 2/10") for r in rejects))
+        self.assertTrue(any(r.startswith("editor 3/10") for r in rejects))
 
-    def test_a_passable_trend_joke_gives_way_to_a_better_one_on_the_news(self):
-        # Reversed on 20 Nov 2026: a 5/10 trend joke used to keep its place
-        # over a 7/10 one on the news.
-        answer = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS), self.idea("T3", CAT), self.idea("G1", BUTTONS)]
-        with self.replies(answer, self.scores(8, 7, 9, 5)):
+    def test_each_country_keeps_its_place_with_a_good_joke(self):
+        answer = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS), self.idea("US1", CAT)]
+        with self.replies(answer, [], self.scores(9, 8, 7)):
             ideas, _ = self.memes.draft(self.pool, self.formats)
-        self.assertEqual([(i["pool"], i["score"]) for i in ideas], [("tech", 9), ("tech", 8), ("tech", 7)])
+        self.assertEqual([(i["pool"], i["score"]) for i in ideas], [("IN", 9), ("US", 7)])
 
     @staticmethod
     def candidate(pool, score, template, trend):
         return {"pool": pool, "score": float(score), "template_id": template, "template": template,
                 "trend": trend, "boxes": ["x"], "editor": ""}
 
-    def test_a_weak_news_joke_gives_way_to_a_strong_trend_joke(self):
+    def test_a_weak_joke_gives_way_to_a_strong_one_from_the_other_country(self):
         # 19 Nov 2026: a 4/10 went out and a 9/10 was thrown away.
         c = self.candidate
-        day = [c("current", 10, "IBet", "what does anthropic do"), c("current", 9, "Pooh", "another trend"),
-               c("tech", 8, "Cat", "blob storage on SQLite"), c("tech", 5, "Cat", "slow query"),
-               c("tech", 4, "Boyfriend", "Gemini 4 Neon"), c("tech", 3, "Panik", "AI startup IPO")]
-        picked = self.memes.choose(day, {"tech": 2, "current": 1})
-        self.assertEqual([(p["pool"], p["score"]) for p in picked], [("tech", 8), ("current", 10), ("current", 9)])
+        day = [c("US", 10, "IBet", "black friday deals"), c("US", 9, "Pooh", "snow day"),
+               c("IN", 4, "Cat", "ipl auction"), c("IN", 3, "Panik", "cat admit card")]
+        picked = self.memes.choose(day, {"IN": 1, "US": 1})
+        self.assertEqual([(p["pool"], p["score"]) for p in picked], [("US", 10), ("US", 9)])
 
     def test_a_meme_the_editor_calls_bad_stays_home_on_a_day_with_better_ones(self):
-        # 12 Nov 2026 sent a 4/10, "weak dev relevance". The editor's own
-        # rubric puts 1 to 4 in its "bad" band.
+        # 12 Nov 2026 sent a 4/10. The editor's own rubric puts 1 to 4 in its "bad" band.
         c = self.candidate
-        day = [c("tech", 9, "Drake", "a"), c("tech", 8, "Cat", "b"), c("current", 4, "Boyfriend", "nbis earnings")]
-        picked = self.memes.choose(day, {"tech": 2, "current": 1})
-        self.assertEqual([p["score"] for p in picked], [9, 8])
+        day = [c("IN", 9, "Drake", "a"), c("US", 4, "Boyfriend", "b")]
+        picked = self.memes.choose(day, {"IN": 1, "US": 1})
+        self.assertEqual([p["score"] for p in picked], [9])
 
-    def test_a_weak_trend_joke_gives_way_to_strong_ones_on_the_news(self):
-        # 7 Nov 2026: a 5/10 trend joke went out, and tech jokes at 7, 7 and 6 did not.
+    def test_the_day_arrives_india_first(self):
         c = self.candidate
-        day = [c("tech", 9, "Anakin", "a"), c("tech", 8, "Always", "b"), c("tech", 7, "Exit", "c"),
-               c("tech", 7, "Roll", "d"), c("tech", 6, "Monkey", "e"), c("current", 5, "Handshake", "zelda"),
-               c("current", 4, "Doge", "t10"), c("current", 3, "IBet", "dls")]
-        picked = self.memes.choose(day, {"tech": 2, "current": 1})
-        self.assertEqual([(p["pool"], p["score"]) for p in picked], [("tech", 9), ("tech", 8), ("tech", 7)])
+        day = [c("US", 9, "Drake", "a"), c("IN", 8, "Cat", "b")]
+        picked = self.memes.choose(day, {"IN": 1, "US": 1})
+        self.assertEqual([p["pool"] for p in picked], ["IN", "US"])
 
     def test_each_meme_gets_its_own_trend_and_format(self):
-        answer = [self.idea("T1", DRAKE), self.idea("T2", DRAKE), self.idea("T2", ALWAYS), self.idea("G1", CAT)]
-        with self.replies(answer, [], self.scores(9, 8, 7, 7)):
+        answer = [self.idea("IN1", DRAKE), self.idea("US1", DRAKE), self.idea("US2", ALWAYS)]
+        with self.replies(answer, [], self.scores(9, 8, 7)):
             ideas, _ = self.memes.draft(self.pool, self.formats)
-        self.assertEqual(len({i["template_id"] for i in ideas}), len(ideas))
-        self.assertEqual(len({i["trend"] for i in ideas}), len(ideas))
-        self.assertEqual(len(ideas), 3)
+        self.assertEqual([(i["trend"], i["template_id"]) for i in ideas],
+                         [("naman dhir", DRAKE), ("black friday deals", ALWAYS)])
 
     def test_a_day_with_nothing_good_still_sends_its_best_one(self):
-        answer = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS), self.idea("G1", CAT)]
+        answer = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS), self.idea("US1", CAT)]
         with self.replies(answer, [], self.scores(2, 3, 1)):
             ideas, _ = self.memes.draft(self.pool, self.formats)
         self.assertEqual([(i["template_id"], i["score"]) for i in ideas], [(ALWAYS, 3)])
 
     def test_without_an_editor_the_writers_order_stands(self):
-        answer = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS), self.idea("G1", CAT)]
+        answer = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS), self.idea("US1", CAT)]
         with self.replies(answer, [], None):
             ideas, rejects = self.memes.draft(self.pool, self.formats)
-        self.assertEqual([i["template_id"] for i in ideas], [DRAKE, ALWAYS, CAT])
+        self.assertEqual([i["template_id"] for i in ideas], [DRAKE, CAT])
         self.assertIn("no editor's verdict: kept in the writer's order", rejects)
 
     def test_an_editor_that_skips_a_candidate_is_not_trusted(self):
-        answer = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS), self.idea("G1", CAT)]
+        answer = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS), self.idea("US1", CAT)]
         partial = {"scores": [{"n": 1, "score": 9}, {"n": 2, "score": 1}]}
         with self.replies(answer, [], partial):
             ideas, rejects = self.memes.draft(self.pool, self.formats)
-        self.assertEqual(len(ideas), 3)
+        self.assertEqual(len(ideas), 2)
         self.assertIn("no editor's verdict: kept in the writer's order", rejects)
 
     # --- retries and outages ---
 
     def test_the_second_try_offers_only_what_is_still_unused(self):
-        tech_only = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS)]
-        with self.replies(tech_only, [self.idea("G1", CAT)], self.scores(7, 7, 7)) as model:
+        india_only = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS)]
+        with self.replies(india_only, [self.idea("US1", CAT)], self.scores(7, 7, 7)) as model:
             ideas, _ = self.memes.draft(self.pool, self.formats)
-        self.assertEqual(len(ideas), 3)
+        self.assertEqual([i["pool"] for i in ideas], ["IN", "US"])
         second = model.call_args_list[1].args[0]
-        self.assertIn("Trending searches today", second)
-        self.assertIn("Rust 2.0 announced", second)              # the story still unused
-        self.assertNotIn("Postgres", second)                     # the two already used
-        self.assertNotIn("GitHub Actions adds ARM runners", second)
+        self.assertIn("Trending in the US today", second)
+        self.assertIn("cat admit card", second)                  # the India trend still unused
+        self.assertNotIn("naman dhir", second)                   # the two already used
+        self.assertNotIn("ipl auction", second)
 
     def test_a_thin_reply_is_topped_up_before_the_editor_chooses(self):
         # Six of the 18 days from 2 to 19 Nov came back with five or fewer
         # valid candidates, and their weakest meme averaged 4.7/10.
-        first = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS), self.idea("G1", CAT)]   # both shares met, but thin
-        more = [self.idea("T1", BUTTONS)]          # T1 of the second list: the one story not yet used
+        first = [self.idea("IN1", DRAKE), self.idea("US1", ALWAYS), self.idea("US2", CAT)]  # both shares met, but thin
+        more = [self.idea("IN1", BUTTONS)]          # IN1 of the second list: the first India trend not yet used
         with self.replies(first, more, self.scores(8, 7, 7, 9)) as model:
             ideas, _ = self.memes.draft(self.pool, self.formats)
         self.assertEqual(model.call_count, 3)       # the writer, the writer again, the editor
         second = model.call_args_list[1].args[0]
-        self.assertIn("Rust 2.0 announced", second)
-        self.assertNotIn("Postgres 19", second)     # already used
-        self.assertEqual([i["score"] for i in ideas], [9, 8, 7])
+        self.assertIn("ipl auction", second)
+        self.assertNotIn("naman dhir", second)      # already used
+        self.assertEqual([(i["trend"], i["score"]) for i in ideas], [("ipl auction", 9), ("thanksgiving travel", 7)])
 
     def test_a_failed_retry_keeps_the_candidates_already_made(self):
-        tech_only = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS)]
-        with self.replies(tech_only, None, self.scores(7, 7)):
+        india_only = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS)]
+        with self.replies(india_only, None, self.scores(7, 7)):
             ideas, rejects = self.memes.draft(self.pool, self.formats)
-        self.assertEqual([i["pool"] for i in ideas], ["tech", "tech"])
+        self.assertEqual([i["pool"] for i in ideas], ["IN", "IN"])
         self.assertTrue(any("retry" in r for r in rejects))
 
     def test_no_model_says_so_instead_of_passing_for_a_quiet_day(self):
@@ -2120,7 +2154,7 @@ class MemeIdeas(unittest.TestCase):
             self.memes.draft(self.pool, self.formats)
 
     def test_bad_json_is_survived_and_one_trend_gets_one_meme(self):
-        with self.replies("not json", [self.idea("T1", DRAKE), self.idea("T1", ALWAYS)], self.scores(8, 7)):
+        with self.replies("not json", [self.idea("IN1", DRAKE), self.idea("IN1", ALWAYS)], self.scores(8, 7)):
             ideas, rejects = self.memes.draft(self.pool, self.formats)
         self.assertEqual(len(ideas), 1)
         self.assertTrue(any("JSON" in r for r in rejects))
@@ -2128,33 +2162,44 @@ class MemeIdeas(unittest.TestCase):
     # --- checks on each idea ---
 
     def test_a_good_idea_comes_back_ready_to_make_and_post(self):
-        idea = self.memes.validate(self.idea("G1"), self.cat, self.formats)
-        self.assertEqual((idea["trend"], idea["where"], idea["pool"]), ("naman dhir", "IN", "current"))
+        idea = self.memes.validate(self.idea("IN1"), self.cat, self.formats)
+        self.assertEqual((idea["trend"], idea["where"], idea["pool"]), ("naman dhir", "IN", "IN"))
         self.assertEqual(idea["template"], "Drake Hotline Bling")
         self.assertEqual(idea["maker"], "https://imgflip.com/memegenerator/181913649")
-        self.assertIn("#programmerhumor", idea["caption"])
+        self.assertEqual(idea["caption"], "Every week, somehow.\n\n#indianmemes #desimemes #memes #funnymemes "
+                                          "#relatable #memesdaily #trending")
+
+    def test_a_meme_carries_its_own_countrys_hashtags_and_no_developer_ones(self):
+        us = self.memes.validate(self.idea("US1"), self.cat, self.formats)["caption"]
+        self.assertIn("#americanmemes", us)
+        self.assertNotIn("#indianmemes", us)
+        self.assertEqual(us.count("#"), cfg.HASHTAG_COUNT)
+        for tags in (cfg.MEME_HASHTAGS, *cfg.MEME_COUNTRY_HASHTAGS.values()):
+            for tag in tags:
+                self.assertNotRegex(tag, r"(?i)program|cod(e|ing)|dev|tech")
 
     def test_a_trend_is_understood_however_the_model_names_it(self):
-        for said in ("T1", "t1", "[T1]", " T1 ", "[T1] Postgres 19 ships a new planner", "T1: Postgres",
-                     "Postgres 19 ships a new planner", "postgres 19 ships a new planner"):
+        for said in ("US1", "us1", "[US1]", " US1 ", "[US1] thanksgiving travel", "US1: Thanksgiving",
+                     "thanksgiving travel", "Thanksgiving Travel"):
             with self.subTest(said):
                 idea = self.memes.validate(self.idea(said), self.cat, self.formats)
-                self.assertEqual(idea["trend"], "Postgres 19 ships a new planner")
+                self.assertEqual(idea["trend"], "thanksgiving travel")
 
     def test_ideas_that_break_a_rule_are_thrown_away(self):
-        good = self.idea("G1")
+        good = self.idea("IN1")
         bad = {
-            "trend not given": {"trend": "G9"},
+            "trend not given": {"trend": "IN9"},
+            "a country with no trends today": {"trend": "UK1"},
             "trend not given, as text": {"trend": "some other headline"},
             "format not on offer": {"template_id": "999"},
             "format recently used, so not offered": {"template_id": "112126428"},
             "too few boxes": {"boxes": ["only one"]},
             "a box far past its limit": {"boxes": ["x" * 57, "fine"]},       # Drake's 45, plus a quarter, is 56
-            "hashtag in a box": {"boxes": ["#code", "fine"]},
+            "hashtag in a box": {"boxes": ["#monday", "fine"]},
             "emoji in a box": {"boxes": ["fine \U0001F602", "fine"]},
-            "link in a box": {"boxes": ["see https://x.dev", "fine"]},
+            "link in a box": {"boxes": ["see https://x.com", "fine"]},
             "hashtag in caption": {"caption": "nice #memes"},
-            "sensitive words": {"caption": "Like a train crash, but in prod."},
+            "sensitive words": {"caption": "Like a train crash, but on a Monday."},
         }
         for why, change in bad.items():
             with self.subTest(why), self.assertRaises(self.memes.Rejected):
@@ -2162,16 +2207,16 @@ class MemeIdeas(unittest.TestCase):
 
     def test_a_line_a_little_over_its_target_is_judged_not_thrown_away(self):
         # Every format draws with every box at 125% of its target.
-        line = "Adding a retry and moving on to the next ticket"            # 47, against Drake's 45
-        idea = self.memes.validate({**self.idea("G1"), "boxes": ["Fixing the flaky test", line]},
+        line = "Watching one more episode and then going to bed"            # 47, against Drake's 45
+        idea = self.memes.validate({**self.idea("IN1"), "boxes": ["Going to bed on time", line]},
                                    self.cat, self.formats)
         self.assertEqual(idea["boxes"][1], line)
 
     def test_box_text_gets_punctuation_a_meme_font_can_draw(self):
-        idea = self.memes.validate({**self.idea("T1"), "boxes": ["Docker pre‑installed",
-                                                                 "It’s “fine”…  really"]},
+        idea = self.memes.validate({**self.idea("US1"), "boxes": ["Wi‑Fi down at the airport",
+                                                                  "It’s “fine”…  really"]},
                                    self.cat, self.formats)
-        self.assertEqual(idea["boxes"], ["Docker pre-installed", "It's \"fine\"... really"])
+        self.assertEqual(idea["boxes"], ["Wi-Fi down at the airport", "It's \"fine\"... really"])
 
     # --- the log and the message ---
 
@@ -2186,7 +2231,7 @@ class MemeIdeas(unittest.TestCase):
     def test_everything_in_the_message_is_escaped(self):
         from datetime import date
         from src import notify
-        idea = self.memes.validate({**self.idea("G1"), "boxes": ["<b>x</b> & y", "fine"]}, self.cat, self.formats)
+        idea = self.memes.validate({**self.idea("IN1"), "boxes": ["<b>x</b> & y", "fine"]}, self.cat, self.formats)
         with mock.patch.object(notify, "_post") as post:
             notify.meme_ideas([idea], self.pool, date(2026, 9, 27), [])
         text = post.call_args_list[1].args[1]["text"]
@@ -2197,7 +2242,7 @@ class MemeIdeas(unittest.TestCase):
         # A 4/10 used to look exactly like a 9/10 on the phone.
         from datetime import date
         from src import notify
-        idea = self.memes.validate(self.idea("T1"), self.cat, self.formats)
+        idea = self.memes.validate(self.idea("US1"), self.cat, self.formats)
         scored = {**idea, "score": 9.0, "editor": "Format used perfectly", "scored": True}
         unscored = {**idea, "score": 6.0, "editor": "not scored", "scored": False}
         with mock.patch.object(notify, "_post") as post:
@@ -2209,7 +2254,7 @@ class MemeIdeas(unittest.TestCase):
         self.assertNotIn("6/10", second)
 
     def test_the_editors_silence_is_recorded_on_each_meme(self):
-        answer = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS), self.idea("G1", CAT)]
+        answer = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS), self.idea("US1", CAT)]
         with self.replies(answer, [], None):
             ideas, _ = self.memes.draft(self.pool, self.formats)
         self.assertEqual({i["scored"] for i in ideas}, {False})
@@ -2217,13 +2262,17 @@ class MemeIdeas(unittest.TestCase):
             ideas, _ = self.memes.draft(self.pool, self.formats)
         self.assertEqual({i["scored"] for i in ideas}, {True})
 
-    def test_a_tech_idea_says_it_came_from_the_news(self):
+    def test_the_message_lists_each_countrys_trends_and_says_where_a_meme_is_from(self):
         from datetime import date
         from src import notify
-        idea = self.memes.validate(self.idea("T1"), self.cat, self.formats)
+        idea = self.memes.validate(self.idea("US1"), self.cat, self.formats)
         with mock.patch.object(notify, "_post") as post:
-            notify.meme_ideas([idea], self.pool, date(2026, 9, 27), [])
-        self.assertIn("(tech news)", post.call_args_list[1].args[1]["text"])
+            notify.meme_ideas([idea], self.pool, date(2026, 12, 7), [])
+        head, meme = (c.args[1]["text"] for c in post.call_args_list[:2])
+        self.assertIn("<i>India:</i> naman dhir · ipl auction · cat admit card", head)
+        self.assertIn("<i>US:</i> thanksgiving travel · black friday deals · snow day", head)
+        self.assertNotIn("Tech", head)
+        self.assertIn("on <i>thanksgiving travel</i> (trending in US)", meme)
 
     # --- the day, end to end ---
 
@@ -2257,13 +2306,13 @@ class MemeIdeas(unittest.TestCase):
                 images[n] = folder / f"meme-{n}.jpg"
                 images[n].write_bytes(jpeg_bytes(1080, 1080))
             return images, []
-        answer = [self.idea("T1", DRAKE), self.idea("T2", ALWAYS), self.idea("G1", CAT)]
-        code, saved, post, _ = self.run_day(answer, [], self.scores(8, 7, 6), draw=draw)
+        answer = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS), self.idea("US1", CAT)]
+        code, saved, post, _ = self.run_day(answer, [], self.scores(8, 7, 7), draw=draw)
         self.assertEqual(code, 0)
-        self.assertEqual([i["pool"] for i in saved["ideas"]], ["tech", "tech", "current"])
-        self.assertTrue(all(i["drawn"] and i["score"] >= 6 for i in saved["ideas"]))
+        self.assertEqual([(i["pool"], i["score"]) for i in saved["ideas"]], [("IN", 8), ("US", 7)])
+        self.assertTrue(all(i["drawn"] for i in saved["ideas"]))
         methods = [c.args[0] for c in post.call_args_list]
-        self.assertEqual(methods, ["sendMessage"] + ["sendDocument", "sendMessage"] * 3)
+        self.assertEqual(methods, ["sendMessage"] + ["sendDocument", "sendMessage"] * 2)
 
 
 class NewsSelection(unittest.TestCase):
@@ -2513,10 +2562,10 @@ class MemeDrawing(unittest.TestCase):
     def sent(self, images, refuse=()):
         from datetime import date
         from src import notify
-        idea = {"trend": "Postgres 19 ships a new planner", "where": "tech", "pool": "tech",
+        idea = {"trend": "ipl auction", "where": "IN", "pool": "IN",
                 "template": "Drake Hotline Bling", "maker": "https://imgflip.com/memegenerator/181913649",
-                "boxes": ["Reading the query plan", "Adding an index and hoping"],
-                "caption": "Every DBA, eventually.\n\n#programmerhumor", "why": "We all do it."}
+                "boxes": ["Watching the actual IPL", "Watching the IPL auction"],
+                "caption": "Every December, somehow.\n\n#indianmemes", "why": "We all do it."}
         ideas = [idea, {**idea, "template": "Always Has Been"}]
         with mock.patch.object(notify, "_post", side_effect=lambda m, d, f=None: m not in refuse) as post:
             notify.meme_ideas(ideas, [], date(2026, 11, 2), [], images)
@@ -2531,15 +2580,15 @@ class MemeDrawing(unittest.TestCase):
     def test_a_drawn_meme_arrives_as_a_file_then_its_caption_alone(self):
         calls = self.sent({1: self.image_file()})
         self.assertEqual([m for m, _ in calls], ["sendMessage", "sendDocument", "sendMessage", "sendMessage"])
-        self.assertIn("Reading the query plan", calls[1][1]["caption"])
-        self.assertEqual(calls[2][1]["text"], "Every DBA, eventually.\n\n#programmerhumor")
+        self.assertIn("Watching the actual IPL", calls[1][1]["caption"])
+        self.assertEqual(calls[2][1]["text"], "Every December, somehow.\n\n#indianmemes")
         self.assertNotIn("parse_mode", calls[2][1])
         self.assertIn("<pre>", calls[3][1]["text"])                     # the undrawn one, as text
 
     def test_a_file_telegram_refuses_falls_back_to_the_idea_as_text(self):
         calls = self.sent({1: self.image_file()}, refuse=("sendDocument",))
         self.assertIn("<pre>", calls[2][1]["text"])
-        self.assertIn("Reading the query plan", calls[2][1]["text"])
+        self.assertIn("Watching the actual IPL", calls[2][1]["text"])
 
 
 class FlirtCards(unittest.TestCase):
