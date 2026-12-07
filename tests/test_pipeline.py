@@ -2058,11 +2058,28 @@ class MemeIdeas(unittest.TestCase):
         self.assertEqual([(i["trend"], i["template_id"]) for i in ideas],
                          [("naman dhir", DRAKE), ("black friday deals", ALWAYS)])
 
-    def test_a_day_with_nothing_good_still_sends_its_best_one(self):
+    def test_only_a_meme_scored_7_or_more_goes_out(self):
+        # A smile (5 to 7 in the editor's rubric) was enough until 7 Dec 2026: 6 kept a place, 5 filled one.
+        self.assertEqual(cfg.MEME_MIN_SCORE, 7)
+        c = self.candidate
+        picked = self.memes.choose([c("IN", 7, "Drake", "a"), c("US", 6, "Cat", "b")], {"IN": 1, "US": 1})
+        self.assertEqual([(p["pool"], p["score"]) for p in picked], [("IN", 7)])
+
+    def test_a_passable_joke_gives_its_place_to_a_good_one_from_the_other_country(self):
+        c = self.candidate
+        day = [c("IN", 9, "Drake", "a"), c("IN", 8, "Cat", "b"), c("US", 6, "Pooh", "c")]
+        picked = self.memes.choose(day, {"IN": 1, "US": 1})
+        self.assertEqual([(p["pool"], p["score"]) for p in picked], [("IN", 9), ("IN", 8)])
+
+    def test_a_day_with_nothing_good_sends_no_meme(self):
+        # Until 7 Dec 2026 such a day sent its best meme anyway, 4/10s included.
         answer = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS), self.idea("US1", CAT)]
-        with self.replies(answer, [], self.scores(2, 3, 1)):
-            ideas, _ = self.memes.draft(self.pool, self.formats)
-        self.assertEqual([(i["template_id"], i["score"]) for i in ideas], [(ALWAYS, 3)])
+        with self.replies(answer, [], self.scores(5, 6, 4)):
+            ideas, rejects = self.memes.draft(self.pool, self.formats)
+        self.assertEqual(ideas, [])
+        # The editor's best first, so the day's note can say how close it came.
+        self.assertEqual([r.split(" (")[0] for r in rejects if r.startswith("editor ")],
+                         ["editor 6/10", "editor 5/10", "editor 4/10"])
 
     def test_without_an_editor_the_writers_order_stands(self):
         answer = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS), self.idea("US1", CAT)]
@@ -2242,7 +2259,7 @@ class MemeIdeas(unittest.TestCase):
     def run_day(self, *answers, draw=None):
         import json, tempfile
         from src import pipeline_memes
-        tmp = Path(tempfile.mkdtemp())
+        tmp = self.tmp = Path(tempfile.mkdtemp())
         with mock.patch.object(pipeline_memes.trends, "gather", return_value=(self.pool, [])), \
                 mock.patch.object(pipeline_memes, "IDEAS_JSON", tmp / "ideas.json"), \
                 mock.patch.object(self.memes, "LOG_FILE", tmp / "log.json"), \
@@ -2259,8 +2276,27 @@ class MemeIdeas(unittest.TestCase):
         self.assertEqual(code, 0)
         title, text = notice.call_args.args
         self.assertEqual(title, "Meme ideas failed")
-        self.assertIn("naman dhir", text)
+        self.assertIn("Trending today\nIn India: naman dhir, ipl auction, cat admit card\n"
+                      "In the US: thanksgiving travel, black friday deals, snow day", text)
         self.assertIn("skip", saved)
+
+    def test_a_day_with_nothing_good_sends_a_note_and_no_meme(self):
+        answer = [self.idea("IN1", DRAKE), self.idea("IN2", ALWAYS), self.idea("US1", CAT)]
+        code, saved, post, notice = self.run_day(answer, [], self.scores(5, 6, 4))
+        self.assertEqual(code, 0)
+        self.assertEqual(post.call_args_list, [])                 # no meme, and no trends message before one
+        title, text = notice.call_args.args
+        self.assertEqual(title, "No meme today")
+        self.assertIn("Nothing the editor scored 7/10 or more, so nothing to post.", text)
+        self.assertIn("Best of 3: 6/10 (note 2): Always Has Been, Going to bed on time / One more episode", text)
+        self.assertIn("In India: naman dhir, ipl auction", text)
+        self.assertIn("In the US: thanksgiving travel", text)
+        # A dated skip marker, so the backup run counts the day as done, with
+        # every candidate's score on record; nothing logged as used, so the
+        # trends stay free for tomorrow.
+        self.assertEqual(saved["skip"], "nothing scored 7/10 or more")
+        self.assertEqual(len([r for r in saved["rejects"] if r.startswith("editor ")]), 3)
+        self.assertFalse((self.tmp / "log.json").exists())
 
     def test_a_good_day_end_to_end(self):
         def draw(ideas, folder):

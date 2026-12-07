@@ -231,18 +231,16 @@ MEME_ATTEMPTS = 2                   # writer calls a day before giving up
 
 # The writer drafts more than the day needs -- three times each country's
 # share, plus one: eight for the day's two places -- and the editor's scores
-# pick the day's memes from them. A country keeps its share only with memes
-# scored GOOD or better; every other place goes to the best of the rest from
-# either country, so a passable joke on one side gives its place to a stronger
-# one on the other. Below FLOOR a meme goes out only on a day that would
-# otherwise have none.
+# pick the day's memes from them.
 MEME_CANDIDATES_PER_IDEA = 3
-MEME_GOOD_SCORE = 6
-# The editor's rubric puts 1 to 4 in its "bad" band: a retold headline, a
-# format used backwards, a fact wrong. Five 4/10 memes went out between 3 and
-# 19 Nov 2026 under a floor of 4; a day now brings two memes rather than one
-# of those.
-MEME_FLOOR_SCORE = 5
+
+# Only a meme the editor scores this or more goes out. Each country keeps its
+# place with its best such meme; a place one cannot fill goes to the next best
+# from the other; and a day with none sends a note listing the trends, not a
+# weaker meme. The editor's rubric: 8 to 10 instantly funny, 5 to 7 a smile.
+# Until 7 Dec 2026 a smile was enough -- 6 kept a place, 5 filled one -- and a
+# day with nothing that good sent its best meme anyway. Fewer, better memes.
+MEME_MIN_SCORE = 7
 
 # Fewer valid candidates than this and the writer is asked once more, for
 # trends it has not used yet: the editor needs a real choice. On the 6 of 18

@@ -16,8 +16,9 @@ split the way a meme page splits it:
   * a writer drafts more candidates than the day needs, on formats whose
     meaning, box roles and a worked example it is shown (meme_formats);
   * an editor, in a second call, scores each one as someone in that country
-    would in their feed, and the best are kept -- a passable joke on either
-    side gives its place to a stronger one on the other.
+    would in their feed, and only the good ones are kept (MEME_MIN_SCORE) --
+    a country without one gives its place to a stronger joke from the other,
+    and a day without any sends no meme at all.
 
 What the model could get wrong in a way that matters is still checked here,
 not trusted: the trend must be one it was given, named by its id; the format
@@ -351,7 +352,8 @@ def _parse(raw: str) -> list:
 
 def draft(trends: list[Trend], formats: list[Format]) -> tuple[list[dict], list[str]]:
     """The day's memes -- the best the editor found, in the MEME_MIX split,
-    India first -- and why every other candidate was left out.
+    India first, none if nothing was good enough -- and why every other
+    candidate was left out, the editor's best first.
 
     Raises Unavailable when no model answers, so the day can say so instead
     of passing off an outage as a quiet day.
@@ -400,8 +402,10 @@ def draft(trends: list[Trend], formats: list[Format]) -> tuple[list[dict], list[
     verdict = judge(candidates)
     scored = verdict is not None
     if not scored:
+        # The memes still go, in the writer's order, each marked "not scored"
+        # so you judge them yourself: an editor outage must not cost the day.
         rejects.append("no editor's verdict: kept in the writer's order")
-        verdict = [(float(cfg.MEME_GOOD_SCORE), "not scored")] * len(candidates)
+        verdict = [(float(cfg.MEME_MIN_SCORE), "not scored")] * len(candidates)
     # "scored" lets the message say the editor was silent, rather than show
     # the stand-in mark as if it had judged.
     for c, (score, note) in zip(candidates, verdict):
@@ -409,21 +413,22 @@ def draft(trends: list[Trend], formats: list[Format]) -> tuple[list[dict], list[
     ideas = choose(candidates, need)
     picked = {id(i) for i in ideas}
     rejects += [f"editor {c['score']:g}/10 ({c['editor']}): {c['template']}, {' / '.join(c['boxes'])[:80]}"
-                for c in candidates if id(c) not in picked]
+                for c in sorted(candidates, key=lambda c: -c["score"]) if id(c) not in picked]
     return ideas, rejects
 
 
 def choose(candidates: list[dict], need: dict[str, int]) -> list[dict]:
-    """The best candidates for the day: each a different trend and format.
+    """The best candidates for the day: each a different trend and format,
+    and none the editor scored below MEME_MIN_SCORE.
 
-    A country keeps its share only with memes the editor rated good. Every
-    other place goes to the best of the rest, from either country -- so a
-    passable joke on one side gives way to a stronger one on the other.
-    Filling each share down to the floor first once sent a 4/10 while a 9/10
-    was thrown away (19 Nov 2026). A meme below the floor goes out only on a
-    day that would otherwise have none.
+    Each country keeps its share with its best good meme. A place a country
+    cannot fill goes to the best of the rest from the other -- so a passable
+    joke on one side gives way to a stronger one on the other. A day with no
+    good meme gets none: until 7 Dec 2026 it got its best one, whatever the
+    score, and 4/10s went out.
     """
     order = sorted(candidates, key=lambda c: -c["score"])
+    good = [c for c in order if c["score"] >= cfg.MEME_MIN_SCORE]
     chosen: list[dict] = []
     left = dict(need)
 
@@ -432,15 +437,13 @@ def choose(candidates: list[dict], need: dict[str, int]) -> list[dict]:
                 and c["trend"].casefold() not in {x["trend"].casefold() for x in chosen}
                 and c["template_id"] not in {x["template_id"] for x in chosen})
 
-    for c in order:
-        if c["score"] >= cfg.MEME_GOOD_SCORE and left[c["pool"]] > 0 and fresh(c):
+    for c in good:
+        if left.get(c["pool"], 0) > 0 and fresh(c):
             chosen.append(c)
             left[c["pool"]] -= 1
-    for c in order:
-        if len(chosen) < cfg.MEME_IDEAS and c["score"] >= cfg.MEME_FLOOR_SCORE and fresh(c):
+    for c in good:
+        if len(chosen) < cfg.MEME_IDEAS and fresh(c):
             chosen.append(c)
-    if not chosen:
-        chosen = order[:1]
     # In MEME_MIX's order, India first; the sort keeps the best first within a country.
     countries = list(cfg.MEME_MIX)
     chosen.sort(key=lambda i: countries.index(i["pool"]) if i["pool"] in countries else len(countries))
