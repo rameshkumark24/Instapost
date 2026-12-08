@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "stack",
-  "term": "STACK",
-  "headline": "I was the last one you let in, so I shouldn't be surprised I'm the first one out. Classic STACK.",
-  "caption": "I was the last one you let in, so I shouldn't be surprised I'm the first one out. Classic STACK.\n\n—\nSTACK: the last thing put on is the first thing taken off.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
-  "date": "2026-12-07",
-  "built_at": "2026-12-07T14:44:18+00:00",
+  "concept": "cors",
+  "term": "CORS",
+  "headline": "I just wanted a response from you, but you won't allow my origin. Blocked by CORS.",
+  "caption": "I just wanted a response from you, but you won't allow my origin. Blocked by CORS.\n\n—\nCORS: the browser's check that lets one site read another site's responses only if that site explicitly allows it.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "date": "2026-12-08",
+  "built_at": "2026-12-08T15:13:43+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true

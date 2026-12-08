@@ -782,5 +782,12 @@
   "url": "https://twitter.com/game00dev/status/2129709935953076495",
   "source": "hn",
   "posted_at": "2026-12-07T14:44:14+00:00"
+ },
+ {
+  "key": "github.com/wrong-nebula/sculta",
+  "title": "sculta: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+  "url": "https://github.com/wrong-nebula/sculta",
+  "source": "github",
+  "posted_at": "2026-12-08T15:13:39+00:00"
  }
 ]
