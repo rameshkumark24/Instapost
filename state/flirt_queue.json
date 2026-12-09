@@ -1163,8 +1163,9 @@
    "SQUASH"
   ],
   "score": 9.0,
-  "status": "pending",
-  "drafted_at": "2026-11-25T14:01:10+00:00"
+  "status": "sent",
+  "drafted_at": "2026-11-25T14:01:10+00:00",
+  "sent_at": "2026-12-09T17:42:49+00:00"
  },
  {
   "concept": "inner-join",

@@ -789,5 +789,12 @@
   "url": "https://github.com/wrong-nebula/sculta",
   "source": "github",
   "posted_at": "2026-12-08T15:13:39+00:00"
+ },
+ {
+  "key": "github.com/EL4CTEO/fast-anything",
+  "title": "fast-anything: Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+  "url": "https://github.com/EL4CTEO/fast-anything",
+  "source": "github",
+  "posted_at": "2026-12-09T17:42:43+00:00"
  }
 ]

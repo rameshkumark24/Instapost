@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "cors",
-  "term": "CORS",
-  "headline": "I just wanted a response from you, but you won't allow my origin. Blocked by CORS.",
-  "caption": "I just wanted a response from you, but you won't allow my origin. Blocked by CORS.\n\n—\nCORS: the browser's check that lets one site read another site's responses only if that site explicitly allows it.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
-  "date": "2026-12-08",
-  "built_at": "2026-12-08T15:13:43+00:00",
+  "concept": "squash",
+  "term": "SQUASH",
+  "headline": "Let's take all our messy little dates and SQUASH them into one clean story.",
+  "caption": "Let's take all our messy little dates and SQUASH them into one clean story.\n\n—\nSQUASH: combines many small commits into one, hiding the messy history.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "date": "2026-12-09",
+  "built_at": "2026-12-09T17:42:49+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true
