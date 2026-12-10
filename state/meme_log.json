@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-10",
-    "trend": "Meta releases Muse Ember, a new lightweight model for agent execution",
-    "template_id": "99683372"
-  },
-  {
-    "date": "2026-11-10",
-    "trend": "Why Developer Experience (DX) Isn't Enough in 2026: You Need Agent Experience (AX)",
-    "template_id": "180190441"
-  },
-  {
-    "date": "2026-11-10",
-    "trend": "robert pattinson",
-    "template_id": "135256802"
-  },
-  {
-    "date": "2026-11-11",
-    "trend": "DuckDB 2.0's quack server lets ten writers share one file for under 2ms a query",
-    "template_id": "181913649"
-  },
-  {
-    "date": "2026-11-11",
-    "trend": "Claude Whiteboards, Claude Sheets, and Claude Data",
-    "template_id": "252600902"
-  },
-  {
-    "date": "2026-11-11",
-    "trend": "khloé kardashian",
-    "template_id": "247375501"
-  },
-  {
     "date": "2026-11-12",
     "trend": "Faster Retrieval for Better, More Efficient RAG",
     "template_id": "93895088"
@@ -448,5 +418,15 @@
     "date": "2026-12-09",
     "trend": "wage",
     "template_id": "247113703"
+  },
+  {
+    "date": "2026-12-11",
+    "trend": "geminid meteor showers",
+    "template_id": "100777631"
+  },
+  {
+    "date": "2026-12-11",
+    "trend": "dylan stewart",
+    "template_id": "89370399"
   }
 ]
