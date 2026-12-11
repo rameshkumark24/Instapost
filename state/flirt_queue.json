@@ -1189,8 +1189,9 @@
    "PRIMARY KEY"
   ],
   "score": 9.0,
-  "status": "pending",
-  "drafted_at": "2026-11-25T14:01:10+00:00"
+  "status": "sent",
+  "drafted_at": "2026-11-25T14:01:10+00:00",
+  "sent_at": "2026-12-11T02:33:43+00:00"
  },
  {
   "concept": "priority-queue",
@@ -1287,5 +1288,89 @@
   "score": 8.0,
   "status": "pending",
   "drafted_at": "2026-12-06T13:02:37+00:00"
+ },
+ {
+  "concept": "force-push",
+  "term": "FORCE PUSH",
+  "domain": "git",
+  "text": "You erased our history and rewrote it without me. Classic FORCE PUSH.",
+  "terms": [
+   "FORCE PUSH"
+  ],
+  "score": 10.0,
+  "status": "pending",
+  "drafted_at": "2026-12-11T02:33:41+00:00"
+ },
+ {
+  "concept": "graceful-degrade",
+  "term": "GRACEFUL DEGRADATION",
+  "domain": "systems",
+  "text": "You stopped saying you love me, but you still reply. Call it GRACEFUL DEGRADATION.",
+  "terms": [
+   "GRACEFUL DEGRADATION"
+  ],
+  "score": 10.0,
+  "status": "pending",
+  "drafted_at": "2026-12-11T02:33:41+00:00"
+ },
+ {
+  "concept": "branch",
+  "term": "BRANCH",
+  "domain": "git",
+  "text": "You said you needed space to grow, but when are you going to merge back from this BRANCH?",
+  "terms": [
+   "BRANCH"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-11T02:33:41+00:00"
+ },
+ {
+  "concept": "git-blame",
+  "term": "GIT BLAME",
+  "domain": "git",
+  "text": "You keep asking who changed our story, but I ran GIT BLAME and your name is on every line.",
+  "terms": [
+   "GIT BLAME"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-11T02:33:41+00:00"
+ },
+ {
+  "concept": "sandbox",
+  "term": "SANDBOX",
+  "domain": "security",
+  "text": "You keep me around to play, but completely isolated from your real world. Turns out I was just a SANDBOX.",
+  "terms": [
+   "SANDBOX"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-11T02:33:41+00:00"
+ },
+ {
+  "concept": "spaghetti-code",
+  "term": "SPAGHETTI CODE",
+  "domain": "code",
+  "text": "You can't just pull one thread of us without moving everything else. Babe, we're SPAGHETTI CODE.",
+  "terms": [
+   "SPAGHETTI CODE"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-11T02:33:41+00:00"
+ },
+ {
+  "concept": "cache-miss",
+  "term": "CACHE MISS",
+  "domain": "systems",
+  "text": "Thought you'd be right where I left you. CACHE MISS—now you're costing me full price.",
+  "terms": [
+   "CACHE MISS"
+  ],
+  "score": 7.0,
+  "status": "pending",
+  "drafted_at": "2026-12-11T02:33:41+00:00"
  }
 ]

@@ -1,121 +1,107 @@
 {
   "date": "2026-12-11",
-  "built_at": "2026-12-10T19:21:05+00:00",
-  "daily_at": "2026-12-10T19:21:05+00:00",
+  "built_at": "2026-12-11T02:35:29+00:00",
+  "daily_at": "2026-12-11T02:35:29+00:00",
   "ideas": [
     {
-      "trend": "geminid meteor showers",
+      "trend": "power outage",
       "where": "IN",
       "pool": "IN",
-      "context": "Geminid Joy — Terrific Timing for Year's Richest Meteor Shower / Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids / Geminid meteor shower, one of the best astronomy events of 2026, is about to peak",
-      "template_id": "100777631",
-      "template": "Is This A Pigeon",
-      "maker": "https://imgflip.com/memegenerator/100777631",
+      "context": "The whole-house generator: A good investment for the power-outage hater / Colorado Homeowner Installs 26 kW Generator for Backup Power / ‘Fix it now’: Council wants hearing after power outage stranded residents",
+      "template_id": "226297822",
+      "template": "Panik Kalm Panik",
+      "maker": "https://imgflip.com/memegenerator/226297822",
       "boxes": [
-        "Me at 3 AM",
-        "A street light",
-        "Is this a meteor shower?"
+        "Power cuts out in the middle of summer",
+        "The house inverter kicks in",
+        "It starts making the low battery beep"
       ],
-      "caption": "Light pollution is the real star.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Trying to spot meteor showers from a city balcony.",
+      "caption": "That specific sound brings pure panic.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Names the exact shared anxiety when the backup inverter battery runs out during a power outage.",
       "score": 9.0,
-      "editor": "Perfect format execution and highly relatable joke about city light pollution during meteor showers.",
+      "editor": "Instantly recognizable Indian household dread, format executed flawlessly.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "dylan stewart",
+      "trend": "ufc 335",
       "where": "US",
       "pool": "US",
-      "context": "South Carolina star edge rusher Dylan Stewart declaring for NFL draft / Dylan Stewart declares for 2027 NFL Draft / Why Dylan Stewart is one of the toughest NFL Draft prospects to rank",
-      "template_id": "89370399",
-      "template": "Roll Safe Think About It",
-      "maker": "https://imgflip.com/memegenerator/89370399",
+      "context": "UFC 335: Fight card, date, complete guide as Charles Oliveira takes on Diego Lopes in Las Vegas / Charles Oliveira defends the BMF belt at UFC 335, brushing off critics of his style / Preview: UFC 335 ‘Oliveira vs. Lopes’",
+      "template_id": "195515965",
+      "template": "Clown Applying Makeup",
+      "maker": "https://imgflip.com/memegenerator/195515965",
       "boxes": [
-        "Can't rank the draft prospects",
-        "Just list everyone as first round picks"
+        "Just watching the early prelim fights",
+        "Staying up for the main card",
+        "Main event starts past midnight",
+        "Work in four hours"
       ],
-      "caption": "Draft season is a full time job.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Endless mock drafts for college football stars.",
-      "score": 8.0,
-      "editor": "Roll Safe loophole logic used perfectly for draft ranking debates.",
+      "caption": "Every single fight night.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Relates to UFC fans staying up late for the main event despite having to wake up early.",
+      "score": 7.0,
+      "editor": "Classic sports fan sleep-deprivation trap, fits the format well.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "paschimbanga",
+      "title": "cruz azul vs guadalajara",
       "where": "IN"
     },
     {
-      "title": "world chess championship gukesh sindarov",
+      "title": "gold loan auction",
       "where": "IN"
     },
     {
-      "title": "hailee steinfeld",
+      "title": "power outage",
       "where": "IN"
     },
     {
-      "title": "mark zuckerberg",
+      "title": "srinagar weather",
       "where": "IN"
     },
     {
-      "title": "uefa europa league",
-      "where": "IN"
-    },
-    {
-      "title": "moto signature 27",
-      "where": "IN"
-    },
-    {
-      "title": "geminid meteor showers",
-      "where": "IN"
-    },
-    {
-      "title": "nicolás gonzález",
-      "where": "IN"
-    },
-    {
-      "title": "delhi aqi today",
-      "where": "IN"
-    },
-    {
-      "title": "ufc fight rigging indictment",
+      "title": "michael j fox",
       "where": "US"
     },
     {
-      "title": "chris henry jr ohio state",
+      "title": "josé castillo",
       "where": "US"
     },
     {
-      "title": "smu volleyball",
+      "title": "ufc 335",
       "where": "US"
     },
     {
-      "title": "3x3",
+      "title": "justine bateman",
       "where": "US"
     },
     {
-      "title": "dylan stewart",
+      "title": "tornado warnings",
       "where": "US"
     },
     {
-      "title": "trabzonspor",
+      "title": "breaking bad",
       "where": "US"
     },
     {
-      "title": "ghazl el mahalla vs al ahly",
+      "title": "santiago sandoval",
+      "where": "US"
+    },
+    {
+      "title": "andrés gudiño",
       "where": "US"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 8/10 (Great use of Drake format for Indian consumer tech hype; instantly shareable.): Drake Hotline Bling, Buying a phone that fits my budget / Waiting for the one with Snapdragon 8 Elite",
-    "editor 7/10 (Good use of Tuxedo Pooh format for college sports tournament hype.): Tuxedo Winnie The Pooh, Watching volleyball on TV / Studying the bracket like an actuary",
-    "editor 6/10 (Decent sports commentary, but format logic is slightly awkward.): Distracted Boyfriend, A completely normal fight / Me / The FBI investigation",
-    "editor 5/10 (Cat format is mismatched; the cat expression is calm/smug, but text says panicking.): Woman Yelling At Cat, You have to stay focused for just one more move! / I am staring directly at a dr",
-    "editor 4/10 (Generic work-slackoff joke that merely inserts the trend name.): Sleeping Shaq, Emails from HR / Watching 3x3 basketball highlights at work",
-    "editor 3/10 (Gets fact wrong relative to the trend detail (claims AQI 400+ when headline notes blue skies/159 AQI).): Panik Kalm Panik, AQI crosses 400 today / Bought an air purifier last week / It is showing the sam"
+    "editor 7/10 (Very relatable winter dynamic across Indian regions, earns a good smile.): Two guys on a bus, Me shivering at 18 degrees / Kashmir enjoying heavy snowfall",
+    "editor 6/10 (Relatable EAS alarm shock, though the format usually favors a trivial second item.): Sleeping Shaq, Five morning alarms for work / Tornado warning alert blaring at 3 AM",
+    "editor 3/10 (Merely describes the headline without a real punchline.): Monkey Puppet, When you open the newspaper and it is full of gold auction notices",
+    "editor 3/10 (Misuses the format; watching new shows vs rewatching old ones are different actions.): Tuxedo Winnie The Pooh, Watching new TV shows / Rewatching 80s sitcoms for comfort",
+    "editor 3/10 (Misuses the format; Breaking Bad obviously was not always a bakery.): Always Has Been, Wait, Breaking Bad is just a bakery name? / Always has been",
+    "editor 2/10 (Mexican soccer is virtually unknown to general Indian audiences.): Drake Hotline Bling, Buying tickets at face value / Checking loan rates for match tickets"
   ]
 }

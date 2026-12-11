@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "inner-join",
-  "term": "INNER JOIN",
-  "headline": "I'm tired of one-sided effort. You and I only work if it's an INNER JOIN.",
-  "caption": "I'm tired of one-sided effort. You and I only work if it's an INNER JOIN.\n\n—\nINNER JOIN: returns only rows that match on both sides.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "concept": "primary-key",
+  "term": "PRIMARY KEY",
+  "headline": "Out of eight billion people, you're the one who can't be duplicated. You're my PRIMARY KEY.",
+  "caption": "Out of eight billion people, you're the one who can't be duplicated. You're my PRIMARY KEY.\n\n—\nPRIMARY KEY: uniquely identifies one row; cannot be null or duplicated.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
   "date": "2026-12-11",
-  "built_at": "2026-12-10T19:18:54+00:00",
+  "built_at": "2026-12-11T02:33:43+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true
