@@ -1202,8 +1202,9 @@
    "PRIORITY QUEUE"
   ],
   "score": 9.0,
-  "status": "pending",
-  "drafted_at": "2026-11-25T14:01:10+00:00"
+  "status": "sent",
+  "drafted_at": "2026-11-25T14:01:10+00:00",
+  "sent_at": "2026-12-12T02:18:49+00:00"
  },
  {
   "concept": "https",

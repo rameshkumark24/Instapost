@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "primary-key",
-  "term": "PRIMARY KEY",
-  "headline": "Out of eight billion people, you're the one who can't be duplicated. You're my PRIMARY KEY.",
-  "caption": "Out of eight billion people, you're the one who can't be duplicated. You're my PRIMARY KEY.\n\n—\nPRIMARY KEY: uniquely identifies one row; cannot be null or duplicated.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
-  "date": "2026-12-11",
-  "built_at": "2026-12-11T02:33:43+00:00",
+  "concept": "priority-queue",
+  "term": "PRIORITY QUEUE",
+  "headline": "You showed up late, but you still cut straight to the front of my PRIORITY QUEUE.",
+  "caption": "You showed up late, but you still cut straight to the front of my PRIORITY QUEUE.\n\n—\nPRIORITY QUEUE: whatever has the highest priority is served first, whenever it arrived.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "date": "2026-12-12",
+  "built_at": "2026-12-12T02:18:49+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true

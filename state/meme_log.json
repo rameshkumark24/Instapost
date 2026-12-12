@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "trend": "Faster Retrieval for Better, More Efficient RAG",
-    "template_id": "93895088"
-  },
-  {
-    "date": "2026-11-12",
-    "trend": "Apache httpd shipped a critical HTTP/2 RCE yesterday, and one of the finders was a machine: CVE-2026-119618 and the three-gate audit",
-    "template_id": "188390779"
-  },
-  {
-    "date": "2026-11-12",
-    "trend": "nbis earnings",
-    "template_id": "112126428"
-  },
-  {
     "date": "2026-11-13",
     "trend": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
     "template_id": "226297822"
@@ -438,5 +423,15 @@
     "date": "2026-12-11",
     "trend": "ufc 335",
     "template_id": "195515965"
+  },
+  {
+    "date": "2026-12-12",
+    "trend": "india national cricket team vs sri lanka national cricket team players",
+    "template_id": "252600902"
+  },
+  {
+    "date": "2026-12-12",
+    "trend": "joe mazzulla",
+    "template_id": "110163934"
   }
 ]

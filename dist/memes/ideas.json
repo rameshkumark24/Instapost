@@ -1,107 +1,92 @@
 {
-  "date": "2026-12-11",
-  "built_at": "2026-12-11T02:35:29+00:00",
-  "daily_at": "2026-12-11T02:35:29+00:00",
+  "date": "2026-12-12",
+  "built_at": "2026-12-12T02:20:17+00:00",
+  "daily_at": "2026-12-12T02:20:17+00:00",
   "ideas": [
     {
-      "trend": "power outage",
+      "trend": "india national cricket team vs sri lanka national cricket team players",
       "where": "IN",
       "pool": "IN",
-      "context": "The whole-house generator: A good investment for the power-outage hater / Colorado Homeowner Installs 26 kW Generator for Backup Power / ‘Fix it now’: Council wants hearing after power outage stranded residents",
-      "template_id": "226297822",
-      "template": "Panik Kalm Panik",
-      "maker": "https://imgflip.com/memegenerator/226297822",
+      "context": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs? / Bumrah, Jadeja return for Sri Lanka ODIs / Ishan Kishan hints at claiming No. 4 spot for ODI opener against Sri Lanka",
+      "template_id": "252600902",
+      "template": "Always Has Been",
+      "maker": "https://imgflip.com/memegenerator/252600902",
       "boxes": [
-        "Power cuts out in the middle of summer",
-        "The house inverter kicks in",
-        "It starts making the low battery beep"
+        "Wait, Sanju is missing from the squad list?",
+        "Always has been"
       ],
-      "caption": "That specific sound brings pure panic.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Names the exact shared anxiety when the backup inverter battery runs out during a power outage.",
-      "score": 9.0,
-      "editor": "Instantly recognizable Indian household dread, format executed flawlessly.",
+      "caption": "Checking the team list like a routine.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Captures Indian fans' total lack of surprise at recurring squad drops.",
+      "score": 8.0,
+      "editor": "Spot-on and instantly relatable running joke about Sanju Samson's perpetual squad snubs.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "ufc 335",
+      "trend": "joe mazzulla",
       "where": "US",
       "pool": "US",
-      "context": "UFC 335: Fight card, date, complete guide as Charles Oliveira takes on Diego Lopes in Las Vegas / Charles Oliveira defends the BMF belt at UFC 335, brushing off critics of his style / Preview: UFC 335 ‘Oliveira vs. Lopes’",
-      "template_id": "195515965",
-      "template": "Clown Applying Makeup",
-      "maker": "https://imgflip.com/memegenerator/195515965",
+      "context": "Emirates NBA Cup Championship: Celtics coach Joe Mazzulla Pregame Media Availability / Celtics' Joe Mazzulla Quotes 'Hamlet' in Trending Video Ahead of NBA Cup Final vs. Wemby, Spurs / Joe Mazzulla's Hamlet Quote, Jayson Tatum's 60-Second Banner Story Highlight Celtics' NBA Cup Final Eve",
+      "template_id": "110163934",
+      "template": "I Bet He's Thinking About Other Women",
+      "maker": "https://imgflip.com/memegenerator/110163934",
       "boxes": [
-        "Just watching the early prelim fights",
-        "Staying up for the main card",
-        "Main event starts past midnight",
-        "Work in four hours"
+        "I bet he's thinking about other women",
+        "Did Mazzulla really quote Hamlet before the final?"
       ],
-      "caption": "Every single fight night.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Relates to UFC fans staying up late for the main event despite having to wake up early.",
-      "score": 7.0,
-      "editor": "Classic sports fan sleep-deprivation trap, fits the format well.",
+      "caption": "Press conference quotes hit different this week.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Plays on how unexpected and dramatic the Celtics coach's press conference quote was.",
+      "score": 8.0,
+      "editor": "Captures Joe Mazzulla's bizarre, intense press conference persona perfectly.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "cruz azul vs guadalajara",
+      "title": "prajavani",
       "where": "IN"
     },
     {
-      "title": "gold loan auction",
+      "title": "india national cricket team vs sri lanka national cricket team players",
       "where": "IN"
     },
     {
-      "title": "power outage",
-      "where": "IN"
-    },
-    {
-      "title": "srinagar weather",
-      "where": "IN"
-    },
-    {
-      "title": "michael j fox",
+      "title": "ufc fights",
       "where": "US"
     },
     {
-      "title": "josé castillo",
+      "title": "ncaa volleyball",
       "where": "US"
     },
     {
-      "title": "ufc 335",
+      "title": "nebraska volleyball schedule",
       "where": "US"
     },
     {
-      "title": "justine bateman",
+      "title": "adam sandler",
       "where": "US"
     },
     {
-      "title": "tornado warnings",
+      "title": "is tyson fury irish",
       "where": "US"
     },
     {
-      "title": "breaking bad",
+      "title": "joe mazzulla",
       "where": "US"
     },
     {
-      "title": "santiago sandoval",
-      "where": "US"
-    },
-    {
-      "title": "andrés gudiño",
+      "title": "anthony joshua wife",
       "where": "US"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 7/10 (Very relatable winter dynamic across Indian regions, earns a good smile.): Two guys on a bus, Me shivering at 18 degrees / Kashmir enjoying heavy snowfall",
-    "editor 6/10 (Relatable EAS alarm shock, though the format usually favors a trivial second item.): Sleeping Shaq, Five morning alarms for work / Tornado warning alert blaring at 3 AM",
-    "editor 3/10 (Merely describes the headline without a real punchline.): Monkey Puppet, When you open the newspaper and it is full of gold auction notices",
-    "editor 3/10 (Misuses the format; watching new shows vs rewatching old ones are different actions.): Tuxedo Winnie The Pooh, Watching new TV shows / Rewatching 80s sitcoms for comfort",
-    "editor 3/10 (Misuses the format; Breaking Bad obviously was not always a bakery.): Always Has Been, Wait, Breaking Bad is just a bakery name? / Always has been",
-    "editor 2/10 (Mexican soccer is virtually unknown to general Indian audiences.): Drake Hotline Bling, Buying tickets at face value / Checking loan rates for match tickets"
+    "editor 7/10 (Pokes fun at pretentious film-bro discourse elevating Sandler comedies; format fits well.): Tuxedo Winnie The Pooh, Watching an old comedy / Re-evaluating Adam Sandler movies as dramedies",
+    "editor 5/10 (Relevant cricket topic, but Two Buttons doesn't quite fit the debate dynamics.): Two Buttons, Debate Jadeja vs Axar / Enjoy both playing / Indian cricket fans today",
+    "editor 4/10 (Very generic execution of a niche college sports trend.): Distracted Boyfriend, NCAA Volleyball Regionals / Me / My weekend study plans",
+    "editor 4/10 (Generic fight-night meme that ignores the actual weirdness of the search trend.): Epic Handshake, Boxing fans / Casual viewers / Staying up for fight night",
+    "editor 3/10 (Hyper-local regional school quiz trend most people have never heard of.): Drake Hotline Bling, Studying the full syllabus for exams / Memorising random quiz trivia at midnight",
+    "editor 3/10 (Good quiz joke, but hangs on an obscure local competition trend.): A train hitting a school bus, The negative marking rule / My confidence on the buzzer"
   ]
 }
