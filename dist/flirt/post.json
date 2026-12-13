@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "priority-queue",
-  "term": "PRIORITY QUEUE",
-  "headline": "You showed up late, but you still cut straight to the front of my PRIORITY QUEUE.",
-  "caption": "You showed up late, but you still cut straight to the front of my PRIORITY QUEUE.\n\n—\nPRIORITY QUEUE: whatever has the highest priority is served first, whenever it arrived.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
-  "date": "2026-12-12",
-  "built_at": "2026-12-12T02:18:49+00:00",
+  "concept": "https",
+  "term": "HTTPS",
+  "headline": "Tell me your deepest secrets. Everything between you and me is strictly HTTPS.",
+  "caption": "Tell me your deepest secrets. Everything between you and me is strictly HTTPS.\n\n—\nHTTPS: the same conversation as HTTP, encrypted so nobody in between can read it.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "date": "2026-12-13",
+  "built_at": "2026-12-13T01:01:17+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true

@@ -1215,8 +1215,9 @@
    "HTTPS"
   ],
   "score": 8.0,
-  "status": "pending",
-  "drafted_at": "2026-11-25T14:01:10+00:00"
+  "status": "sent",
+  "drafted_at": "2026-11-25T14:01:10+00:00",
+  "sent_at": "2026-12-13T01:01:17+00:00"
  },
  {
   "concept": "race-condition",
