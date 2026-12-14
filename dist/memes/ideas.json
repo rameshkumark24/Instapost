@@ -1,120 +1,110 @@
 {
-  "date": "2026-12-13",
-  "built_at": "2026-12-13T01:02:14+00:00",
-  "daily_at": "2026-12-13T01:02:14+00:00",
+  "date": "2026-12-14",
+  "built_at": "2026-12-14T00:44:16+00:00",
+  "daily_at": "2026-12-14T00:44:16+00:00",
   "ideas": [
     {
-      "trend": "rohit sharma",
+      "trend": "indigo",
       "where": "IN",
       "pool": "IN",
-      "context": "Rohit Sharma ready for overtime as 2027 World Cup clock keeps ticking / Search for the calm after needless chaos as India turn focus to Sri Lanka ODIs / Virat Kohli lands in Visakhapatnam ahead of India-Sri Lanka first ODI",
-      "template_id": "99683372",
-      "template": "Sleeping Shaq",
-      "maker": "https://imgflip.com/memegenerator/99683372",
+      "context": "IndiGo hit by Microsoft outage: What passengers need to know / Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services / IndiGo services hit by global Microsoft outage, airline working to restore systems",
+      "template_id": "226297822",
+      "template": "Panik Kalm Panik",
+      "maker": "https://imgflip.com/memegenerator/226297822",
       "boxes": [
-        "Random bilateral T20 series",
-        "Rohit and Kohli back in ODI squad"
+        "Flight to Mumbai in two hours",
+        "At least IndiGo is always on time",
+        "Microsoft crashed their servers"
       ],
-      "caption": "Suddenly Indian cricket is back on the screen.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Indian fans skip experimental bilateral squads but tune in the second the senior icons return.",
+      "caption": "Back to hand-written boarding passes.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "The panic when a global tech outage hits airline boarding systems.",
       "score": 8.0,
-      "editor": "Captures Indian cricket fan sentiment toward bilateral T20s vs Ro-Ko perfectly.",
+      "editor": "Perfect sequence for the IndiGo outage panic; highly shareable in India group chats.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "travis hunter",
+      "trend": "dalton kincaid",
       "where": "US",
       "pool": "US",
-      "context": "Jaguars CB/WR Travis Hunter presents rare 2-way challenge for Steelers / Travis Hunter Usage on offense trending up / Jaguars HC Gets Candid About Travis Hunter’s Role",
-      "template_id": "181913649",
-      "template": "Drake Hotline Bling",
-      "maker": "https://imgflip.com/memegenerator/181913649",
+      "context": "Bills say Dalton Kincaid makes them better. Why isn’t he playing more? - The Athletic / AFC Notes: Breece Hall, Dalton Kincaid, Bills, Dolphins, Jets / The Bills’ 13-Personnel Obsession and Dalton Kincaid’s Diminished Role| WGR Middays",
+      "template_id": "322841258",
+      "template": "Anakin Padme 4 Panel",
+      "maker": "https://imgflip.com/memegenerator/322841258",
       "boxes": [
-        "Resting on the sideline for one drive",
-        "Playing 120 snaps on offense and defense"
+        "We run 13 personnel today",
+        "So Kincaid gets targeted?",
+        "So Kincaid gets targeted?"
       ],
-      "caption": "Conditioning coach has the easiest job in the building.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Travis Hunter playing both cornerback and wide receiver without taking a breath.",
-      "score": 8.0,
-      "editor": "Perfect fit for Travis Hunter's legendary two-way snap counts.",
+      "caption": "Bills nation just wants to see him run a route.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Fantasy managers and Bills fans frustrated by Kincaid's low target count.",
+      "score": 9.0,
+      "editor": "Nails the NFL 13-personnel nuance and fantasy football frustration perfectly.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "today weather",
+      "title": "today temperature",
       "where": "IN"
     },
     {
-      "title": "weather report",
+      "title": "new delhi traffic",
       "where": "IN"
     },
     {
-      "title": "todays weather",
+      "title": "indigo",
       "where": "IN"
     },
     {
-      "title": "rohit sharma",
+      "title": "bengaluru weather",
       "where": "IN"
     },
     {
-      "title": "mls",
+      "title": "delhi temperature",
       "where": "IN"
     },
     {
-      "title": "weather lucknow",
+      "title": "carlos espí",
       "where": "IN"
     },
     {
-      "title": "travis hunter",
+      "title": "duke women's soccer",
       "where": "US"
     },
     {
-      "title": "gio lopez parents",
+      "title": "49ers record",
       "where": "US"
     },
     {
-      "title": "ufc",
+      "title": "dalton kincaid",
       "where": "US"
     },
     {
-      "title": "darian mensah",
+      "title": "los calis",
       "where": "US"
     },
     {
-      "title": "gio lopez",
+      "title": "jsn receiving yards",
       "where": "US"
     },
     {
-      "title": "rob ezell",
+      "title": "49ers schedule 2026",
       "where": "US"
     },
     {
-      "title": "dominic mclaughlin",
-      "where": "US"
-    },
-    {
-      "title": "chris fowler",
-      "where": "US"
-    },
-    {
-      "title": "twee",
-      "where": "US"
-    },
-    {
-      "title": "cynthia nixon",
+      "title": "khalil shakir",
       "where": "US"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 8/10 (Spot-on winter relatability in North India; format fits cleanly.): A train hitting a school bus, Sudden rain and dense fog / My 6 AM morning routine",
-    "editor 7/10 (Classic relatable late-night UFC viewing dilemma.): Left Exit 12 Off Ramp, Going to bed at 11 PM / Watching UFC main card / Me on Saturday night",
-    "editor 7/10 (Accurate and fun reaction to Heisman red carpet fashion buzz.): Distracted Boyfriend, Darian Mensah bow tie / College football fans / Actual Heisman voting stats",
-    "editor 6/10 (Decent setup, though the caption does the heavy lifting of delivering the punchline.): Anakin Padme 4 Panel, Daniel Radcliffe gave Potter advice / Deep acting techniques right? / Deep actin",
-    "editor 4/10 (MLS playoffs are a very niche topic for a general Indian feed.): Woman Yelling At Cat, You cannot compare MLS to Champions League! / Thomas Muller said it not me",
-    "editor 3/10 (Misunderstands the format; Tuxedo Pooh is for elevated vocabulary, not lazy habits.): Tuxedo Winnie The Pooh, Checking if it is cold outside / Googling today weather from under the blanket"
+    "editor 8/10 (Spot-on capture of Delhi residents' desperate hope for rain pollution relief.): Distracted Boyfriend, A single drop of rain / Delhi residents / An air purifier on max speed",
+    "editor 8/10 (Great sports humor making fun of the 49ers' veteran-heavy lineup.): They're The Same Picture, The 49ers roster / A luxury retirement home",
+    "editor 8/10 (Accurate alignment of Seahawks fans and fantasy owners over JSN's target share.): Epic Handshake, Seahawks fans / Fantasy managers / JSN getting 15 targets a game",
+    "editor 7/10 (Witty framing of Pune's record heat with crisp format execution.): Tuxedo Winnie The Pooh, December in Pune / Summer with a Christmas tree",
+    "editor 6/10 (Relatable Bengaluru weather joke, though 'invented' in box 2 is awkward phrasing.): Buff Doge vs. Cheems, Old Bengaluru weather / AC wasn't even invented here / Bengaluru weather now / N",
+    "editor 6/10 (Correct format usage, but a somewhat generic finals-vs-sports dilemma.): Two Buttons, Study for finals / Watch College Cup final / Duke students this Sunday"
   ]
 }

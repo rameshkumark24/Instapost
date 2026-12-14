@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "trend": "How an 8MB MCP Tool Response Crashes Claude Code — And How to Debug Prompt Cache Misses Across Agents",
-    "template_id": "247113703"
-  },
-  {
-    "date": "2026-11-14",
-    "trend": "TC39 `using` Declarations Land in V8 13: What Node.js 24 Developers Get for Free Without TypeScript",
-    "template_id": "178591752"
-  },
-  {
-    "date": "2026-11-14",
-    "trend": "jenny mccarthy",
-    "template_id": "181913649"
-  },
-  {
     "date": "2026-11-15",
     "trend": "The Claude Delusion",
     "template_id": "252600902"
@@ -428,5 +413,15 @@
     "date": "2026-12-13",
     "trend": "travis hunter",
     "template_id": "181913649"
+  },
+  {
+    "date": "2026-12-14",
+    "trend": "indigo",
+    "template_id": "226297822"
+  },
+  {
+    "date": "2026-12-14",
+    "trend": "dalton kincaid",
+    "template_id": "322841258"
   }
 ]
