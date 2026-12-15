@@ -1241,8 +1241,9 @@
    "UNDEFINED"
   ],
   "score": 10.0,
-  "status": "pending",
-  "drafted_at": "2026-12-06T13:02:37+00:00"
+  "status": "sent",
+  "drafted_at": "2026-12-06T13:02:37+00:00",
+  "sent_at": "2026-12-15T06:22:31+00:00"
  },
  {
   "concept": "left-join",

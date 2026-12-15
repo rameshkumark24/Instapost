@@ -1,110 +1,113 @@
 {
-  "date": "2026-12-14",
-  "built_at": "2026-12-14T00:44:16+00:00",
-  "daily_at": "2026-12-14T00:44:16+00:00",
+  "date": "2026-12-15",
+  "built_at": "2026-12-15T06:24:03+00:00",
+  "daily_at": "2026-12-15T06:24:03+00:00",
   "ideas": [
     {
-      "trend": "indigo",
+      "trend": "marvel avengers doomsday",
       "where": "IN",
       "pool": "IN",
-      "context": "IndiGo hit by Microsoft outage: What passengers need to know / Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services / IndiGo services hit by global Microsoft outage, airline working to restore systems",
-      "template_id": "226297822",
-      "template": "Panik Kalm Panik",
-      "maker": "https://imgflip.com/memegenerator/226297822",
+      "context": "‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble / ‘Avengers: Doomsday’: First Reactions From the Premiere / There's only 1 movie (and 1 TV show) you need to watch to understand 'Avengers: Doomsday'",
+      "template_id": "178591752",
+      "template": "Tuxedo Winnie The Pooh",
+      "maker": "https://imgflip.com/memegenerator/178591752",
       "boxes": [
-        "Flight to Mumbai in two hours",
-        "At least IndiGo is always on time",
-        "Microsoft crashed their servers"
+        "Watching a movie",
+        "Doing prerequisite homework for Avengers Doomsday"
       ],
-      "caption": "Back to hand-written boarding passes.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "The panic when a global tech outage hits airline boarding systems.",
+      "caption": "Need a master's degree in MCU history before going to the theatre.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Marvel movies now require watching multiple previous films and series just to keep up with the plot.",
       "score": 8.0,
-      "editor": "Perfect sequence for the IndiGo outage panic; highly shareable in India group chats.",
+      "editor": "Format used perfectly, MCU homework is hugely relatable in India.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "dalton kincaid",
+      "trend": "denis villeneuve",
       "where": "US",
       "pool": "US",
-      "context": "Bills say Dalton Kincaid makes them better. Why isn’t he playing more? - The Athletic / AFC Notes: Breece Hall, Dalton Kincaid, Bills, Dolphins, Jets / The Bills’ 13-Personnel Obsession and Dalton Kincaid’s Diminished Role| WGR Middays",
-      "template_id": "322841258",
-      "template": "Anakin Padme 4 Panel",
-      "maker": "https://imgflip.com/memegenerator/322841258",
+      "context": "I thought ‘Dune’ might go out with an Oscars bang. Instead, it’ll be a whimper / ‘Dune: Part Three’ is more soap opera than space opera / Revisiting Denis Villeneuve’s Oscar history ahead of ‘Dune: Part Three’",
+      "template_id": "100777631",
+      "template": "Is This A Pigeon",
+      "maker": "https://imgflip.com/memegenerator/100777631",
       "boxes": [
-        "We run 13 personnel today",
-        "So Kincaid gets targeted?",
-        "So Kincaid gets targeted?"
+        "Dune fans",
+        "Three hours of desert sand",
+        "Is this peak cinema?"
       ],
-      "caption": "Bills nation just wants to see him run a route.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Fantasy managers and Bills fans frustrated by Kincaid's low target count.",
-      "score": 9.0,
-      "editor": "Nails the NFL 13-personnel nuance and fantasy football frustration perfectly.",
+      "caption": "And we will sit through every minute of Dune Part Three.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Dune movies consist of massive cinematic shots of sand, which hardcore sci-fi fans treat like visual artwork.",
+      "score": 8.0,
+      "editor": "Great self-deprecating movie fan joke that uses the format accurately.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "today temperature",
+      "title": "top selling cars in india november 2026",
       "where": "IN"
     },
     {
-      "title": "new delhi traffic",
+      "title": "harry brook psl offer",
       "where": "IN"
     },
     {
-      "title": "indigo",
+      "title": "marvel avengers doomsday",
       "where": "IN"
     },
     {
-      "title": "bengaluru weather",
+      "title": "epic",
       "where": "IN"
     },
     {
-      "title": "delhi temperature",
+      "title": "adhar",
       "where": "IN"
     },
     {
-      "title": "carlos espí",
-      "where": "IN"
-    },
-    {
-      "title": "duke women's soccer",
+      "title": "zendaya",
       "where": "US"
     },
     {
-      "title": "49ers record",
+      "title": "portland weather",
       "where": "US"
     },
     {
-      "title": "dalton kincaid",
+      "title": "eric dane",
       "where": "US"
     },
     {
-      "title": "los calis",
+      "title": "lil tjay",
       "where": "US"
     },
     {
-      "title": "jsn receiving yards",
+      "title": "keisha lance",
       "where": "US"
     },
     {
-      "title": "49ers schedule 2026",
+      "title": "xmen",
       "where": "US"
     },
     {
-      "title": "khalil shakir",
+      "title": "denis villeneuve",
+      "where": "US"
+    },
+    {
+      "title": "sj sharks",
+      "where": "US"
+    },
+    {
+      "title": "kevin hart",
       "where": "US"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 8/10 (Spot-on capture of Delhi residents' desperate hope for rain pollution relief.): Distracted Boyfriend, A single drop of rain / Delhi residents / An air purifier on max speed",
-    "editor 8/10 (Great sports humor making fun of the 49ers' veteran-heavy lineup.): They're The Same Picture, The 49ers roster / A luxury retirement home",
-    "editor 8/10 (Accurate alignment of Seahawks fans and fantasy owners over JSN's target share.): Epic Handshake, Seahawks fans / Fantasy managers / JSN getting 15 targets a game",
-    "editor 7/10 (Witty framing of Pune's record heat with crisp format execution.): Tuxedo Winnie The Pooh, December in Pune / Summer with a Christmas tree",
-    "editor 6/10 (Relatable Bengaluru weather joke, though 'invented' in box 2 is awkward phrasing.): Buff Doge vs. Cheems, Old Bengaluru weather / AC wasn't even invented here / Bengaluru weather now / N",
-    "editor 6/10 (Correct format usage, but a somewhat generic finals-vs-sports dilemma.): Two Buttons, Study for finals / Watch College Cup final / Duke students this Sunday"
+    "touches a subject the page never jokes about",
+    "editor 8/10 (Cat comeback delivers a sharp, relatable punchline about the long wait since 2013.): Woman Yelling At Cat, AI could make GTA 6 in a few months! / Cool, we have been waiting since 2013",
+    "editor 7/10 (Solid commentary on Hollywood franchise milking using the format well.): Left Exit 12 Off Ramp, One quick sequel / 10 years of Jumanji / Hollywood studios",
+    "editor 6/10 (Relatable Indian bureaucracy headache, though Gru format turn is a bit mild.): Gru's Plan, Get an Aadhaar card / Link it to your PAN card / Link it to every service in Ind",
+    "editor 5/10 (Accurate local weather joke, but fairly routine.): Two Buttons, Hope for weekend snow / Prepare for weekend rain / Everyone in Portland",
+    "editor 3/10 (Just retells the score/headline without adding a real joke or twist.): Two guys on a bus, LA Kings fans / Sharks fans enjoying the win streak"
   ]
 }

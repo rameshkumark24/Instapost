@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "trend": "The Claude Delusion",
-    "template_id": "252600902"
-  },
-  {
-    "date": "2026-11-15",
-    "trend": "ChatGPT Stopped Recommending This App Overnight. The Culprit Was a Domain Move (and One Regex)",
-    "template_id": "89370399"
-  },
-  {
-    "date": "2026-11-15",
-    "trend": "How to Build an AI Membership and Class Booking Agent for a Gym",
-    "template_id": "188390779"
-  },
-  {
     "date": "2026-11-16",
     "trend": "The Agentic Loop Explained: Step Through the Plan, Build, Judge and Repeat Loop Behind AI Coding Agents",
     "template_id": "195515965"
@@ -423,5 +408,15 @@
     "date": "2026-12-14",
     "trend": "dalton kincaid",
     "template_id": "322841258"
+  },
+  {
+    "date": "2026-12-15",
+    "trend": "marvel avengers doomsday",
+    "template_id": "178591752"
+  },
+  {
+    "date": "2026-12-15",
+    "trend": "denis villeneuve",
+    "template_id": "100777631"
   }
 ]

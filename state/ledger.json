@@ -831,5 +831,12 @@
   "url": "https://gravitylinux.org/blog/m4-release/",
   "source": "hn",
   "posted_at": "2026-12-14T00:41:31+00:00"
+ },
+ {
+  "key": "go.dev/blog/llm-era",
+  "title": "Go Contributions in the LLM Era",
+  "url": "https://go.dev/blog/llm-era",
+  "source": "lobsters",
+  "posted_at": "2026-12-15T06:22:27+00:00"
  }
 ]
