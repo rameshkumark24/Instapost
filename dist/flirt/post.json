@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "undefined",
-  "term": "UNDEFINED",
-  "headline": "You declared us a thing, but never gave us any real value. We're UNDEFINED.",
-  "caption": "You declared us a thing, but never gave us any real value. We're UNDEFINED.\n\n—\nUNDEFINED: declared, but never given a value.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
-  "date": "2026-12-15",
-  "built_at": "2026-12-15T06:22:31+00:00",
+  "concept": "left-join",
+  "term": "LEFT JOIN",
+  "headline": "I kept all my love for you, even when you brought nothing back to me. Classic LEFT JOIN.",
+  "caption": "I kept all my love for you, even when you brought nothing back to me. Classic LEFT JOIN.\n\n—\nLEFT JOIN: keeps every row on the left even when the right has no match.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "date": "2026-12-16",
+  "built_at": "2026-12-16T00:04:34+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true

@@ -838,5 +838,12 @@
   "url": "https://go.dev/blog/llm-era",
   "source": "lobsters",
   "posted_at": "2026-12-15T06:22:27+00:00"
+ },
+ {
+  "key": "jo3-l.dev/posts/chonky-sdk",
+  "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+  "url": "https://jo3-l.dev/posts/chonky-sdk/",
+  "source": "hn",
+  "posted_at": "2026-12-16T00:04:30+00:00"
  }
 ]

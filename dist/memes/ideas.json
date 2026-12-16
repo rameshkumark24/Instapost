@@ -1,113 +1,13 @@
 {
-  "date": "2026-12-15",
-  "built_at": "2026-12-15T06:24:03+00:00",
-  "daily_at": "2026-12-15T06:24:03+00:00",
-  "ideas": [
-    {
-      "trend": "marvel avengers doomsday",
-      "where": "IN",
-      "pool": "IN",
-      "context": "‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble / ‘Avengers: Doomsday’: First Reactions From the Premiere / There's only 1 movie (and 1 TV show) you need to watch to understand 'Avengers: Doomsday'",
-      "template_id": "178591752",
-      "template": "Tuxedo Winnie The Pooh",
-      "maker": "https://imgflip.com/memegenerator/178591752",
-      "boxes": [
-        "Watching a movie",
-        "Doing prerequisite homework for Avengers Doomsday"
-      ],
-      "caption": "Need a master's degree in MCU history before going to the theatre.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Marvel movies now require watching multiple previous films and series just to keep up with the plot.",
-      "score": 8.0,
-      "editor": "Format used perfectly, MCU homework is hugely relatable in India.",
-      "scored": true,
-      "drawn": true
-    },
-    {
-      "trend": "denis villeneuve",
-      "where": "US",
-      "pool": "US",
-      "context": "I thought ‘Dune’ might go out with an Oscars bang. Instead, it’ll be a whimper / ‘Dune: Part Three’ is more soap opera than space opera / Revisiting Denis Villeneuve’s Oscar history ahead of ‘Dune: Part Three’",
-      "template_id": "100777631",
-      "template": "Is This A Pigeon",
-      "maker": "https://imgflip.com/memegenerator/100777631",
-      "boxes": [
-        "Dune fans",
-        "Three hours of desert sand",
-        "Is this peak cinema?"
-      ],
-      "caption": "And we will sit through every minute of Dune Part Three.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Dune movies consist of massive cinematic shots of sand, which hardcore sci-fi fans treat like visual artwork.",
-      "score": 8.0,
-      "editor": "Great self-deprecating movie fan joke that uses the format accurately.",
-      "scored": true,
-      "drawn": true
-    }
-  ],
-  "trends": [
-    {
-      "title": "top selling cars in india november 2026",
-      "where": "IN"
-    },
-    {
-      "title": "harry brook psl offer",
-      "where": "IN"
-    },
-    {
-      "title": "marvel avengers doomsday",
-      "where": "IN"
-    },
-    {
-      "title": "epic",
-      "where": "IN"
-    },
-    {
-      "title": "adhar",
-      "where": "IN"
-    },
-    {
-      "title": "zendaya",
-      "where": "US"
-    },
-    {
-      "title": "portland weather",
-      "where": "US"
-    },
-    {
-      "title": "eric dane",
-      "where": "US"
-    },
-    {
-      "title": "lil tjay",
-      "where": "US"
-    },
-    {
-      "title": "keisha lance",
-      "where": "US"
-    },
-    {
-      "title": "xmen",
-      "where": "US"
-    },
-    {
-      "title": "denis villeneuve",
-      "where": "US"
-    },
-    {
-      "title": "sj sharks",
-      "where": "US"
-    },
-    {
-      "title": "kevin hart",
-      "where": "US"
-    }
-  ],
-  "problems": [],
+  "date": "2026-12-16",
+  "built_at": "2026-12-16T00:06:36+00:00",
+  "daily_at": "2026-12-16T00:06:36+00:00",
+  "skip": "nothing scored 7/10 or more",
   "rejects": [
     "touches a subject the page never jokes about",
-    "editor 8/10 (Cat comeback delivers a sharp, relatable punchline about the long wait since 2013.): Woman Yelling At Cat, AI could make GTA 6 in a few months! / Cool, we have been waiting since 2013",
-    "editor 7/10 (Solid commentary on Hollywood franchise milking using the format well.): Left Exit 12 Off Ramp, One quick sequel / 10 years of Jumanji / Hollywood studios",
-    "editor 6/10 (Relatable Indian bureaucracy headache, though Gru format turn is a bit mild.): Gru's Plan, Get an Aadhaar card / Link it to your PAN card / Link it to every service in Ind",
-    "editor 5/10 (Accurate local weather joke, but fairly routine.): Two Buttons, Hope for weekend snow / Prepare for weekend rain / Everyone in Portland",
-    "editor 3/10 (Just retells the score/headline without adding a real joke or twist.): Two guys on a bus, LA Kings fans / Sharks fans enjoying the win streak"
+    "editor 6/10 (Decent use of the Drake format for a viral sports debut, giving a simple smile without needing deep tech knowledge.): Drake Hotline Bling, Playing FIFA career mode / Debuting for Barcelona at 17",
+    "editor 4/10 (Uses the exit ramp format correctly, but the joke is a bit wordy and dry regarding UP seat-sharing politics.): Left Exit 12 Off Ramp, Focus on policy and issues / Fighting over seat shares / Everyone",
+    "editor 2/10 (Retells a headline with no real punchline; Dow Jones and US markets aren't a massive meme staple for a general Indian au): Always Has Been, Wait, the whole market is just red? / Always has been",
+    "editor 2/10 (401(k) is a US retirement account, meaning this trend has very little resonance for a mainstream Indian audience.): Sleeping Shaq, Checking my account after two weeks / It actually loaded"
   ]
 }
