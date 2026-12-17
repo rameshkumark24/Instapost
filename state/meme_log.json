@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "trend": "The Agentic Loop Explained: Step Through the Plan, Build, Judge and Repeat Loop Behind AI Coding Agents",
-    "template_id": "195515965"
-  },
-  {
-    "date": "2026-11-16",
-    "trend": "Please Implement A Quorum Database",
-    "template_id": "124822590"
-  },
-  {
-    "date": "2026-11-16",
-    "trend": "gasbuddy",
-    "template_id": "112126428"
-  },
-  {
-    "date": "2026-11-17",
-    "trend": "Jiff 1.0: A datetime library for Rust",
-    "template_id": "181913649"
-  },
-  {
-    "date": "2026-11-17",
-    "trend": "funkycache: a Python library to cache functions in SQLite",
-    "template_id": "135256802"
-  },
-  {
-    "date": "2026-11-17",
-    "trend": "LLMs are compressors. So I chatted with gzip",
-    "template_id": "180190441"
-  },
-  {
     "date": "2026-11-18",
     "trend": "From GPT-3 to Agents: How AI Rewired Software in Six Years (2020-2026)",
     "template_id": "252600902"
@@ -418,5 +388,10 @@
     "date": "2026-12-15",
     "trend": "denis villeneuve",
     "template_id": "100777631"
+  },
+  {
+    "date": "2026-12-17",
+    "trend": "china tallest dam operations",
+    "template_id": "181913649"
   }
 ]

@@ -1,13 +1,95 @@
 {
-  "date": "2026-12-16",
-  "built_at": "2026-12-16T00:06:36+00:00",
-  "daily_at": "2026-12-16T00:06:36+00:00",
-  "skip": "nothing scored 7/10 or more",
+  "date": "2026-12-17",
+  "built_at": "2026-12-17T10:52:22+00:00",
+  "daily_at": "2026-12-17T10:52:22+00:00",
+  "ideas": [
+    {
+      "trend": "china tallest dam operations",
+      "where": "IN",
+      "pool": "IN",
+      "context": "World's Tallest Dam In China Starts Full Operations, Can Power Pakistan For 22 Days / China places 27 mirrors toward the icy slope of a mountain to speed up the construction of the tallest dam / The world's tallest-dam hydropower station operational in Southwest China, generating 7.7 billion kWh of electricity annually",
+      "template_id": "181913649",
+      "template": "Drake Hotline Bling",
+      "maker": "https://imgflip.com/memegenerator/181913649",
+      "boxes": [
+        "Building a normal dam",
+        "Placing 27 giant mirrors to speed it up"
+      ],
+      "caption": "China speedrunning engineering.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Using mirrors to heat a mountain is peak over-engineering.",
+      "score": 9.0,
+      "editor": "chaotic engineering flex, hits the exact meme tone for India",
+      "scored": true,
+      "drawn": true
+    }
+  ],
+  "trends": [
+    {
+      "title": "cyberattack",
+      "where": "IN"
+    },
+    {
+      "title": "china tallest dam operations",
+      "where": "IN"
+    },
+    {
+      "title": "hugh weibgen",
+      "where": "IN"
+    },
+    {
+      "title": "shama sinha",
+      "where": "IN"
+    },
+    {
+      "title": "kn654",
+      "where": "IN"
+    },
+    {
+      "title": "udin",
+      "where": "IN"
+    },
+    {
+      "title": "cuba",
+      "where": "US"
+    },
+    {
+      "title": "wkyt",
+      "where": "US"
+    },
+    {
+      "title": "va lottery",
+      "where": "US"
+    },
+    {
+      "title": "school closings ky",
+      "where": "US"
+    },
+    {
+      "title": "weather miami",
+      "where": "US"
+    },
+    {
+      "title": "joel embiid mavericks 76ers trade",
+      "where": "US"
+    },
+    {
+      "title": "ny islanders",
+      "where": "US"
+    },
+    {
+      "title": "joanna garland",
+      "where": "US"
+    },
+    {
+      "title": "laguardia airport",
+      "where": "US"
+    }
+  ],
+  "problems": [],
   "rejects": [
-    "touches a subject the page never jokes about",
-    "editor 6/10 (Decent use of the Drake format for a viral sports debut, giving a simple smile without needing deep tech knowledge.): Drake Hotline Bling, Playing FIFA career mode / Debuting for Barcelona at 17",
-    "editor 4/10 (Uses the exit ramp format correctly, but the joke is a bit wordy and dry regarding UP seat-sharing politics.): Left Exit 12 Off Ramp, Focus on policy and issues / Fighting over seat shares / Everyone",
-    "editor 2/10 (Retells a headline with no real punchline; Dow Jones and US markets aren't a massive meme staple for a general Indian au): Always Has Been, Wait, the whole market is just red? / Always has been",
-    "editor 2/10 (401(k) is a US retirement account, meaning this trend has very little resonance for a mainstream Indian audience.): Sleeping Shaq, Checking my account after two weeks / It actually loaded"
+    "Gru's Plan: 'step 3: the catch' runs to 48 characters, limit 36",
+    "editor 6/10 (relatable lottery joke, slightly niche format usage): Two Buttons, Check lottery results / Pretend I won anyway / Me after seeing KN-654 results",
+    "editor 3/10 (niche cricket reference, needs a lot of context): Sleeping Shaq, Actual career statistics and match reports / Finding out he is Lynn's heir appar",
+    "editor 2/10 (boring office tech joke, fails the rule about coding/office tech): Drake Hotline Bling, Updating software today / Clicking remind me tomorrow"
   ]
 }

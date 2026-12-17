@@ -1267,8 +1267,9 @@
    "MEMORY LEAK"
   ],
   "score": 9.0,
-  "status": "pending",
-  "drafted_at": "2026-12-06T13:02:37+00:00"
+  "status": "sent",
+  "drafted_at": "2026-12-06T13:02:37+00:00",
+  "sent_at": "2026-12-17T10:49:01+00:00"
  },
  {
   "concept": "type-error",
