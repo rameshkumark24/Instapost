@@ -1280,8 +1280,9 @@
    "TYPE ERROR"
   ],
   "score": 9.0,
-  "status": "pending",
-  "drafted_at": "2026-12-06T13:02:37+00:00"
+  "status": "sent",
+  "drafted_at": "2026-12-06T13:02:37+00:00",
+  "sent_at": "2026-12-18T10:29:27+00:00"
  },
  {
   "concept": "phishing",
@@ -1378,5 +1379,119 @@
   "score": 7.0,
   "status": "pending",
   "drafted_at": "2026-12-11T02:33:41+00:00"
+ },
+ {
+  "concept": "session-expired",
+  "term": "SESSION EXPIRED",
+  "domain": "web",
+  "text": "You went quiet for months, and now you want back in? SESSION EXPIRED.",
+  "terms": [
+   "SESSION EXPIRED"
+  ],
+  "score": 10.0,
+  "status": "pending",
+  "drafted_at": "2026-12-18T10:29:25+00:00"
+ },
+ {
+  "concept": "finally",
+  "term": "FINALLY",
+  "domain": "code",
+  "text": "Whether we make it or crash, you're where I end up. FINALLY.",
+  "terms": [
+   "FINALLY"
+  ],
+  "score": 10.0,
+  "status": "pending",
+  "drafted_at": "2026-12-18T10:29:25+00:00"
+ },
+ {
+  "concept": "callback",
+  "term": "CALLBACK",
+  "domain": "code",
+  "text": "I said I was done, but I left you a CALLBACK just in case you changed your mind.",
+  "terms": [
+   "CALLBACK"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-18T10:29:25+00:00"
+ },
+ {
+  "concept": "logs",
+  "term": "LOGS",
+  "domain": "devops",
+  "text": "You only read our old texts to find where it went wrong between you and me. Checking the LOGS?",
+  "terms": [
+   "LOGS"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-18T10:29:25+00:00"
+ },
+ {
+  "concept": "overfitting",
+  "term": "OVERFITTING",
+  "domain": "ml",
+  "text": "I learned you so well that I fail on everyone else. Textbook OVERFITTING.",
+  "terms": [
+   "OVERFITTING"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-18T10:29:25+00:00"
+ },
+ {
+  "concept": "epoch",
+  "term": "EPOCH",
+  "domain": "ml",
+  "text": "We've been through everything together, and that was just our first EPOCH.",
+  "terms": [
+   "EPOCH"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-18T10:29:25+00:00"
+ },
+ {
+  "concept": "401",
+  "term": "401 UNAUTHORIZED",
+  "domain": "web",
+  "text": "You want my heart, but you haven't proved who you are to me. 401 UNAUTHORIZED.",
+  "terms": [
+   "401 UNAUTHORIZED"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-18T10:29:25+00:00"
+ },
+ {
+  "concept": "optimistic-locking",
+  "term": "OPTIMISTIC LOCKING",
+  "domain": "sql",
+  "text": "I assumed nobody else was pursuing you until I tried to make it official. Pure OPTIMISTIC LOCKING.",
+  "terms": [
+   "OPTIMISTIC LOCKING"
+  ],
+  "score": 7.0,
+  "status": "pending",
+  "drafted_at": "2026-12-18T10:29:25+00:00"
+ },
+ {
+  "concept": "feature-flag",
+  "term": "FEATURE FLAG",
+  "domain": "devops",
+  "text": "",
+  "terms": [],
+  "status": "skipped",
+  "drafted_at": "2026-12-18T10:29:25+00:00"
+ },
+ {
+  "concept": "reflog",
+  "term": "REFLOG",
+  "domain": "git",
+  "text": "",
+  "terms": [],
+  "status": "skipped",
+  "drafted_at": "2026-12-18T10:29:25+00:00"
  }
 ]

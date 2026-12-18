@@ -1,11 +1,11 @@
 {
   "channel": "flirt",
-  "concept": "memory-leak",
-  "term": "MEMORY LEAK",
-  "headline": "I never stopped holding onto you, and now you're slowly draining everything I have left. Total MEMORY LEAK.",
-  "caption": "I never stopped holding onto you, and now you're slowly draining everything I have left. Total MEMORY LEAK.\n\n—\nMEMORY LEAK: holding on to something you stopped using, until it costs you everything.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
-  "date": "2026-12-17",
-  "built_at": "2026-12-17T10:49:01+00:00",
+  "concept": "type-error",
+  "term": "TYPE ERROR",
+  "headline": "I tried treating you like boyfriend material, but that was a TYPE ERROR.",
+  "caption": "I tried treating you like boyfriend material, but that was a TYPE ERROR.\n\n—\nTYPE ERROR: an operation used on a kind of value it does not work with.\n\n#programmerhumor #codinglife #devlife #sqljokes #programming #softwareengineer #codingmemes",
+  "date": "2026-12-18",
+  "built_at": "2026-12-18T10:29:27+00:00",
   "image": "card.jpg",
   "hold": false,
   "dry_run": true
