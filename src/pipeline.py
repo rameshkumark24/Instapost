@@ -1,8 +1,10 @@
-"""Nightly build: harvest -> select -> compose -> render -> stage.
+"""Daily news card: why something is trending in India or the US today.
 
-Runs on GitHub Actions twice a day (build.yml), and the first run that day
-builds. Nothing here talks to Instagram: Telegram delivers the card and its
-caption, and dist/news/ keeps them, committed to the repo.
+trends -> pick -> write -> render -> stage. Runs on GitHub Actions in the daily
+build (build.yml), after the memes, so it explains a trend they did not take.
+Nothing here talks to Instagram: Telegram delivers the card and its caption,
+and dist/news/ keeps them, committed to the repo. Until 19 Dec 2026 this built
+the "DAILY TECH BRIEF" from tech news instead.
 
 Exit codes: 0 built, 0 deliberately skipped, 1 failed.
 """
@@ -15,12 +17,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from . import config as cfg
-from . import notify, preflight
-from .compose import compose
-from .harvest import harvest_all
+from . import memes, notify, preflight, trend_card, trends
 from .ledger import Ledger
 from .render import render
-from .score import select
 
 logging.basicConfig(
     level=logging.INFO,
@@ -43,23 +42,26 @@ def main() -> int:
         log.info("build for %s (dry_run=%s)", today.date(), cfg.DRY_RUN)
         cfg.assert_branding_ready(CHANNEL)
 
-        stage = "harvest"
-        items = harvest_all()
-        log.info("harvested %d unique candidates", len(items))
-
-        stage = "select"
+        stage = "trends"
+        found, problems = trends.gather()
         ledger = Ledger()
-        try:
-            winner = select(items, ledger)
-        except LookupError as exc:
-            # Not an error. Publishing nothing beats publishing filler.
-            log.warning("no post tonight: %s", exc)
-            notify.skipped(str(exc))
-            _mark_skipped(today, str(exc))
-            return 0
+        # Readable, safe, and neither memed nor explained this week. The memes
+        # run first, so today's are in their log already.
+        memed = memes.recent(memes.load_log(), "trend", cfg.MEME_TREND_COOLDOWN_DAYS, today.date())
+        explained = {t.casefold() for t in ledger.recent_titles(cfg.TREND_CARD_COOLDOWN_DAYS)}
+        offered = trend_card.options(memes.usable(found, memed | explained), today.date())
 
-        stage = "compose"
-        post = compose(winner)
+        stage = "write"
+        try:
+            card = trend_card.write(offered)
+        except trend_card.NoCard as exc:
+            # Not an error. Publishing nothing beats publishing a guess.
+            reason = f"no news card today: {exc}" + (f" ({'; '.join(problems)})" if problems else "")
+            log.warning(reason)
+            notify.skipped(reason)
+            _mark_skipped(today, reason)
+            return 0
+        post = trend_card.post(card, today.date())
 
         stage = "render"
         image = render(post, DIST / "card.jpg")
@@ -89,9 +91,9 @@ def main() -> int:
         if post["hold"]:
             log.warning("hold.flag present -- Worker will not publish tonight")
 
-        # Recorded now, not after publishing: the Worker cannot commit to git,
-        # and a duplicate post is a worse outcome than a burned story. Clear the
-        # entry by hand if a publish fails and you want the topic back.
+        # Recorded now, not when you post: the build is the only thing that can
+        # write to the ledger, and the same trend explained twice in a week is
+        # worse than one left out.
         stage = "ledger"
         ledger.record(key=post["key"], title=post["title"], url=post["url"], source=post["source"])
 

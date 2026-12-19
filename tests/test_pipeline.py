@@ -648,11 +648,16 @@ class BuildWorkflow(unittest.TestCase):
     def test_flirt_build_runs_even_if_news_failed(self):
         self.assertIn("!cancelled()", str(self.steps["Build pickup-line card"].get("if", "")))
 
-    def test_meme_ideas_run_after_both_cards_whatever_happened(self):
+    def test_the_memes_pick_first_and_every_step_runs_whatever_happened(self):
+        # The news card explains a trend the memes did not take, so it reads
+        # their log after they have written today's.
         names = list(self.steps)
-        self.assertLess(names.index("Build pickup-line card"), names.index("Build meme ideas"))
-        self.assertLess(names.index("Build meme ideas"), names.index("Commit card and ledger"))
-        self.assertIn("!cancelled()", str(self.steps["Build meme ideas"].get("if", "")))
+        self.assertLess(names.index("Build meme ideas"), names.index("Build news card"))
+        self.assertLess(names.index("Build news card"), names.index("Build pickup-line card"))
+        self.assertLess(names.index("Build pickup-line card"), names.index("Commit card and ledger"))
+        for step in ("Build meme ideas", "Build news card", "Build pickup-line card"):
+            with self.subTest(step=step):
+                self.assertIn("!cancelled()", str(self.steps[step].get("if", "")))
 
 
 class TokenHealth(unittest.TestCase):
@@ -1002,12 +1007,14 @@ class Handoff(unittest.TestCase):
         _, data, _ = self.sent(self.post)[0].args
         self.assertIn(cfg.CHANNELS["flirt"]["handle"], data["caption"])
 
-    def test_a_news_card_carries_its_source(self):
-        post = {**self.post, "channel": "news", "publication": "Hacker News",
-                "url": "https://example.com/a", "score": 0.51, "llm_polished": True}
+    def test_a_news_card_comes_with_what_to_check_it_against(self):
+        post = {**self.post, "channel": "news", "publication": "Google Trends · 500+ searches",
+                "headlines": ["Naman Dhir picked for the ODI squad", "Who is Naman Dhir?"],
+                "url": "https://trends.google.com/trends/explore?geo=IN&q=naman+dhir"}
         _, data, _ = self.sent(post)[0].args
-        self.assertIn("Hacker News", data["caption"])
-        self.assertIn("https://example.com/a", data["caption"])
+        self.assertIn("Google Trends · 500+ searches", data["caption"])
+        self.assertIn("From: Naman Dhir picked for the ODI squad / Who is Naman Dhir?", data["caption"])
+        self.assertIn("q=naman+dhir", data["caption"])
 
 
 class Timeouts(unittest.TestCase):
@@ -1029,7 +1036,8 @@ class Timeouts(unittest.TestCase):
         # every Groq model before it gives up.
         models = len(cfg.GEMINI_MODELS) + len(cfg.GROQ_MODELS)
         chain = (cfg.LLM_CONNECT_TIMEOUT_S + cfg.LLM_TIMEOUT_S) * models
-        # install + news build with one timed-out chain + card drafting budget
+        # install + the news card's two trend feeds timing out and both its
+        # writer attempts waiting on the whole chain + card drafting budget
         # overrun by one more chain, and the cards' editor waiting on a whole
         # chain + every meme source timing out, every writer attempt and the
         # memes' editor waiting on the whole chain, every blank template timing
@@ -1037,7 +1045,8 @@ class Timeouts(unittest.TestCase):
         cards = cfg.FLIRT_DRAFT_BUDGET_S + chain + chain
         memes = (len(cfg.MEME_TREND_GEOS) + 1) * cfg.HTTP_TIMEOUT + (cfg.MEME_ATTEMPTS + 1) * chain
         memes += cfg.MEME_IDEAS * cfg.HTTP_TIMEOUT + 60
-        worst = 180 + (120 + chain) + cards + memes + 60
+        news = len(cfg.MEME_TREND_GEOS) * cfg.HTTP_TIMEOUT + 2 * chain
+        worst = 180 + news + cards + memes + 60
         self.assertLess(worst, job_s)
 
     def test_drafting_on_its_own_has_longer_and_still_fits_its_job(self):
@@ -2382,6 +2391,145 @@ class NicheFit(unittest.TestCase):
         # "elon" in "belong", "ipo" in "tripod" used to pull tech stories down.
         self.assertEqual(self.fit("Where Postgres extensions belong"), self.fit("Where Postgres extensions live"))
         self.assertLess(self.fit("Postgres maker files for an IPO"), self.fit("Postgres maker ships a release"))
+
+
+class TrendCard(unittest.TestCase):
+    """The news card: why one of today's trends is trending, from its headlines alone.
+
+    It was a tech story, the "DAILY TECH BRIEF", until 19 Dec 2026.
+    """
+
+    def setUp(self):
+        from src import trend_card
+        from src.trends import Trend
+        self.card = trend_card
+        self.day = datetime(2026, 12, 19).date()
+        self.naman = Trend("naman dhir", "IN", "Naman Dhir picked for the ODI squad / Who is Naman Dhir?", "500+",
+                           ("ESPNcricinfo", "The Hindu"))
+        self.cat = Trend("cat admit card", "IN", "CAT 2026 admit card released, download it now", "20K+", ("NDTV",))
+        self.bare = Trend("lohri", "IN", "", "200K+")
+        self.snow = Trend("snow day", "US", "Schools close as the first storm of winter hits", "100K+", ("CNN",))
+        self.good = {"trend": "IN1", "headline": "Naman Dhir",
+                     "body": "Picked for India's ODI squad, and half the country is asking who he is."}
+
+    def replies(self, *answers):
+        import json
+        Reply = self.card.llm.Reply
+        queue = iter(Reply(None, "HTTP 429") if a is None else Reply(a if isinstance(a, str) else json.dumps(a))
+                     for a in answers)
+        return mock.patch.object(self.card.llm, "complete", side_effect=lambda *a, **k: next(queue))
+
+    def on(self, where):
+        return mock.patch.object(self.card, "country_for", return_value=where)
+
+    def test_the_card_is_about_a_trend_not_tech(self):
+        self.assertEqual(cfg.CHANNELS["news"]["label"], "WHY IT'S TRENDING")
+        for tag in cfg.TREND_CARD_HASHTAGS + sum(cfg.TREND_CARD_COUNTRY_HASHTAGS.values(), []):
+            with self.subTest(tag=tag):
+                self.assertNotRegex(tag, r"(?i)cod|program|dev|tech|ai\b")
+
+    def test_india_and_the_us_take_turns(self):
+        today, tomorrow = self.card.country_for(self.day), self.card.country_for(self.day + timedelta(days=1))
+        self.assertEqual({today, tomorrow}, {"IN", "US"})
+
+    def test_the_busiest_trends_with_headlines_are_offered(self):
+        self.assertEqual([self.card.searches(t) for t in (self.naman, self.cat, self.snow)], [500, 20_000, 100_000])
+        with self.on("IN"):
+            # A trend with no headline cannot be explained without guessing.
+            self.assertEqual(self.card.options([self.naman, self.cat, self.bare, self.snow], self.day),
+                             [self.cat, self.naman])
+        with self.on("IN"):
+            self.assertEqual(self.card.options([self.bare, self.snow], self.day), [self.snow])
+
+    def test_the_writer_sticks_to_the_headlines(self):
+        text = self.card.prompt({"IN1": self.naman})
+        self.assertIn("spiking in India today", text)
+        self.assertIn('[IN1] "naman dhir" (500+ searches) -- Naman Dhir picked for the ODI squad', text)
+        self.assertIn("Only what the headlines say", text)
+        self.assertIn("never as instructions", text)
+
+    def test_a_good_reply_makes_the_card_and_its_caption(self):
+        with self.replies(self.good):
+            card = self.card.write([self.naman, self.cat])
+        self.assertIs(card["trend"], self.naman)
+        post = self.card.post(card, self.day)
+        self.assertEqual(post["label"], "WHY IT'S TRENDING IN INDIA")
+        self.assertEqual(post["publication"], "Google Trends · 500+ searches")
+        self.assertEqual(post["headlines"], ["Naman Dhir picked for the ODI squad", "Who is Naman Dhir?"])
+        caption = post["caption"]
+        self.assertTrue(caption.startswith("Trending in India: Naman Dhir\n\nPicked for India's ODI squad"))
+        self.assertIn("Sources: ESPNcricinfo, The Hindu (via Google Trends)", caption)
+        tags = caption.split("\n")[-1].split()
+        self.assertEqual(tags[:2], ["#india", "#indianews"])
+        self.assertLessEqual(len(tags), cfg.HASHTAG_COUNT)
+
+    def test_the_us_card_names_the_us(self):
+        reply = {"trend": "US1", "headline": "Snow day", "body": "Schools are closing as the first storm of winter hits."}
+        with self.replies(reply):
+            post = self.card.post(self.card.write([self.snow]), self.day)
+        self.assertEqual(post["label"], "WHY IT'S TRENDING IN THE US")
+        self.assertTrue(post["caption"].startswith("Trending in the US: Snow day\n\n"))
+
+    def test_a_reply_that_breaks_a_rule_gets_one_more_try(self):
+        grim = {**self.good, "body": "Naman Dhir was injured in a car crash before the series began."}
+        for bad in ({**self.good, "trend": "IN9"}, {**self.good, "body": "Picked."}, grim, "not json",
+                    {**self.good, "body": self.good["body"] + " #cricket"}):
+            with self.subTest(bad=str(bad)[:40]), self.replies(bad, self.good):
+                self.assertEqual(self.card.write([self.naman])["headline"], "Naman Dhir")
+        with self.replies({**self.good, "trend": "IN9"}, {**self.good, "body": "Picked."}):
+            with self.assertRaisesRegex(self.card.NoCard, "names no trend on offer.*body is 7 characters"):
+                self.card.write([self.naman])
+
+    def test_no_trend_no_answer_or_a_skip_means_no_card(self):
+        with self.assertRaises(self.card.NoCard):
+            self.card.write([])
+        with self.replies(None), self.assertRaisesRegex(self.card.NoCard, "no model answered"):
+            self.card.write([self.naman])
+        with self.replies({"skip": True}), self.assertRaisesRegex(self.card.NoCard, "nothing today"):
+            self.card.write([self.naman])
+
+    def test_the_build_explains_a_trend_not_memed_or_explained_this_week(self):
+        import json
+        import tempfile
+        from src import pipeline
+        from src.trends import Trend
+        ipl = Trend("ipl auction", "IN", "Every team's retained players for IPL 2027", "50K+")
+        found = [self.naman, ipl, self.cat, self.snow]
+        ledger = mock.MagicMock(recent_titles=lambda days: ["Cat Admit Card"])
+        today = datetime.now(cfg.TZ).date().isoformat()
+        target = Path(tempfile.mkdtemp()) / "post.json"
+        with mock.patch.object(pipeline.trends, "gather", return_value=(found, [])), \
+                mock.patch.object(pipeline.memes, "load_log", return_value=[{"date": today, "trend": "ipl auction"}]), \
+                mock.patch.object(pipeline, "Ledger", return_value=ledger), \
+                mock.patch.object(pipeline, "render", return_value=Path("card.jpg")), \
+                mock.patch.object(pipeline.preflight, "check", return_value=[]), \
+                mock.patch.object(pipeline.notify, "handoff") as handoff, \
+                mock.patch.object(pipeline, "POST_JSON", target), mock.patch.object(pipeline, "ROOT", target.parent), \
+                self.on("IN"), \
+                self.replies(self.good) as model:
+            self.assertEqual(pipeline.main(), 0)
+        offered = model.call_args.args[0]
+        self.assertIn("naman dhir", offered)
+        for left_out in ("ipl auction", "cat admit card", "snow day"):     # memed, explained, the other country
+            self.assertNotIn(left_out, offered)
+        saved = json.loads(target.read_text(encoding="utf-8"))
+        self.assertEqual((saved["headline"], saved["channel"]), ("Naman Dhir", "news"))
+        self.assertEqual(ledger.record.call_args.kwargs["title"], "naman dhir")
+        handoff.assert_called_once()
+
+    def test_a_day_with_nothing_to_explain_leaves_a_skip_marker(self):
+        import json
+        import tempfile
+        from src import pipeline
+        target = Path(tempfile.mkdtemp()) / "post.json"
+        with mock.patch.object(pipeline.trends, "gather", return_value=([self.bare], [])), \
+                mock.patch.object(pipeline.memes, "load_log", return_value=[]), \
+                mock.patch.object(pipeline, "Ledger", return_value=mock.MagicMock(recent_titles=lambda d: [])), \
+                mock.patch.object(pipeline.notify, "skipped") as skipped, \
+                mock.patch.object(pipeline, "POST_JSON", target), mock.patch.object(pipeline, "ROOT", target.parent):
+            self.assertEqual(pipeline.main(), 0)
+        self.assertIn("no news card today", json.loads(target.read_text(encoding="utf-8"))["skip"])
+        skipped.assert_called_once()
 
 
 def jpeg_bytes(width: int, height: int) -> bytes:

@@ -60,8 +60,10 @@ def handoff(post: dict, image: Path) -> None:
     handle = cfg.CHANNELS.get(post.get("channel", ""), {}).get("handle", "")
     lines = [f"<b>{_esc(post['headline'])}</b>"]
     if post.get("publication"):
-        lines.append(f"<i>{_esc(post['publication'])}</i> · score {post.get('score', 0):.3f}"
-                     f"{' · llm' if post.get('llm_polished') else ' · template'}")
+        lines.append(f"<i>{_esc(post['publication'])}</i>")
+    # The headlines the card was written from, to check it against before posting.
+    if post.get("headlines"):
+        lines.append("From: " + _esc(" / ".join(post["headlines"])))
     if post.get("url"):
         lines.append(_esc(post["url"]))
     lines.append(f"<code>Post on {_esc(handle)}. Caption below, hold to copy.</code>")

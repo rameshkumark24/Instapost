@@ -53,8 +53,22 @@ jobs:
           pip install -r requirements.txt
           playwright install --with-deps chromium
 
+      # India's and the US's trends today, turned into up to two finished memes.
+      # First, so the memes get first pick of the day's trends: the news card
+      # then explains one they did not take, reading their log.
+      - name: Build meme ideas
+        if: steps.guard.outputs.memes != 'done' && !cancelled()
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+        run: python -m src.pipeline_memes
+
+      # Runs even when the memes failed: it needs only their log, which a
+      # failed meme step leaves as it was.
       - name: Build news card
-        if: steps.guard.outputs.news != 'done'
+        if: steps.guard.outputs.news != 'done' && !cancelled()
         env:
           # Shadow mode unless the repository variable LIVE is exactly "true".
           # Set it at Settings -> Secrets and variables -> Actions -> Variables
@@ -86,17 +100,6 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
         run: python -m src.pipeline_flirt
-
-      # India's and the US's trends today, turned into up to two finished memes.
-      # Runs whatever happened above: it reads nothing the cards leave behind.
-      - name: Build meme ideas
-        if: steps.guard.outputs.memes != 'done' && !cancelled()
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          TG_TOKEN: ${{ secrets.TG_TOKEN }}
-          TG_CHAT: ${{ secrets.TG_CHAT }}
-        run: python -m src.pipeline_memes
 
       # Runs even if a build step failed. The two accounts are independent: a
       # flirt build that refuses to run (say, its handle is not set yet) must

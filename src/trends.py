@@ -1,9 +1,9 @@
-"""What people in India and the US are searching for today, for the memes.
+"""What people in India and the US are searching for today, for the memes and the news card.
 
 Google Trends' daily RSS, one feed per country, official and keyless: the
 searches that spiked today, each with the headlines saying why. Until 7 Dec 2026
 the memes also read the day's top tech stories, which the news build left
-behind for them.
+behind for them; since 19 Dec the news card explains one of these trends.
 
 The formats the memes are drawn on are not fetched: they are a fixed, measured
 set in meme_formats.py. A feed that fails is logged and left out.
@@ -31,6 +31,7 @@ class Trend:
     where: str              # the country it is trending in: "IN" or "US"
     context: str = ""       # the headlines saying why it is trending, " / " between them
     traffic: str = ""       # Google's rough search count, such as "200K+"
+    sources: tuple[str, ...] = ()   # the outlets those headlines are from, each once
 
 
 def latin(text: str) -> bool:
@@ -62,10 +63,14 @@ def parse_trends(xml: bytes, geo: str) -> list[Trend]:
         # last. On 7 Dec 2026 "spain u-17 vs argentina u-17" led with a betting
         # tip on Italy and Brazil, and only the third headline on "gary hall
         # jr." said he had lost his home in the LA fires.
-        heads = ((n.findtext(f"{_HT}news_item_title") or "").strip() for n in item.iter(f"{_HT}news_item"))
+        news = list(item.iter(f"{_HT}news_item"))
+        heads = ((n.findtext(f"{_HT}news_item_title") or "").strip() for n in news)
         context = " / ".join(dict.fromkeys(h for h in heads if h))
+        # The news card names where its facts came from.
+        outlets = ((n.findtext(f"{_HT}news_item_source") or "").strip() for n in news)
+        sources = tuple(dict.fromkeys(s for s in outlets if s))
         traffic = (item.findtext(f"{_HT}approx_traffic") or "").strip()
-        out.append(Trend(title=title, where=geo, context=context, traffic=traffic))
+        out.append(Trend(title=title, where=geo, context=context, traffic=traffic, sources=sources))
     return out[: cfg.MEME_TRENDS_PER_GEO]
 
 

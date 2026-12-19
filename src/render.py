@@ -62,7 +62,8 @@ def render(post: dict, out: Path | None = None, channel: dict | None = None) -> 
         # substitutes a fallback and the card ships in the wrong typeface.
         page.wait_for_function("document.fonts.ready.then(() => true)")
         page.wait_for_timeout(250)
-        _assert_font_loaded(page, ['700 100px "Bricolage Grotesque"', '400 27px "IBM Plex Mono"'])
+        _assert_font_loaded(page, ['700 100px "Bricolage Grotesque"', '400 27px "Bricolage Grotesque"',
+                                   '400 22px "IBM Plex Mono"'])
         page.evaluate("fit()")
 
         fit = page.evaluate("window.__fit")
@@ -90,7 +91,9 @@ def _card_html(post: dict, channel: dict | None = None) -> str:
         body=post["body"],
         publication=post["publication"],
         date=post.get("date_label") or datetime.now(cfg.TZ).strftime("%d %b %Y").upper(),
-        brand={**cfg.BRAND, **(channel or cfg.CHANNELS["news"])},
+        # A card may name its own label: the trend card says which country.
+        brand={**cfg.BRAND, **(channel or cfg.CHANNELS["news"]),
+               **({"label": post["label"]} if post.get("label") else {})},
         w=cfg.CARD_W,
         h=cfg.CARD_H,
     )
@@ -178,9 +181,16 @@ def _assert_within_contract(post: dict) -> None:
 
 
 def _assert_font_loaded(page, specs: list[str]) -> None:
-    """Chromium substitutes a fallback silently, so check the real faces."""
+    """Chromium substitutes a fallback silently, so check the real faces.
+
+    Each is asked for first. A face starts loading only once something uses
+    it, and the news card's body face was once still on its way when
+    fonts.ready said everything had loaded.
+    """
     ok = page.evaluate(
-        "specs => specs.every(s => document.fonts.check(s))", specs
+        "specs => Promise.all(specs.map(s => document.fonts.load(s)))"
+        ".then(() => specs.every(s => document.fonts.check(s)))",
+        specs,
     )
     if not ok:
         raise RenderError(f"webfonts did not load ({specs}); card would ship in a fallback")

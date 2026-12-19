@@ -179,7 +179,8 @@ CHANNELS = {
         "template": "card.html",
         "dist": "news",
         "handle": HANDLE,
-        "label": "DAILY TECH BRIEF",
+        # The card sets its own, naming the country: "WHY IT'S TRENDING IN INDIA".
+        "label": "WHY IT'S TRENDING",
         "accent": "#FF6B35",
     },
     "flirt": {
@@ -190,6 +191,15 @@ CHANNELS = {
         "accent": "#F0508A",
     },
 }
+
+# The news card: one of today's trends in India or the US, and why it is
+# trending. It was a tech story, the "DAILY TECH BRIEF", until 19 Dec 2026.
+# The countries take turns by day; the card offers the model the busiest few
+# of that country's trends, and skips any it explained this week.
+TREND_CARD_OPTIONS = 6
+TREND_CARD_COOLDOWN_DAYS = 7
+TREND_CARD_HASHTAGS = ["#trending", "#news", "#whyistrending", "#explained", "#todaysnews"]
+TREND_CARD_COUNTRY_HASHTAGS = {"IN": ["#india", "#indianews"], "US": ["#usa", "#usnews"]}
 
 # Cards drafted per batch, and the number still waiting to go out below which
 # another batch is drafted. One card goes out a day, so twelve is a fortnight.

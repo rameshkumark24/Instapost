@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root {
     --ink:    {{ brand.ink }};
@@ -96,11 +96,13 @@
 
   /* --- body --- */
 
+  /* The headline's face, not monospace: the body says why something is
+     trending, in plain words, and no longer reads like a terminal. */
   #body {
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 27px;
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    font-size: 30px;
     font-weight: 400;
-    line-height: 1.52;
+    line-height: 1.42;
     color: color-mix(in srgb, var(--paper) 74%, var(--ink));
     border-left: 3px solid color-mix(in srgb, var(--accent) 55%, transparent);
     padding-left: 26px;
