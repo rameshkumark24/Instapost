@@ -1997,6 +1997,18 @@ class MemeIdeas(unittest.TestCase):
         self.assertIn("on a trend most people there never heard of", editor)
         self.assertNotIn("developer", editor.lower())
 
+    def test_a_joke_has_to_be_true_in_the_country_it_is_for(self):
+        # 9 Dec 2026: a US meme went out at 8/10 with the Champions League "at 3 AM".
+        # That is India's clock; in the US those matches are on in the afternoon.
+        answer = [self.idea("IN1", DRAKE), self.idea("US1", ALWAYS)]
+        with self.replies(answer, [], self.scores(8, 7)) as model:
+            self.memes.draft(self.pool, self.formats)
+        writer, editor = model.call_args_list[0].args[0], model.call_args_list[-1].args[0]
+        self.assertIn("True where the reader lives: their clock, their TV, their money, their weather.", writer)
+        self.assertIn("match in Europe is on during the US working day, and late at night in India.", writer)
+        self.assertIn("true in the other country but not in this one: when a match is on, a price, the weather",
+                      editor)
+
     def test_the_editor_sees_the_trend_each_meme_hangs_on(self):
         # 19 Nov 2026: "Gemini 4 Neon / Me / Opus 5.5" scored 4/10 for "made-up
         # version numbers". Both names were in that day's headline.

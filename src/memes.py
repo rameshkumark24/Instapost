@@ -129,6 +129,8 @@ What makes a meme land:
 - Never retell the headline. Write what everyone in the chat thinks when they see it.
 - Never explain the joke. The caption is a second, smaller laugh, not a summary.
 - Facts must be true: a wrong score, year, number or name kills the joke for the people who know.
+- True where the reader lives: their clock, their TV, their money, their weather. A Champions League
+  match in Europe is on during the US working day, and late at night in India.
 {sections}
 Formats. Give the id, and fill every box, in order, within its limit:
 {formats}
@@ -197,6 +199,7 @@ and not in tech.
   - a joke about coding or office tech that only borrows the trend's name;
   - on a trend most people there never heard of;
   - gets a fact wrong (a score, a date, a number, who did what);
+  - true in the other country but not in this one: when a match is on, a price, the weather;
   - mean about a real person.
 
 Each candidate shows the trend it hangs on and why it is trending, so you can check its facts
