@@ -79,7 +79,6 @@ jobs:
             ${{ github.event_name == 'workflow_dispatch'
                 && inputs.dry_run
                 || vars.LIVE != 'true' }}
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           TG_TOKEN: ${{ secrets.TG_TOKEN }}

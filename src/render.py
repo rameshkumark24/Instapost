@@ -160,7 +160,7 @@ def render_avatar(
 
 
 def _assert_within_contract(post: dict) -> None:
-    """Enforce the length contract here, not just in compose.
+    """Enforce the length contract here, not just where the copy is written.
 
     Over-long copy does not necessarily *overflow* -- the fit script will shrink
     it to 46px across five lines, which passes every geometric check and still
