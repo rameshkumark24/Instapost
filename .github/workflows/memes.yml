@@ -2,7 +2,7 @@ name: meme-ideas-now
 
 # The meme step on its own: a fresh batch without building the two cards again.
 # The daily build (build.yml) already runs it once a day; this is for "send me
-# another two" without spending a news story and a tech-metaphor card. Trends
+# another two" without spending a news card and a pickup-line card. Trends
 # memed in the last week are not offered again, so a second batch hangs on
 # other trends than the first.
 #

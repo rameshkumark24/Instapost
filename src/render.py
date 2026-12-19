@@ -187,7 +187,7 @@ def _assert_font_loaded(page, specs: list[str]) -> None:
 
 
 def _highlight(text: str, terms: list[str]) -> Markup:
-    """Escape the line, then bold the technical terms inside it.
+    """Escape the line, then bold the terms inside it.
 
     Escaping first and injecting markup after is what keeps this safe: the
     quote text comes from an LLM and is never trusted as HTML.
@@ -206,7 +206,7 @@ def _highlight(text: str, terms: list[str]) -> Markup:
 
 
 def render_quote(entry: dict, channel: dict, out: Path | None = None) -> Path:
-    """Render a tech-metaphor card for the flirt channel."""
+    """Render a pickup-line card for the flirt channel."""
     out = out or DIST / channel["dist"] / "card.jpg"
     out.parent.mkdir(parents=True, exist_ok=True)
 
@@ -233,7 +233,7 @@ def render_quote(entry: dict, channel: dict, out: Path | None = None) -> Path:
         page.set_content(html, wait_until="networkidle")
         page.wait_for_function("document.fonts.ready.then(() => true)")
         page.wait_for_timeout(250)
-        _assert_font_loaded(page, ['600 40px "IBM Plex Mono"', '400 40px "IBM Plex Mono"'])
+        _assert_font_loaded(page, ['600 40px "Bricolage Grotesque"', '400 40px "Bricolage Grotesque"'])
         page.evaluate("fit()")
 
         fit = page.evaluate("window.__fit")

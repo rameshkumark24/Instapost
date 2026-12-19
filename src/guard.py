@@ -14,7 +14,7 @@ instead of losing it.
 
 Each step is judged on its own output. The guard used to read only the news
 card's, so a news step that failed on the first run would have had the second
-send another tech-metaphor card and three more memes beside the news it
+send another pickup-line card and three more memes beside the news it
 retried. Memes count only when the daily build made them: a batch asked for
 by hand (meme-ideas-now) is extra, not the day's.
 

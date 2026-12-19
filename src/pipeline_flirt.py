@@ -1,4 +1,4 @@
-"""Daily build for the tech-metaphor card.
+"""Daily build for the pickup-line card.
 
 Unlike the news pipeline there is no harvesting and no scoring: candidates were
 drafted in advance, and this renders the oldest one that has not gone out yet.

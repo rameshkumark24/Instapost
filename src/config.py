@@ -186,7 +186,7 @@ CHANNELS = {
         "template": "quote.html",
         "dist": "flirt",
         "handle": HANDLE,
-        "label": "// TECH, BUT MAKE IT PERSONAL",
+        "label": "PICKUP LINE OF THE DAY",
         "accent": "#F0508A",
     },
 }
@@ -205,9 +205,11 @@ FLIRT_DRAFT_BUDGET_S = 300
 # build's 300s, gave 5 cards of the 12 asked for.
 FLIRT_DRAFT_BUDGET_ALONE_S = 600
 
+# Pickup lines and relationship humour, not tech: the cards stopped using tech
+# terms on 19 Dec 2026, as the memes had on 7 Dec.
 FLIRT_HASHTAGS = [
-    "#programmerhumor", "#codinglife", "#devlife", "#sqljokes",
-    "#programming", "#softwareengineer", "#codingmemes", "#techhumor",
+    "#pickuplines", "#flirtymemes", "#relationshipmemes", "#crushmemes",
+    "#datingmemes", "#relatable", "#desimemes", "#singlelife",
 ]
 
 # --- memes -------------------------------------------------------------------

@@ -1,4 +1,4 @@
-"""Draft tech-metaphor cards now, outside the daily build.
+"""Draft pickup-line cards now, outside the daily build.
 
 The daily build already tops the queue up when it runs low. This is for
 redrafting on demand -- after the brief changes, say -- without building a

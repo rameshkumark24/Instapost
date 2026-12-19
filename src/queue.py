@@ -1,4 +1,4 @@
-"""The card queue for the tech-metaphor account.
+"""The queue of pickup-line cards.
 
 Candidates are drafted in batches and kept here. Each build renders the oldest
 one that has not gone out yet, and Telegram delivers it for you to post by

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&display=swap" rel="stylesheet">
 <style>
   :root {
     --ink:    {{ brand.ink }};
@@ -20,9 +20,9 @@
   body {
     background: var(--ink);
     color: var(--paper);
-    /* Monospace throughout: the card is a line of code as much as a line of
-       writing, and the even rhythm is what makes the term drops land. */
-    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    /* The news card's face. Until 19 Dec 2026 this card was monospace, a line
+       of code as much as a line of writing; its terms are everyday ones now. */
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
 
@@ -71,7 +71,7 @@
     text-wrap: pretty;
   }
 
-  /* The technical term is the payload. Weight and colour carry it, so the
+  /* The term is the payload. Weight and colour carry it, so the
      card still reads at thumbnail size where the sentence does not. */
   #quote b {
     font-weight: 600;
@@ -108,7 +108,7 @@
 
     <div class="footer">
       <div class="handle">{{ handle }}</div>
-      <div class="cta">// follow for more</div>
+      <div class="cta">follow for more</div>
     </div>
 
   </div>

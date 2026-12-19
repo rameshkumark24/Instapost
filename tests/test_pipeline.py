@@ -646,11 +646,11 @@ class BuildWorkflow(unittest.TestCase):
         self.assertIn("!cancelled()", str(self.steps["Commit card and ledger"].get("if", "")))
 
     def test_flirt_build_runs_even_if_news_failed(self):
-        self.assertIn("!cancelled()", str(self.steps["Build tech-metaphor card"].get("if", "")))
+        self.assertIn("!cancelled()", str(self.steps["Build pickup-line card"].get("if", "")))
 
     def test_meme_ideas_run_after_both_cards_whatever_happened(self):
         names = list(self.steps)
-        self.assertLess(names.index("Build tech-metaphor card"), names.index("Build meme ideas"))
+        self.assertLess(names.index("Build pickup-line card"), names.index("Build meme ideas"))
         self.assertLess(names.index("Build meme ideas"), names.index("Commit card and ledger"))
         self.assertIn("!cancelled()", str(self.steps["Build meme ideas"].get("if", "")))
 
@@ -915,7 +915,7 @@ class QueueStock(unittest.TestCase):
 class DraftingBudget(unittest.TestCase):
     """Regression: the first real batch took 10m36s of a 15-minute job."""
 
-    concept = {"term": "TIMEOUT", "meaning": "x", "id": "t", "domain": "networking"}
+    concept = {"term": "RAIN CHECK", "meaning": "x", "id": "t", "domain": "baseball"}
 
     def test_no_model_calls_once_the_budget_is_spent(self):
         from src import flirt
@@ -925,11 +925,11 @@ class DraftingBudget(unittest.TestCase):
         self.assertEqual(drafts, [])
 
     def test_an_ellipsis_is_not_several_sentences(self):
-        text = "I waited for your reply... and waited. Then my heart hit its TIMEOUT and stopped listening."
+        text = "I waited for your reply... and waited. Then you sent me another RAIN CHECK."
         self.assertEqual(validate(text, self.concept), text)
 
     def test_too_many_real_sentences_are_still_rejected(self):
-        text = "I tried. You left. I called. You blocked. I waited for a TIMEOUT that never came."
+        text = "I tried. You left. I called. You blocked. I waited for a RAIN CHECK that never came."
         with self.assertRaises(Rejected):
             validate(text, self.concept)
 
@@ -1485,7 +1485,7 @@ class DailyGuard(unittest.TestCase):
 
     def test_each_step_is_judged_on_its_own_output(self):
         # A news step that failed on the first run is retried alone, without a
-        # second tech-metaphor card or three more memes.
+        # second pickup-line card or three more memes.
         self.made("news", "2026-11-19T12:34:00+00:00")
         self.made("flirt", "2026-11-20T12:35:00+00:00")
         self.made("memes", "2026-11-20T12:36:00+00:00")
@@ -1527,7 +1527,7 @@ class DailyGuard(unittest.TestCase):
         by_name = {s["name"]: s for s in steps}
         guard_step = next(s for s in steps if s.get("run") == "python -m src.guard")
         self.assertLess(names.index(guard_step["name"]), names.index("Install dependencies"))
-        for step, output in (("Build news card", "news"), ("Build tech-metaphor card", "flirt"),
+        for step, output in (("Build news card", "news"), ("Build pickup-line card", "flirt"),
                              ("Build meme ideas", "memes")):
             with self.subTest(step):
                 self.assertIn(f"steps.guard.outputs.{output} != 'done'", by_name[step]["if"])
@@ -1569,7 +1569,7 @@ class SkipMarker(unittest.TestCase):
 
 
 class ConceptBank(unittest.TestCase):
-    """The tech-metaphor account's runway: every concept usable, unique and reviewable."""
+    """The pickup card's runway: every term usable, unique and reviewable."""
 
     def setUp(self):
         from src import flirt
@@ -1578,6 +1578,13 @@ class ConceptBank(unittest.TestCase):
 
     def test_the_bank_lasts_months(self):
         self.assertGreaterEqual(len(self.concepts), 200)
+
+    def test_the_terms_come_from_everyday_life_not_tech(self):
+        # Until 19 Dec 2026 every term was from tech ("you're still my PRIMARY
+        # KEY"), and the lines landed only with developers.
+        tech = {"algorithms", "code", "devops", "git", "ml", "networking", "security", "sql", "systems", "web"}
+        self.assertFalse({c["domain"] for c in self.concepts} & tech)
+        self.assertGreaterEqual(len({c["domain"] for c in self.concepts}), 10)
 
     def test_ids_and_terms_are_unique(self):
         ids = [c["id"] for c in self.concepts]
@@ -2603,13 +2610,13 @@ class MemeDrawing(unittest.TestCase):
 
 
 class FlirtCards(unittest.TestCase):
-    """Tech, but make it personal: a line about love anyone gets, with a tech double meaning."""
+    """The pickup line of the day: a line about love anyone gets, with an everyday double meaning."""
 
     def setUp(self):
         from src import flirt
         self.flirt = flirt
-        self.a = {"id": "rate-limit", "term": "RATE LIMIT", "domain": "web", "meaning": "a cap on requests"}
-        self.b = {"id": "timeout", "term": "TIMEOUT", "domain": "networking", "meaning": "giving up after a wait"}
+        self.a = {"id": "rain-check", "term": "RAIN CHECK", "domain": "baseball", "meaning": "a promise of another time"}
+        self.b = {"id": "extra-time", "term": "EXTRA TIME", "domain": "football", "meaning": "thirty more minutes when level"}
 
     def replies(self, *answers):
         import json
@@ -2632,73 +2639,80 @@ class FlirtCards(unittest.TestCase):
         return {"scores": [{"n": n, "score": s, "note": f"note {n}"} for n, s in enumerate(marks, 1)]}
 
     def test_the_brief_asks_for_a_flirty_double_meaning_anyone_gets(self):
-        text = self.flirt.brief({"term": "404", "meaning": "not found"})
-        for words in ("double meaning", "works without knowing what 404 is", "Stay in romance",
-                      "under 120 characters", "404, not found", '{"skip": true}'):
+        text = self.flirt.brief({"term": "LAST OVER", "meaning": "the final six balls of an innings"})
+        for words in ("double meaning", "works without knowing what LAST OVER is", "Stay in romance",
+                      "under 120 characters", "This is the LAST OVER.", '{"skip": true}', "No tech"):
             self.assertIn(words, text)
+
+    def test_the_card_its_editor_and_its_tags_leave_tech_out(self):
+        self.assertEqual(cfg.CHANNELS["flirt"]["label"], "PICKUP LINE OF THE DAY")
+        self.assertIn("or a joke about coding or tech", self.flirt._EDITOR)
+        for tag in cfg.FLIRT_HASHTAGS:
+            with self.subTest(tag=tag):
+                self.assertNotRegex(tag, r"(?i)cod|program|dev|tech|sql")
 
 
     def test_a_short_pickup_line_passes_and_an_essay_does_not(self):
-        concept = {"id": "404", "term": "404", "domain": "web", "meaning": "not found"}
-        self.assertTrue(self.flirt.validate("I've searched everywhere for someone like you. 404, not found.", concept))
-        essay = ("Long-distance friendship is just REPLICATION with high latency. You think you're in sync "
+        concept = {"id": "out-of-stock", "term": "OUT OF STOCK", "domain": "shopping", "meaning": "none left"}
+        self.assertTrue(self.flirt.validate("I've looked everywhere for someone like you. Always OUT OF STOCK.", concept))
+        essay = ("Long-distance friendship is just one long LAYOVER, and nobody tells you. You think you're in sync "
                  "until you realize you're two life updates behind, and then it is far too late.")
         with self.assertRaises(self.flirt.Rejected):
-            self.flirt.validate(essay, {**concept, "term": "REPLICATION"})
+            self.flirt.validate(essay, {**concept, "term": "LAYOVER"})
 
     def test_the_editor_keeps_the_best_first_and_drops_what_needs_explaining(self):
-        good = self.line("Five texts in thirty seconds? Babe, you've hit my RATE LIMIT.", "RATE LIMIT")
-        weak = self.line("Our love was a TIMEOUT in a distributed consensus protocol, you see.", "TIMEOUT")
+        good = self.line("Third time this week? I'm not taking another RAIN CHECK.", "RAIN CHECK")
+        weak = self.line("Our love was EXTRA TIME under the old golden goal rule, you see.", "EXTRA TIME")
         drafts, rejects = self.batch(good, weak, self.scores(8, 3))
-        self.assertEqual([d["concept"] for d in drafts], ["rate-limit"])
+        self.assertEqual([d["concept"] for d in drafts], ["rain-check"])
         self.assertEqual(drafts[0]["score"], 8)
         self.assertTrue(any("editor 3/10" in r for r in rejects))
 
     def test_a_reply_of_the_wrong_shape_is_a_failed_attempt_not_a_lost_day(self):
         # A list round the object raised straight out of the batch, and the
         # day's card step failed with cards still waiting to go out.
-        good = self.line("Five texts in thirty seconds? Babe, you've hit my RATE LIMIT.", "RATE LIMIT")
-        for odd in ([good], '"Five texts in thirty seconds? RATE LIMIT."', {"text": ["RATE LIMIT"], "terms": []}):
+        good = self.line("Third time this week? I'm not taking another RAIN CHECK.", "RAIN CHECK")
+        for odd in ([good], '"Third time this week? RAIN CHECK."', {"text": ["RAIN CHECK"], "terms": []}):
             with self.subTest(odd=str(odd)[:40]):
                 drafts, _ = self.batch(odd, good, self.scores(8), concepts=[self.a])
-                self.assertEqual([d["concept"] for d in drafts], ["rate-limit"])
+                self.assertEqual([d["concept"] for d in drafts], ["rain-check"])
 
     def test_terms_sent_as_one_string_bold_the_term_not_every_letter(self):
-        line = {"text": "Five texts in thirty seconds? Babe, you've hit my RATE LIMIT.", "terms": "RATE LIMIT"}
+        line = {"text": "Third time this week? I'm not taking another RAIN CHECK.", "terms": "RAIN CHECK"}
         drafts, _ = self.batch(line, self.scores(8), concepts=[self.a])
-        self.assertEqual(drafts[0]["terms"], ["RATE LIMIT"])
+        self.assertEqual(drafts[0]["terms"], ["RAIN CHECK"])
 
     def test_a_line_that_needs_a_second_read_is_dropped(self):
         # The rubric's 5 to 7 is "works, but needs a second read"; five 6/10
         # cards were kept from 2 to 19 Nov 2026.
-        a = self.line("Five texts in thirty seconds? Babe, you've hit my RATE LIMIT.", "RATE LIMIT")
-        b = self.line("You took three days to reply, so we hit a TIMEOUT. I've moved on.", "TIMEOUT")
+        a = self.line("Third time this week? I'm not taking another RAIN CHECK.", "RAIN CHECK")
+        b = self.line("Ninety minutes of staring and you still haven't asked me out. Fine, EXTRA TIME.", "EXTRA TIME")
         drafts, rejects = self.batch(a, b, self.scores(7, 6))
-        self.assertEqual([d["concept"] for d in drafts], ["rate-limit"])
+        self.assertEqual([d["concept"] for d in drafts], ["rain-check"])
         self.assertTrue(any("editor 6/10" in r for r in rejects))
 
     def test_kept_cards_go_out_best_first(self):
-        a = self.line("Five texts in thirty seconds? Babe, you've hit my RATE LIMIT.", "RATE LIMIT")
-        b = self.line("You took three days to reply, so we hit a TIMEOUT. I've moved on.", "TIMEOUT")
+        a = self.line("Third time this week? I'm not taking another RAIN CHECK.", "RAIN CHECK")
+        b = self.line("Ninety minutes of staring and you still haven't asked me out. Fine, EXTRA TIME.", "EXTRA TIME")
         drafts, _ = self.batch(a, b, self.scores(7, 9))
-        self.assertEqual([d["concept"] for d in drafts], ["timeout", "rate-limit"])
+        self.assertEqual([d["concept"] for d in drafts], ["extra-time", "rain-check"])
 
     def test_without_an_editor_the_batch_is_kept_as_drafted(self):
-        a = self.line("Five texts in thirty seconds? Babe, you've hit my RATE LIMIT.", "RATE LIMIT")
-        b = self.line("You took three days to reply, so we hit a TIMEOUT. I've moved on.", "TIMEOUT")
+        a = self.line("Third time this week? I'm not taking another RAIN CHECK.", "RAIN CHECK")
+        b = self.line("Ninety minutes of staring and you still haven't asked me out. Fine, EXTRA TIME.", "EXTRA TIME")
         drafts, _ = self.batch(a, b, None)
-        self.assertEqual([d["concept"] for d in drafts], ["rate-limit", "timeout"])
+        self.assertEqual([d["concept"] for d in drafts], ["rain-check", "extra-time"])
 
     def test_a_concept_the_model_sets_aside_is_never_tried_again(self):
         from src import queue
-        b = self.line("You took three days to reply, so we hit a TIMEOUT. I've moved on.", "TIMEOUT")
+        b = self.line("Ninety minutes of staring and you still haven't asked me out. Fine, EXTRA TIME.", "EXTRA TIME")
         drafts, rejects = self.batch({"skip": True}, b, self.scores(9))
         self.assertEqual([(d["concept"], d.get("status", "pending")) for d in drafts],
-                         [("timeout", "pending"), ("rate-limit", "skipped")])
+                         [("extra-time", "pending"), ("rain-check", "skipped")])
         entries = queue.add([], drafts)
         self.assertEqual(queue.waiting(entries), 1)                       # a set-aside concept never goes out
-        self.assertIn("rate-limit", queue.used_concept_ids(entries))      # nor is it drafted again
-        self.assertEqual(queue.next_card(entries)["concept"], "timeout")
+        self.assertIn("rain-check", queue.used_concept_ids(entries))      # nor is it drafted again
+        self.assertEqual(queue.next_card(entries)["concept"], "extra-time")
 
     def test_waiting_cards_can_be_retired_and_their_concepts_go_back(self):
         from src import queue
@@ -2732,7 +2746,7 @@ class AccountHandle(unittest.TestCase):
 
     def test_the_prompts_name_the_account_as_it_is_today(self):
         from src import flirt, memes
-        self.assertIn(f"{cfg.HANDLE}'s \"tech, but make it personal\"", flirt.brief({"term": "404", "meaning": "x"}))
+        self.assertIn(f"{cfg.HANDLE}'s pickup line of the day", flirt.brief({"term": "LAST OVER", "meaning": "x"}))
         self.assertIn(f"You write for {cfg.HANDLE},", memes.prompt({}, [], {}))
 
     def test_the_memes_carry_the_handle(self):

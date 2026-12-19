@@ -1,10 +1,11 @@
-"""Generate tech-metaphor cards: a real concept taught through a relatable line.
+"""Generate pickup-line cards: a line about love with an everyday double meaning.
 
-The format is a wordplay card -- "she was my PRIMARY KEY... then she became a
-FOREIGN KEY in someone else's table" -- where the joke only lands if the
-technical meaning is actually correct. That is the whole editorial bet: the
-teaching is what makes it worth following, and the metaphor is what makes it
-worth sharing.
+The format is a wordplay card -- "Six balls left and you still haven't texted
+back. This is the LAST OVER." -- where the second meaning comes from something
+people in India or the US know: cricket and the NFL, chai and coffee, exams,
+trains, weddings, the weather. It only lands if that meaning is right. Until
+19 Dec 2026 the terms were from tech ("you're still my PRIMARY KEY"), and
+those lines landed only with developers.
 
 Humour fails differently from news. It does not fail by being wrong; it fails
 by being crude, mean, or cringe, and one bad line published under your name
@@ -115,17 +116,17 @@ def unused_concepts(used_ids: set[str]) -> list[dict]:
 
 # The first brief asked for "a metaphor for an ordinary human situation" and
 # got careful little essays -- about therapy, house plants and DEEP COPY -- that
-# only made sense once the caption had explained the tech. This one asks for a
-# line about love that works without the tech, with the tech as a second layer.
-_PROMPT = """Write one card for {handle}'s "tech, but make it personal" series: a flirty, cheeky
-or heartbroken line about love, with a double meaning. Anyone reads it as a relationship line;
-a programmer also gets a second, sharper meaning from the tech term.
+# only made sense once the caption had explained the term. This one asks for a
+# line about love that works without the term, with the term as a second layer.
+_PROMPT = """Write one card for {handle}'s pickup line of the day: a flirty, cheeky or heartbroken
+line about love, with a double meaning. Anyone reads it as a relationship line; someone who knows
+{term} also gets a second, sharper meaning from it.
 
-CONCEPT: {term}
-WHAT IT ACTUALLY MEANS: {meaning}
+TERM: {term}
+WHAT IT MEANS: {meaning}
 
 What makes it land:
-- The relationship half works without knowing what {term} is. The tech meaning is the bonus
+- The relationship half works without knowing what {term} is. The second meaning is the bonus
   layer, and it must be accurate.
 - Stay in romance: crushes, dates, texting, situationships, exes, "what are we". Not friendship,
   therapy, work, chores, pets or plants.
@@ -133,14 +134,15 @@ What makes it land:
 - Short: one or two sentences, under 120 characters. The term lands near the end, like a
   punchline.
 - Cheeky, never crude: nothing sexual, no body talk, no insults, nothing about a gender or group.
+- No tech: nothing about coding, apps or gadgets.
 - Use the exact term "{term}" once, in capitals. No emoji, no hashtags.
 
 EXAMPLES
-404: I've searched everywhere for someone like you. 404, not found.
-RATE LIMIT: Five texts in thirty seconds? Babe, you've hit my RATE LIMIT.
-MERGE CONFLICT: We both rewrote the same line of our story. Classic MERGE CONFLICT.
-TIMEOUT: You took three days to reply, so we hit a TIMEOUT. I've moved on.
-PRIMARY KEY: A million rows in this table, and you're still my PRIMARY KEY.
+LAST OVER: Six balls left and you still haven't texted back. This is the LAST OVER.
+RAIN CHECK: Third time this week? I'm not taking another RAIN CHECK.
+EXTRA TIME: Ninety minutes of staring and you still haven't asked me out. Fine, EXTRA TIME.
+OUT OF STOCK: I've looked everywhere for someone like you. Always OUT OF STOCK.
+SECOND INNINGS: We broke up in June. Is this our SECOND INNINGS?
 
 If {term} cannot carry a line like these that anyone would get, reply {{"skip": true}}.
 
@@ -148,13 +150,15 @@ Otherwise return strict JSON, no markdown fence:
 {{"text": "<the line>", "terms": ["{term}"]}}
 """
 
-_EDITOR = """You edit the "tech, but make it personal" cards of a meme page. Each is a flirty or
-heartbroken relationship line with a tech double meaning. Score each from 1 to 10:
+_EDITOR = """You edit the pickup line of the day on a meme page read in India and the US. Each card
+is a flirty or heartbroken relationship line with a double meaning from everyday life. Score each
+from 1 to 10:
 
-- 8 to 10: anyone gets the relationship joke at once, and a developer gets a sharp second meaning.
+- 8 to 10: anyone gets the relationship line at once, and the everyday term gives it a sharp
+  second meaning.
 - 5 to 7: works, but needs a second read, or the double meaning is weak.
-- 1 to 4: needs the tech explained to make sense; not about romance; reads like documentation;
-  wordy; or the tech is wrong.
+- 1 to 4: needs the term explained to make sense; not about romance; wordy; gets the term wrong;
+  or a joke about coding or tech.
 
 {items}
 
@@ -294,7 +298,7 @@ def generate_batch(
 def review(drafts: list[dict], rejects: list[str]) -> list[dict]:
     """The drafts the editor would publish, scored, best first.
 
-    One call scores the whole batch. A line that needs the tech explained, or
+    One call scores the whole batch. A line that needs the term explained, or
     is not about love, is dropped, and its concept stays in the bank for a
     later batch. Without a verdict the batch is kept as drafted: an editor
     outage must not cost a fortnight of cards.
@@ -327,7 +331,11 @@ def review(drafts: list[dict], rejects: list[str]) -> list[dict]:
 
 
 def caption(entry: dict) -> str:
-    """Caption carries the actual teaching. The card is the hook; this is why to follow."""
+    """The line, then what its term means.
+
+    A cricket term is news to most of the US, and a prom to most of India: the
+    note lets the other country in on the second meaning.
+    """
     concept = next((c for c in load_concepts() if c["id"] == entry["concept"]), None)
     meaning = concept["meaning"] if concept else ""
     tags = " ".join(cfg.FLIRT_HASHTAGS[: cfg.HASHTAG_COUNT])

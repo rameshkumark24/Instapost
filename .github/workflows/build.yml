@@ -74,7 +74,7 @@ jobs:
 
       # Runs even when the news build failed: the two accounts are independent,
       # and a dead news feed must not silence the other account.
-      - name: Build tech-metaphor card
+      - name: Build pickup-line card
         if: steps.guard.outputs.flirt != 'done' && !cancelled()
         env:
           DRY_RUN: >-
