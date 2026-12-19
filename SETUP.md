@@ -17,7 +17,7 @@ laptop, and that file is the clone-and-go guide.
 | Whenever suits you | Save the image, hold the caption to copy it, post on Instagram |
 | Right after | Up to two finished memes on today's trends: one on what India is searching for, one on the US, each written for the people there. Only a meme the editor scores 7/10 or more goes out, and a stronger joke from one country takes the other's place when that one has none. Each arrives as an image with the editor's mark out of 10, then its caption. A day with nothing that good sends "No meme today" instead |
 | When one makes you laugh | Save the image and post it with the caption |
-| When fewer than ten wait | A batch of tech-metaphor cards is drafted and scored by the editor; you see each one on the day it goes out |
+| When fewer than ten wait | A batch of pickup-line cards is drafted and scored by the editor; you see each one on the day it goes out |
 
 Nothing in the repo can post to Instagram on its own.
 
@@ -41,8 +41,8 @@ Nothing in the repo can post to Instagram on its own.
      every card and meme** and is named in the prompts that write them, and a
      live build refuses to run while it is still a placeholder.
    - `CHANNELS[...]["label"]` and `["accent"]`, plus `BRAND` colours, to taste.
-   - `NICHE_TERMS` / `NICHE_NEGATIVE` — the editorial lane. This is the one
-     knob that decides what the news card is about.
+   - `MEME_MIX` — the countries whose trends the memes and the news card are
+     about, and how many memes each gets.
 3. Only if you ever switch on the parked publisher: edit
    [`worker/wrangler.toml`](worker/wrangler.toml), set `REPO` to
    `youruser/yourrepo`, and pin `GRAPH_VERSION` to the current Graph API
@@ -64,7 +64,7 @@ for the second account. Open both cards and iterate on
 [`templates/card.html`](templates/card.html) and
 [`templates/quote.html`](templates/quote.html) until you like them.
 
-Run the tests before you change scoring or the safety gates:
+Run the tests before you change a prompt, an editor or the safety gates:
 
 ```bash
 python -m unittest discover -s tests -v
@@ -83,8 +83,9 @@ python -m unittest discover -s tests -v
 | `GEMINI_API_KEY` | no | Free tier at [aistudio.google.com](https://aistudio.google.com) |
 | `GROQ_API_KEY` | no | Alternative to Gemini |
 
-Without an LLM key the deterministic composer is used, which always works. It
-is the floor, not a degraded mode.
+Without a model key nothing new gets written: the news card and the memes
+send a note saying no model answered, and the pickup cards go out only while
+already-drafted ones are waiting. Set at least one of the two.
 
 Nothing else is needed. `IG_TOKEN` and the Instagram account ids only matter if
 you ever switch on the publisher in [`worker/`](worker/), which is documented in
@@ -97,7 +98,9 @@ its own files and in git history.
 Let the build run for a few days and read each card as a stranger would. The
 question is whether you would post it, not whether the code ran.
 
-Tune `WEIGHTS`, `NICHE_TERMS` and `state/blocklist.txt` based on what you see.
+Tune the prompts in [`src/trend_card.py`](src/trend_card.py),
+[`src/flirt.py`](src/flirt.py) and [`src/memes.py`](src/memes.py), and
+`MEME_SENSITIVE` in [`src/config.py`](src/config.py), based on what you see.
 
 ---
 
@@ -111,7 +114,7 @@ Tune `WEIGHTS`, `NICHE_TERMS` and `state/blocklist.txt` based on what you see.
 arrives on Telegram a few minutes later.
 
 **Get another two memes now** — Actions → meme-ideas-now → Run workflow.
-Only the meme step runs, so no news story or tech-metaphor card is spent, and
+Only the meme step runs, so no news card or pickup-line card is spent, and
 trends already memed this week are left for others. Changing
 [`.github/run-memes`](.github/run-memes) in a commit and pushing starts the same run.
 
@@ -125,12 +128,13 @@ add it to [`src/meme_formats.py`](src/meme_formats.py) with what the format mean
 and a worked example. Draw it once and look before trusting it: the tests check
 it is complete, not that the text lands on the right person.
 
-**Draft new tech-metaphor cards now** — Actions → cards-draft-now → Run
+**Draft new pickup-line cards now** — Actions → cards-draft-now → Run
 workflow, or change [`.github/run-drafts`](.github/run-drafts) in a commit. It
 drafts only when fewer than ten cards are waiting, through the same editor.
 
-**Re-allow a story the ledger has burned** — delete its entry from
-`state/ledger.json`.
+**Let the news card explain a trend again this week** — delete its entry
+from `state/ledger.json`. A trend is explained once a week at most
+(`TREND_CARD_COOLDOWN_DAYS`), and never one the memes used this week.
 
 **Allow a trend or template again before its cooldown** — delete its line
 from `state/meme_log.json`. A trend gets one meme a week and a template rests
@@ -142,7 +146,7 @@ for three days; both are set in [`src/config.py`](src/config.py).
 its name in `COUNTRY` in [`src/memes.py`](src/memes.py) and its hashtags in
 `MEME_COUNTRY_HASHTAGS`.
 
-**Send a tech-metaphor card again** — set its entry in `state/flirt_queue.json`
+**Send a pickup-line card again** — set its entry in `state/flirt_queue.json`
 back to `"status": "pending"`.
 
 ---
@@ -152,20 +156,20 @@ back to `"status": "pending"`.
 | Symptom | Cause | Fix |
 |---|---|---|
 | No Telegram message at all | Build failed or the run was dropped | Check the Actions log; re-run via Run workflow |
-| `Instapost skipped tonight` | No story cleared the bar, or the card queue is empty | Normal on a thin news day. If it repeats, tune the scoring. |
+| `Instapost skipped tonight` | No trend was safe to explain, no model answered, or the card queue is empty | The message says which. Normal now and then; if "no model answered" repeats, check the key. |
 | `Drafting failed` | The AI model or key is not working | The message names the reason |
 | `No meme today` | Nothing the editor scored 7/10 or more | Normal on a thin day: the message says how close the best came and lists the trends, so you can make one yourself |
 | `Meme ideas failed` | No model answered, or every idea failed a check | The message still lists today's trends, so you can make one yourself |
 | `Missing today: could not draw idea …` in the meme message | A blank template could not be fetched, or the text was too long for its box | That meme still arrives as text, with a link to make it in Imgflip |
 | `Meme ideas skipped` | Google Trends unreachable, or every trend was off-limits | Nothing; tomorrow is a new list |
 | `webfonts did not load` | Google Fonts unreachable in CI | Re-run. If it recurs, vendor the fonts into `templates/` as base64 `@font-face`. |
-| `headline is N chars, over the limit` | Compose produced over-long copy | Working as designed — it refused rather than ship a bad card. |
+| `headline is N chars, over the limit` | The model wrote over-long copy | Working as designed — it refused rather than ship a bad card. |
 
 ### Calendar
 
-- **By spring 2027** — top up `state/concepts.json`. Of its 226 concepts, 153
-  were still unused on 20 Nov 2026: about five months at one card a day, less
-  the ones the editor keeps turning down.
+- **By autumn 2027** — top up `state/concepts.json`. Its 305 everyday terms
+  were all unused on 19 Dec 2026: about ten months at one card a day, less the
+  ones the editor keeps turning down.
 - **Occasionally** — bump dependencies.
 
 ---
@@ -175,11 +179,9 @@ back to `"status": "pending"`.
 Publishing via the official Graph API is permitted; driving the app or website
 with tools like `instagrapi` or Selenium is not, and risks the account. Keep
 this system write-only to your own feed — no auto-follow, auto-like or
-auto-comment. The composer either writes its own summary, checked against the
-source for copied wording, or prints the source's own words as a short
-quotation credited by name; it never passes anyone's sentences off as its own,
-which is what keeps the account clear of copyright trouble. The attribution
-line and the source URL in every caption are part of that. Never
-put a publisher's photo on a card. Use only OFL/Apache-licensed fonts — fonts
+auto-comment. The news card explains a trend in two sentences of its own,
+from the headlines alone; it never copies anyone's sentences, which is what
+keeps the account clear of copyright trouble. The caption names the outlets
+the headlines came from. Never put a publisher's photo on a card. Use only OFL/Apache-licensed fonts — fonts
 licensed to you *through Canva* are licensed for use *inside Canva* and must
 not be embedded in this renderer. Full analysis in the build plan.

@@ -1,14 +1,15 @@
 # Instapost Nightly
 
-A pipeline that researches a tech story, writes it up, renders it onto a
-designed card, and sends the card and its caption to your phone. You post it.
+A pipeline that picks one thing India or the US is searching for today,
+explains why it is trending, renders that onto a designed card, and sends the
+card and its caption to your phone. You post it.
 
 Runs entirely on free tiers, using only official APIs.
 
 ```
-daily  harvest    6 sources -> ~160 candidates          GitHub Actions
-       select     score, dedup, blocklist -> 1 story
-       compose    headline, body, caption, hashtags
+daily  trends     Google Trends, India and the US       GitHub Actions
+       select     the country whose turn it is; not memed or explained this week
+       write      headline + why, from the trend's own headlines, checked
        render     1080x1350 JPEG via headless Chromium
        stage      commit to repo
        hand off   Telegram: the card as a file, then the caption alone
@@ -16,9 +17,16 @@ daily  harvest    6 sources -> ~160 candidates          GitHub Actions
 you    post       save, copy, publish on Instagram      about 2 minutes
 ```
 
-A second card is built the same way for the tech-metaphor account: lines are
-drafted in batches from a bank of 226 programming concepts, and the oldest one
-that has not gone out yet becomes the day's card.
+The countries take turns by day. The model is shown the busiest six of that
+country's trends that came with headlines, picks the one most people would
+want explained, and writes only what those headlines say. The caption names
+the outlets, and Telegram shows the headlines so you can check before posting.
+Until 19 Dec 2026 this card was a tech story, the "DAILY TECH BRIEF".
+
+A second card is a pickup line of the day: lines are drafted in batches from a
+bank of 305 everyday double meanings -- cricket, football, exams, traffic,
+sales, the weather -- and the oldest one that has not gone out yet becomes the
+day's card. Until 19 Dec 2026 they were built on programming terms.
 
 The third segment is up to two finished memes on what people are searching for
 today: one on a Google trend in India, one on a trend in the US. Each is about
@@ -59,11 +67,11 @@ Imgflip bills for is ever named, and every job runs on the standard runner.
 | Service | Used for | Why it is free |
 |---|---|---|
 | GitHub Actions | The daily build and the tests | Standard runners on a public repository are not metered |
-| Gemini API | Writing the summary, the cards' lines and the memes | Free tier; `gemini-3.8-flash`, `gemini-3.6-flash` and `gemini-3.5-flash-lite` are "Free of charge" there |
+| Gemini API | Writing both cards and the memes | Free tier; `gemini-3.8-flash`, `gemini-3.6-flash` and `gemini-3.5-flash-lite` are "Free of charge" there |
 | Groq (optional) | A second model provider | Free plan, no card |
 | Imgflip | The 23 blank meme templates | Public images on its image host; no account, no key |
 | Telegram | Delivery | The Bot API is free |
-| Google Trends, Hacker News, Lobsters, DEV, arXiv, GitHub search, three RSS feeds | Research | Public feeds and APIs |
+| Google Trends | What India and the US are searching for, with each trend's headlines | A public feed |
 | Google Fonts | The cards' and memes' typefaces | Free |
 
 Three things would start a bill, and each is something only you can do:
@@ -82,29 +90,26 @@ The Cloudflare publisher in `worker/` is not deployed, so it costs nothing eithe
 
 | Path | What it does |
 |---|---|
-| [`src/config.py`](src/config.py) | Every tunable. Editorial lane, scoring weights, brand, limits, what is off-limits. |
+| [`src/config.py`](src/config.py) | Every tunable. Countries, how many go out, brand, limits, what is off-limits. |
 | [`src/guard.py`](src/guard.py) | What today's build still needs, asked before anything is installed |
-| [`src/harvest.py`](src/harvest.py) | HN, Lobsters, DEV, GitHub, arXiv, RSS → one normalised shape |
-| [`src/enrich.py`](src/enrich.py) | A publisher's own summary for a story that came without one, fetched safely |
-| [`src/score.py`](src/score.py) | Recency × engagement × niche fit × novelty; refuses weak nights |
-| [`src/compose.py`](src/compose.py) | Deterministic copy, optional LLM polish, validated against source |
+| [`src/trend_card.py`](src/trend_card.py) | The news card: which trend to explain, the prompt, and every check on the reply |
 | [`src/llm.py`](src/llm.py) | The one place a free-tier model is asked, falling back model by model |
 | [`src/render.py`](src/render.py) | Jinja2 + Playwright → JPEG, with the safety gates |
 | [`src/preflight.py`](src/preflight.py) | Instagram's limits, checked when a card is built |
-| [`src/ledger.py`](src/ledger.py) | Posted-URL memory, committed to git |
+| [`src/ledger.py`](src/ledger.py) | Which trends the news card has explained, committed to git |
 | [`src/notify.py`](src/notify.py) | Everything that reaches Telegram, escaped |
 | [`src/pipeline.py`](src/pipeline.py) | Orchestrates the news card |
-| [`src/flirt.py`](src/flirt.py) | Drafts tech-metaphor cards to the brief, gates them, and has the editor score them |
+| [`src/flirt.py`](src/flirt.py) | Drafts pickup-line cards to the brief, gates them, and has the editor score them |
 | [`src/queue.py`](src/queue.py) | The queue of drafted cards, oldest batch first |
-| [`src/pipeline_flirt.py`](src/pipeline_flirt.py) | Orchestrates the tech-metaphor card, and tops up the queue |
-| [`src/draft_cards.py`](src/draft_cards.py) | Drafts tech-metaphor cards outside the daily build |
+| [`src/pipeline_flirt.py`](src/pipeline_flirt.py) | Orchestrates the pickup-line card, and tops up the queue |
+| [`src/draft_cards.py`](src/draft_cards.py) | Drafts pickup-line cards outside the daily build |
 | [`src/trends.py`](src/trends.py) | Google Trends for India and the US, with each trend's headlines |
 | [`src/meme_formats.py`](src/meme_formats.py) | The 23 meme formats: where every box goes, what it means, a worked example |
 | [`src/memes.py`](src/memes.py) | The writer, the editor, and every check on what comes back |
 | [`src/meme_render.py`](src/meme_render.py) | Draws each meme on its blank template, 1080 wide |
 | [`src/pipeline_memes.py`](src/pipeline_memes.py) | Orchestrates the memes |
 | [`src/brand.py`](src/brand.py) | The profile kit: bio, avatar, pinned post |
-| [`templates/`](templates/) | The news card, the tech-metaphor card, the meme page and the avatar |
+| [`templates/`](templates/) | The news card, the pickup-line card, the meme page and the avatar |
 | [`worker/src/index.js`](worker/src/index.js) | The publisher, built and tested but parked |
 
 ## Design notes
@@ -118,9 +123,9 @@ result, no tier gate, no vendor in the hot path.
 **It refuses rather than degrades.** With nobody watching the build, every stage
 fails loudly instead of shipping something broken:
 
-- weak candidate field → builds nothing that day, and says so
+- nothing safe to explain, or no model answering → builds nothing that day, and says so
 - headline too long, fonts missing, content overflowing → render aborts
-- LLM invents a number not in the source → output rejected, deterministic copy used
+- a reply that breaks a rule (a trend it was not offered, a link, an off-limits subject) → refused, one more try, then nothing
 - a card Instagram would refuse (size, ratio, caption length) → build fails, not your post
 
 **Silence is the alarm.** A pipeline that reports nothing on success is
@@ -132,7 +137,7 @@ either way.
 ```bash
 # build now and send it to Telegram
 python -m src.pipeline          # news card
-python -m src.pipeline_flirt    # tech-metaphor card
+python -m src.pipeline_flirt    # pickup-line card
 python -m src.pipeline_memes    # meme ideas
 ```
 

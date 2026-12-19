@@ -56,7 +56,7 @@ Check it works — this builds real cards into `dist/` and sends nothing:
 
 ```bash
 .venv/Scripts/python -m src.pipeline          # news card
-.venv/Scripts/python -m src.pipeline_flirt    # tech-metaphor card
+.venv/Scripts/python -m src.pipeline_flirt    # pickup-line card
 .venv/Scripts/python -m src.pipeline_memes    # meme ideas
 ```
 
@@ -64,7 +64,7 @@ Open `dist/news/card.jpg` and `dist/flirt/card.jpg`. If they look right, the
 clone is complete and correct.
 
 Run the tests before changing anything:
-`.venv/Scripts/python -m unittest discover -s tests` (287 tests). The publisher's
+`.venv/Scripts/python -m unittest discover -s tests` (244 tests). The publisher's
 own 24 tests need Node 22+: `cd worker` then `node --test`.
 
 **A local run only messages Telegram if you give it the keys.** Without
@@ -106,8 +106,9 @@ else — never into a chat window, a screenshot, a file, or a commit.
 | `GEMINI_API_KEY` | Optional | [aistudio.google.com](https://aistudio.google.com), Get API key (free tier) |
 | `GROQ_API_KEY` | Optional | [console.groq.com](https://console.groq.com) — an alternative to Gemini |
 
-Without any AI key the cards are still written, by the built-in composer. That
-is the floor, not a broken state: the build never fails for want of a key.
+Without any AI key nothing new is written: the news card and the memes send a
+note saying no model answered, and pickup cards go out only while drafted ones
+are waiting. The build itself still runs and reports in.
 
 If you re-issue the bot token, send your bot a message once afterwards so it can
 reach you again.
@@ -119,7 +120,7 @@ reach you again.
 | What you see | What it means | What to do |
 |---|---|---|
 | No Telegram message at all, all day | The build never ran. **Silence is the only real alarm.** | Actions tab: is the workflow disabled? Any red run? Run it by hand. |
-| `Instapost skipped tonight` | No story cleared the bar, or the card queue is empty | Nothing. Normal on a thin news day. |
+| `Instapost skipped tonight` | No trend was safe to explain, no model answered, or the card queue is empty | The message says which. If "no model answered" repeats, check the key. |
 | `No meme today` | No meme scored 7/10 or more | Nothing. Fewer, better memes: the message lists the day's trends if you want to make one. |
 | `Drafting failed` | The AI key or model isn't working | The message says why. The build still runs without it. |
 | `Instapost failed` | A build step broke | Open the Actions log for that run and send it to me. |
@@ -131,7 +132,7 @@ Two runs are scheduled each day (09:30 and 14:30 IST nominal; GitHub's free
 scheduler turns that into late afternoon and evening) precisely so a dropped
 run isn't a missed day. Whichever fires first builds; the other makes only what
 the first did not -- a news card that failed is retried without sending a second
-tech-metaphor card or more memes. A day is a UTC day, so a run that drifts past
+pickup-line card or more memes. A day is a UTC day, so a run that drifts past
 midnight in India still counts for the day it was scheduled.
 
 ---
@@ -146,7 +147,7 @@ Project: C:\Instapost — github.com/rameshkumark24/Instapost (public, main).
 Read RECOVER.md, README.md and SETUP.md first.
 
 Current mode: hand-posting. GitHub Actions builds two 1080x1350 cards a day
-(news + tech-as-romance) and Telegram sends each as a file plus the caption as
+(why a trend is trending + a pickup line) and Telegram sends each as a file plus the caption as
 a separate message. I post them myself on @veralevelnanba.meme, about 2 minutes a day.
 A third segment sends up to two finished memes on today's Google trends, one
 for India and one for the US, each about the trend itself and written for the
@@ -160,8 +161,13 @@ sends "No meme today" and the trends. No Imgflip key: its image host only
 supplies the blank templates. The split is MEME_MIX and the bar MEME_MIN_SCORE
 in src/config.py. Two crons run daily; a day is a UTC day, and the
 second makes only what the first missed (src/guard.py).
-The tech-metaphor cards are flirty double-meaning lines about love, drafted to
-the brief in src/flirt.py and scored by an editor before they join the queue.
+The news card explains one India or US trend a day (the countries take turns),
+from that trend's headlines only, and skips trends memed or explained this week
+(src/trend_card.py). Until 19 Dec 2026 it was a tech story.
+The pickup-line cards are flirty double-meaning lines about love built on
+everyday terms (cricket, exams, sales, the weather), drafted to the brief in
+src/flirt.py and scored by an editor before they join the queue. Until 19 Dec
+2026 they used programming terms.
 To run only the meme step: Actions -> meme-ideas-now, or change
 .github/run-memes in a commit and push. To draft cards: cards-draft-now, or
 .github/run-drafts. Both need no GitHub login beyond git.
@@ -180,13 +186,13 @@ Deliberate decisions, do not undo without asking me:
 - Everything stays free: no paid tier, no card on file anywhere. README "What
   it costs" lists each service, and the FreeToRun tests hold the code to them.
 
-State: state/concepts.json holds 226 concepts (153 unused on 20 Nov 2026, about
-five months at one a day); state/flirt_queue.json
-tracks which have gone out; state/ledger.json burns used stories;
+State: state/concepts.json holds 305 everyday terms (all unused on 19 Dec 2026,
+about ten months at one a day); state/flirt_queue.json
+tracks which have gone out; state/ledger.json records trends the card explained;
 state/meme_log.json keeps a trend to one meme a week. The bot pushes
 dist/ and state/ to main daily, so pull before working.
 
-Tests: 287 Python (python -m unittest discover -s tests) and 24 publisher
+Tests: 244 Python (python -m unittest discover -s tests) and 24 publisher
 (cd worker, then node --test, Node 22+).
 
 Windows notes: never pipe a commit message into git (PowerShell 5.1 adds a BOM)
@@ -201,7 +207,7 @@ Windows notes: never pipe a commit message into git (PowerShell 5.1 adds a BOM)
 - **Secrets never leave GitHub's settings page.** Not into chat, not into a
   file, not into a screenshot.
 - **`state/ledger.json` and `state/flirt_queue.json` are memory, not clutter.**
-  Deleting them makes the bot repeat stories and cards it has already used.
+  Deleting them makes the bot repeat trends and cards it has already used.
 - **The repo stays public.** Private flips Actions onto a metered quota.
 - **No card anywhere.** Not on Groq, and no billing on the Google project
   behind the Gemini key. Each is free until one is added.

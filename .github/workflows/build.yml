@@ -36,8 +36,8 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      # A second run must never send a second card, burn a second story from
-      # the ledger, or spend a second batch of memes on the same day -- nor
+      # A second run must never send a second card, explain a second trend,
+      # or spend a second batch of memes on the same day -- nor
       # skip what the first run failed to make. Asked before the install, so
       # a run with nothing left to make ends in seconds.
       - name: What today's build still needs
