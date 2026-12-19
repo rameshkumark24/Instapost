@@ -1509,5 +1509,72 @@
   "terms": [],
   "status": "skipped",
   "drafted_at": "2026-12-18T10:29:25+00:00"
+ },
+ {
+  "concept": "clean-sheet",
+  "term": "CLEAN SHEET",
+  "domain": "football",
+  "text": "I haven't let anyone in for months, but you're about to ruin my CLEAN SHEET.",
+  "terms": [
+   "CLEAN SHEET"
+  ],
+  "score": 9.0,
+  "status": "sent",
+  "drafted_at": "2026-12-19T10:02:55+00:00",
+  "sent_at": "2026-12-19T10:02:57+00:00"
+ },
+ {
+  "concept": "extra-time",
+  "term": "EXTRA TIME",
+  "domain": "football",
+  "text": "Ninety minutes of staring and you still haven't asked me out. Fine, EXTRA TIME.",
+  "terms": [
+   "EXTRA TIME"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-19T10:02:55+00:00"
+ },
+ {
+  "concept": "street-food",
+  "term": "STREET FOOD",
+  "domain": "food",
+  "text": "You only want me on the curb when it's late and you're craving me. I'm not STREET FOOD.",
+  "terms": [
+   "STREET FOOD"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-19T10:02:55+00:00"
+ },
+ {
+  "concept": "touchdown",
+  "term": "TOUCHDOWN",
+  "domain": "american football",
+  "text": "Broke through all your defenses just to get a goodnight kiss. That's a TOUCHDOWN.",
+  "terms": [
+   "TOUCHDOWN"
+  ],
+  "score": 7.0,
+  "status": "pending",
+  "drafted_at": "2026-12-19T10:02:55+00:00"
+ },
+ {
+  "concept": "drs",
+  "term": "DRS",
+  "domain": "cricket",
+  "text": "",
+  "terms": [],
+  "status": "skipped",
+  "drafted_at": "2026-12-19T10:02:55+00:00"
+ },
+ {
+  "concept": "filter-coffee",
+  "term": "FILTER COFFEE",
+  "domain": "food",
+  "text": "",
+  "terms": [],
+  "status": "skipped",
+  "drafted_at": "2026-12-19T10:02:55+00:00"
  }
 ]

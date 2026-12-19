@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "trend": "Distributed, high-performance blob storage on SQLite",
-    "template_id": "188390779"
-  },
-  {
-    "date": "2026-11-19",
-    "trend": "Gemini 4 Neon looks like an Opus 5.5 competitor",
-    "template_id": "112126428"
-  },
-  {
-    "date": "2026-11-19",
-    "trend": "what does anthropic do",
-    "template_id": "110163934"
-  },
-  {
     "date": "2026-11-20",
     "trend": "Anthropic rival says companies can (mostly) skip the pricey models",
     "template_id": "181913649"
@@ -388,5 +373,15 @@
     "date": "2026-12-18",
     "trend": "dunkin tote bag",
     "template_id": "112126428"
+  },
+  {
+    "date": "2026-12-19",
+    "trend": "mohammed siraj",
+    "template_id": "180190441"
+  },
+  {
+    "date": "2026-12-19",
+    "trend": "end game",
+    "template_id": "110163934"
   }
 ]
