@@ -1532,8 +1532,9 @@
    "EXTRA TIME"
   ],
   "score": 8.0,
-  "status": "pending",
-  "drafted_at": "2026-12-19T10:02:55+00:00"
+  "status": "sent",
+  "drafted_at": "2026-12-19T10:02:55+00:00",
+  "sent_at": "2026-12-20T10:08:03+00:00"
  },
  {
   "concept": "street-food",
@@ -1576,5 +1577,65 @@
   "terms": [],
   "status": "skipped",
   "drafted_at": "2026-12-19T10:02:55+00:00"
+ },
+ {
+  "concept": "snowman",
+  "term": "SNOWMAN",
+  "domain": "weather",
+  "text": "You gave me the warmest feeling, but you were always just a SNOWMAN.",
+  "terms": [
+   "SNOWMAN"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-20T10:08:01+00:00"
+ },
+ {
+  "concept": "on-repeat",
+  "term": "ON REPEAT",
+  "domain": "music",
+  "text": "One date and you're already stuck in my head ON REPEAT.",
+  "terms": [
+   "ON REPEAT"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-20T10:08:01+00:00"
+ },
+ {
+  "concept": "last-bus",
+  "term": "LAST BUS",
+  "domain": "travel",
+  "text": "If we miss the LAST BUS, I’ll walk home with you forever.",
+  "terms": [
+   "LAST BUS"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-20T10:08:01+00:00"
+ },
+ {
+  "concept": "middle-seat",
+  "term": "MIDDLE SEAT",
+  "domain": "travel",
+  "text": "Nobody wants you, everybody avoids you, but honestly? I'll take the MIDDLE SEAT.",
+  "terms": [
+   "MIDDLE SEAT"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-20T10:08:01+00:00"
+ },
+ {
+  "concept": "cool-down",
+  "term": "COOL DOWN",
+  "domain": "gym",
+  "text": "My heart races every time you text me. I think I need a serious COOL DOWN.",
+  "terms": [
+   "COOL DOWN"
+  ],
+  "score": 7.0,
+  "status": "pending",
+  "drafted_at": "2026-12-20T10:08:01+00:00"
  }
 ]

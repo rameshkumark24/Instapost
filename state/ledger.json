@@ -866,5 +866,12 @@
   "url": "https://trends.google.com/trends/explore?geo=US&q=rattle",
   "source": "google-trends",
   "posted_at": "2026-12-19T09:56:20+00:00"
+ },
+ {
+  "key": "google-trends:IN:weather warning:2026-12-20",
+  "title": "weather warning",
+  "url": "https://trends.google.com/trends/explore?geo=IN&q=weather+warning",
+  "source": "google-trends",
+  "posted_at": "2026-12-20T10:00:49+00:00"
  }
 ]
