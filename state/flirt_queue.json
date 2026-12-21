@@ -1545,8 +1545,9 @@
    "STREET FOOD"
   ],
   "score": 8.0,
-  "status": "pending",
-  "drafted_at": "2026-12-19T10:02:55+00:00"
+  "status": "sent",
+  "drafted_at": "2026-12-19T10:02:55+00:00",
+  "sent_at": "2026-12-21T11:42:49+00:00"
  },
  {
   "concept": "touchdown",
@@ -1637,5 +1638,53 @@
   "score": 7.0,
   "status": "pending",
   "drafted_at": "2026-12-20T10:08:01+00:00"
+ },
+ {
+  "concept": "walk-off",
+  "term": "WALK-OFF",
+  "domain": "baseball",
+  "text": "You stayed until the very last pitch just to end things with a WALK-OFF.",
+  "terms": [
+   "WALK-OFF"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-21T11:42:47+00:00"
+ },
+ {
+  "concept": "secret-menu",
+  "term": "SECRET MENU",
+  "domain": "food",
+  "text": "You only offer the standard date night to everyone else. For me, it's always the SECRET MENU.",
+  "terms": [
+   "SECRET MENU"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-21T11:42:47+00:00"
+ },
+ {
+  "concept": "next-episode",
+  "term": "NEXT EPISODE",
+  "domain": "films",
+  "text": "I swore we were done after midnight, but I'm ready for just one more NEXT EPISODE.",
+  "terms": [
+   "NEXT EPISODE"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-21T11:42:47+00:00"
+ },
+ {
+  "concept": "auto-meter",
+  "term": "AUTO METER",
+  "domain": "travel",
+  "text": "You promised we'd go all the way, but every time I ask where we stand, you're an AUTO METER.",
+  "terms": [
+   "AUTO METER"
+  ],
+  "score": 7.0,
+  "status": "pending",
+  "drafted_at": "2026-12-21T11:42:47+00:00"
  }
 ]
