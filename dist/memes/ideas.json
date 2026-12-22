@@ -1,109 +1,64 @@
 {
-  "date": "2026-12-21",
-  "built_at": "2026-12-21T11:34:54+00:00",
-  "daily_at": "2026-12-21T11:34:54+00:00",
+  "date": "2026-12-22",
+  "built_at": "2026-12-22T11:03:13+00:00",
+  "daily_at": "2026-12-22T11:03:13+00:00",
   "ideas": [
     {
-      "trend": "vht",
-      "where": "IN",
-      "pool": "IN",
-      "context": "Why Captain Vaibhav Sooryavanshi Left Bihar's Vijay Hazare Trophy Squad After 3 Matches / Vaibhav Sooryavanshi's Vijay Hazare Trophy campaign cut short after India call-up / Why Vaibhav Sooryavanshi is leaving Vijay Hazare Trophy midway after just 3 matches",
-      "template_id": "181913649",
-      "template": "Drake Hotline Bling",
-      "maker": "https://imgflip.com/memegenerator/181913649",
+      "trend": "is",
+      "where": "US",
+      "pool": "US",
+      "context": "A.I. Is Slowing the Hiring of Young Workers / Are we ready for a world without work? / Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+      "template_id": "99683372",
+      "template": "Sleeping Shaq",
+      "maker": "https://imgflip.com/memegenerator/99683372",
       "boxes": [
-        "Playing domestic cricket",
-        "Getting the India call-up"
+        "Learning a new skill before AI takes over",
+        "Watching 4 hours of video essays about ancient Rome"
       ],
-      "caption": "Bro bypassed all the levels.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Vaibhav Sooryavanshi leaving the Vijay Hazare Trophy early because of his national call-up.",
-      "score": 8.0,
-      "editor": "perfect use of the format for a young prodigy skipping domestic leagues for the national team",
+      "caption": "Productive panic\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Procrastinating on career anxiety with useless internet rabbit holes",
+      "score": 9.0,
+      "editor": "Uses the Sleeping Shaq format perfectly for relatable generational procrastination.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "school delays",
+      "trend": "week 16 defense rankings",
       "where": "US",
       "pool": "US",
-      "context": "School closings in Carolinas: Tracking closures, delays for Dec. 18, 2026 / Western NC schools announce closures, delays for Friday / School district dismissing early due to impending wintry weather",
-      "template_id": "226297822",
-      "template": "Panik Kalm Panik",
-      "maker": "https://imgflip.com/memegenerator/226297822",
+      "context": "Week 16 Defense (DEF) Streamers, Starters, and Rankings: 2026 Fantasy Tiers, Rankings / Week 16 Defense (DST) Streamers: Add The Jets D For Your Semi-Finals Matchups / Week 16 NFL Defense Rankings: Evaluating Best, Worst NFL Defenses After Week 15",
+      "template_id": "188390779",
+      "template": "Woman Yelling At Cat",
+      "maker": "https://imgflip.com/memegenerator/188390779",
       "boxes": [
-        "Waking up to snow",
-        "Checking the school district page",
-        "It says two-hour delay instead of closed"
+        "Adding the Jets defense for the fantasy semi-finals!",
+        "Your opponent has the waiver wire priority"
       ],
-      "caption": "The betrayal is immense.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "The disappointment of a school delay instead of a full day off during winter weather.",
-      "score": 9.0,
-      "editor": "spot on for a relatable winter weather school delay panic in the US",
+      "caption": "The championship week descent begins.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "The panic of streaming defenses when playoff survival is on the line.",
+      "score": 8.0,
+      "editor": "Hits fantasy football players instantly with a specific, painful league-night reality.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "virat kohli anushka sharma villa",
-      "where": "IN"
-    },
-    {
-      "title": "vht",
-      "where": "IN"
-    },
-    {
-      "title": "virat kohli cricket",
-      "where": "IN"
-    },
-    {
-      "title": "nehal wadhera",
-      "where": "IN"
-    },
-    {
-      "title": "school delays",
+      "title": "rex ryan",
       "where": "US"
     },
     {
-      "title": "wnba",
+      "title": "week 16 defense rankings",
       "where": "US"
     },
     {
-      "title": "indiana fever",
-      "where": "US"
-    },
-    {
-      "title": "buffalo bills news",
-      "where": "US"
-    },
-    {
-      "title": "ukraine news",
-      "where": "US"
-    },
-    {
-      "title": "ted lasso",
-      "where": "US"
-    },
-    {
-      "title": "school closings and delays",
-      "where": "US"
-    },
-    {
-      "title": "yemen",
-      "where": "US"
-    },
-    {
-      "title": "epstein files released",
+      "title": "is",
       "where": "US"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 8/10 (classic sports dominance meme used correctly for an ongoing division title run): A train hitting a school bus, Buffalo Bills / The entire AFC East",
-    "editor 4/10 (generic fantasy cricket joke tacked onto a news search headline with no real context): Left Exit 12 Off Ramp, Checking the live score / Checking the fantasy team / Me",
-    "editor 3/10 (retells a headline and misses the format's point of uniting two different groups): Epic Handshake, Virat Kohli / Anushka Sharma / Absolute couple goals",
-    "editor 3/10 (generic rewatching TV show joke loosely borrowing a headline name): Tuxedo Winnie The Pooh, Rewatching Ted Lasso / Studying a masterclass in feel-good television",
-    "editor 2/10 (generic cricket joke not specifically tied to the headline's partnership context): Drake Hotline Bling, Playing a sensible defensive shot / Stepping out for a massive six",
-    "editor 2/10 (uses a trendy format for a niche office-worker / sleep joke unrelated to the prompt's WNBA news): Sleeping Shaq, Normal working hours / WNBA front office drama"
+    "Left Exit 12 Off Ramp: 'the reckless exit' runs to 37 characters, limit 24",
+    "editor 4/10 (Relies on a caption to explain the joke, which violates the format's pure visual punchline rule.): Woman Yelling At Cat, The Cowboys are the most undisciplined team in the league! / Takes one to know o"
   ]
 }

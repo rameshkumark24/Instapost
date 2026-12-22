@@ -1558,8 +1558,9 @@
    "TOUCHDOWN"
   ],
   "score": 7.0,
-  "status": "pending",
-  "drafted_at": "2026-12-19T10:02:55+00:00"
+  "status": "sent",
+  "drafted_at": "2026-12-19T10:02:55+00:00",
+  "sent_at": "2026-12-22T11:04:08+00:00"
  },
  {
   "concept": "drs",

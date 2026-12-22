@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "trend": "Advice for the next 100 Rust GUIs",
-    "template_id": "222403160"
-  },
-  {
-    "date": "2026-11-22",
-    "trend": "FastAPI vs Node.js vs Bun: One PostgreSQL Setting Was Worth Up to 31% (No Runtime Changed)",
-    "template_id": "247113703"
-  },
-  {
-    "date": "2026-11-22",
-    "trend": "nyt connections hints today",
-    "template_id": "322841258"
-  },
-  {
     "date": "2026-11-23",
     "trend": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
     "template_id": "178591752"
@@ -373,5 +358,15 @@
     "date": "2026-12-21",
     "trend": "school delays",
     "template_id": "226297822"
+  },
+  {
+    "date": "2026-12-22",
+    "trend": "is",
+    "template_id": "99683372"
+  },
+  {
+    "date": "2026-12-22",
+    "trend": "week 16 defense rankings",
+    "template_id": "188390779"
   }
 ]
