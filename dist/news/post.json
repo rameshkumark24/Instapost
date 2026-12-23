@@ -1,6 +1,23 @@
 {
+  "headline": "Free PlayStation Games",
+  "body": "The PlayStation Store is offering free games for PS4 and PS5 ahead of the holidays, and you do not need a PS Plus subscription to get them.",
+  "caption": "Trending in the US: Free PlayStation Games\n\nThe PlayStation Store is offering free games for PS4 and PS5 ahead of the holidays, and you do not need a PS Plus subscription to get them.\n\nSources: ScreenRant, PlayStation LifeStyle, LevelUp (via Google Trends)\n\n#usa #usnews #trending #news #whyistrending #explained #todaysnews",
+  "label": "WHY IT'S TRENDING IN THE US",
+  "publication": "Google Trends · 200+ searches",
+  "headlines": [
+    "PlayStation 5 Gamers Can Grab A New Free-To-Play Game Now Without PS Plus",
+    "PS Store Adds Batch of Free PS5, PS4 Games Ahead of Holiday",
+    "PlayStation Store Is Offering 3 New Free Games for PS5 and PS4—and You Don’t Need PS Plus"
+  ],
+  "url": "https://trends.google.com/trends/explore?geo=US&q=ps4",
+  "where": "US",
+  "title": "ps4",
+  "key": "google-trends:US:ps4:2026-12-23",
+  "source": "google-trends",
   "channel": "news",
-  "date": "2026-12-22",
-  "built_at": "2026-12-22T11:04:06+00:00",
-  "skip": "no news card today: the model found nothing today it could explain safely"
+  "date": "2026-12-23",
+  "built_at": "2026-12-23T11:14:58+00:00",
+  "image": "card.jpg",
+  "hold": false,
+  "dry_run": true
 }

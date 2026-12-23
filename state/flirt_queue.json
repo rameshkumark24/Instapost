@@ -1589,8 +1589,9 @@
    "SNOWMAN"
   ],
   "score": 9.0,
-  "status": "pending",
-  "drafted_at": "2026-12-20T10:08:01+00:00"
+  "status": "sent",
+  "drafted_at": "2026-12-20T10:08:01+00:00",
+  "sent_at": "2026-12-23T11:20:51+00:00"
  },
  {
   "concept": "on-repeat",
@@ -1687,5 +1688,41 @@
   "score": 7.0,
   "status": "pending",
   "drafted_at": "2026-12-21T11:42:47+00:00"
+ },
+ {
+  "concept": "wake-up-call",
+  "term": "WAKE-UP CALL",
+  "domain": "home",
+  "text": "You don't need to call the front desk tomorrow. Seeing you leave was my WAKE-UP CALL.",
+  "terms": [
+   "WAKE-UP CALL"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-23T11:20:49+00:00"
+ },
+ {
+  "concept": "leg-day",
+  "term": "LEG DAY",
+  "domain": "gym",
+  "text": "You keep finding excuses to skip our dates. Must be LEG DAY.",
+  "terms": [
+   "LEG DAY"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-23T11:20:49+00:00"
+ },
+ {
+  "concept": "result-day",
+  "term": "RESULT DAY",
+  "domain": "school",
+  "text": "My parents are asking about us and honestly I'm dreading RESULT DAY.",
+  "terms": [
+   "RESULT DAY"
+  ],
+  "score": 7.0,
+  "status": "pending",
+  "drafted_at": "2026-12-23T11:20:49+00:00"
  }
 ]

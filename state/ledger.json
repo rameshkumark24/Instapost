@@ -873,5 +873,12 @@
   "url": "https://trends.google.com/trends/explore?geo=IN&q=weather+warning",
   "source": "google-trends",
   "posted_at": "2026-12-20T10:00:49+00:00"
+ },
+ {
+  "key": "google-trends:US:ps4:2026-12-23",
+  "title": "ps4",
+  "url": "https://trends.google.com/trends/explore?geo=US&q=ps4",
+  "source": "google-trends",
+  "posted_at": "2026-12-23T11:14:58+00:00"
  }
 ]

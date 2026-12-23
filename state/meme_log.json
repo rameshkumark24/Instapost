@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "trend": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-    "template_id": "178591752"
-  },
-  {
-    "date": "2026-11-23",
-    "trend": "8 Best MCP Gateways",
-    "template_id": "181913649"
-  },
-  {
-    "date": "2026-11-23",
-    "trend": "apld stock",
-    "template_id": "99683372"
-  },
-  {
     "date": "2026-11-24",
     "trend": "LLM agents work for their parent companies, not for you",
     "template_id": "188390779"
@@ -368,5 +353,15 @@
     "date": "2026-12-22",
     "trend": "week 16 defense rankings",
     "template_id": "188390779"
+  },
+  {
+    "date": "2026-12-23",
+    "trend": "friday ott releases",
+    "template_id": "112126428"
+  },
+  {
+    "date": "2026-12-23",
+    "trend": "jake paul next fight",
+    "template_id": "180190441"
   }
 ]

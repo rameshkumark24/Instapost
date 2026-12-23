@@ -1,64 +1,97 @@
 {
-  "date": "2026-12-22",
-  "built_at": "2026-12-22T11:03:13+00:00",
-  "daily_at": "2026-12-22T11:03:13+00:00",
+  "date": "2026-12-23",
+  "built_at": "2026-12-23T11:14:09+00:00",
+  "daily_at": "2026-12-23T11:14:09+00:00",
   "ideas": [
     {
-      "trend": "is",
-      "where": "US",
-      "pool": "US",
-      "context": "A.I. Is Slowing the Hiring of Young Workers / Are we ready for a world without work? / Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
-      "template_id": "99683372",
-      "template": "Sleeping Shaq",
-      "maker": "https://imgflip.com/memegenerator/99683372",
+      "trend": "friday ott releases",
+      "where": "IN",
+      "pool": "IN",
+      "context": "Friday OTT releases (December 25, 2026): 4 new movies & shows on Netflix, JioHotstar & more / What’s Coming to Netflix This Week – December 21 to 27, 2026 / King to Emily in Paris: 9 Theatrical and OTT Releases This Week (December 21—27)",
+      "template_id": "112126428",
+      "template": "Distracted Boyfriend",
+      "maker": "https://imgflip.com/memegenerator/112126428",
       "boxes": [
-        "Learning a new skill before AI takes over",
-        "Watching 4 hours of video essays about ancient Rome"
+        "New Friday OTT releases",
+        "Me",
+        "The 40 shows in my watchlist"
       ],
-      "caption": "Productive panic\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Procrastinating on career anxiety with useless internet rabbit holes",
-      "score": 9.0,
-      "editor": "Uses the Sleeping Shaq format perfectly for relatable generational procrastination.",
+      "caption": "Watchlist is just a museum at this point.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Relatable habit of ignoring an endless watchlist the second new Friday releases drop.",
+      "score": 8.0,
+      "editor": "Relatable Friday OTT release experience, Distracted Boyfriend format used perfectly.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "week 16 defense rankings",
+      "trend": "jake paul next fight",
       "where": "US",
       "pool": "US",
-      "context": "Week 16 Defense (DEF) Streamers, Starters, and Rankings: 2026 Fantasy Tiers, Rankings / Week 16 Defense (DST) Streamers: Add The Jets D For Your Semi-Finals Matchups / Week 16 NFL Defense Rankings: Evaluating Best, Worst NFL Defenses After Week 15",
-      "template_id": "188390779",
-      "template": "Woman Yelling At Cat",
-      "maker": "https://imgflip.com/memegenerator/188390779",
+      "context": "Floyd Mayweather, amid bankruptcy case, bets $1M on Jake Paul to lose next fight / Cedric Doumbe gives prediction for Jake Paul fight: ‘Come to see the end of Jake’ / Jake Paul vs Cedric Doumbe: Kickboxing star vows to end Paul's boxing career: 'I'll KO him in the third or fourth round'",
+      "template_id": "180190441",
+      "template": "They're The Same Picture",
+      "maker": "https://imgflip.com/memegenerator/180190441",
       "boxes": [
-        "Adding the Jets defense for the fantasy semi-finals!",
-        "Your opponent has the waiver wire priority"
+        "Jake Paul next opponent",
+        "Retired combat sports legend"
       ],
-      "caption": "The championship week descent begins.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "The panic of streaming defenses when playoff survival is on the line.",
-      "score": 8.0,
-      "editor": "Hits fantasy football players instantly with a specific, painful league-night reality.",
+      "caption": "The script never changes.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Every Jake Paul fight announcement follows the exact same pattern of calling out veteran fighters.",
+      "score": 9.0,
+      "editor": "Spot-on commentary on Jake Paul's fight pattern using 'They're The Same Picture' correctly.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "rex ryan",
+      "title": "friday ott releases",
+      "where": "IN"
+    },
+    {
+      "title": "tovino",
+      "where": "IN"
+    },
+    {
+      "title": "dl83",
+      "where": "IN"
+    },
+    {
+      "title": "mohammed shami",
+      "where": "IN"
+    },
+    {
+      "title": "self-deportation",
       "where": "US"
     },
     {
-      "title": "week 16 defense rankings",
+      "title": "jake paul next fight",
       "where": "US"
     },
     {
-      "title": "is",
+      "title": "melbourne united",
+      "where": "US"
+    },
+    {
+      "title": "new york",
+      "where": "US"
+    },
+    {
+      "title": "noël",
+      "where": "US"
+    },
+    {
+      "title": "ps4",
       "where": "US"
     }
   ],
   "problems": [],
   "rejects": [
-    "Left Exit 12 Off Ramp: 'the reckless exit' runs to 37 characters, limit 24",
-    "editor 4/10 (Relies on a caption to explain the joke, which violates the format's pure visual punchline rule.): Woman Yelling At Cat, The Cowboys are the most undisciplined team in the league! / Takes one to know o"
+    "editor 8/10 (Classic backlog vs free games dilemma, Left Exit 12 format executed cleanly.): Left Exit 12 Off Ramp, Finish my owned games / Claim 3 free games / Every PS4 owner",
+    "editor 7/10 (Captures the Tovino real-life drama clarification trend well using Buff Doge vs Cheems.): Buff Doge vs. Cheems, Tovino in movies / Saves the city and fights villains / Tovino in real life / Ge",
+    "editor 6/10 (Solid Roll Safe temple-tap logic applied to NYC/Brooklyn real estate news.): Roll Safe Think About It, Can't get priced out of Manhattan / If you call Brooklyn flex space your office",
+    "editor 5/10 (Decent lottery result joke, but the 'Always Has Been' template fit feels slightly awkward.): Always Has Been, Wait, my lottery ticket won zero rupees? / Always has been",
+    "editor 3/10 (Ignores the actual trend (Shami entering politics/meeting Modi) to make an unrelated cricket joke.): Tuxedo Winnie The Pooh, Bowling a fast delivery / Mohammed Shami pitching with an upright seam",
+    "editor 3/10 (Lacks a comedic punchline for Epic Handshake and relies on French-Canadian regional news.): Epic Handshake, Elementary school kids / The secret Noël donor / Unwrapping gifts on Christmas"
   ]
 }
