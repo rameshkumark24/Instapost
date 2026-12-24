@@ -1602,8 +1602,9 @@
    "ON REPEAT"
   ],
   "score": 9.0,
-  "status": "pending",
-  "drafted_at": "2026-12-20T10:08:01+00:00"
+  "status": "sent",
+  "drafted_at": "2026-12-20T10:08:01+00:00",
+  "sent_at": "2026-12-24T11:14:42+00:00"
  },
  {
   "concept": "last-bus",
