@@ -1,112 +1,87 @@
 {
-  "date": "2026-12-24",
-  "built_at": "2026-12-24T11:14:26+00:00",
-  "daily_at": "2026-12-24T11:14:26+00:00",
+  "date": "2026-12-25",
+  "built_at": "2026-12-25T11:25:00+00:00",
+  "daily_at": "2026-12-25T11:25:00+00:00",
   "ideas": [
     {
-      "trend": "india vs sri lanka (dec 24, 2026) international cricket council pre match breakdown and analysis",
+      "trend": "honda activa abs launch timeline",
       "where": "IN",
       "pool": "IN",
-      "context": "Elaborate Security Arrangements In Place For India-Sri Lanka T20 Match In Cuttack / 30 Ama Buses on 3 routes for Barabati Stadium / IND vs SL 2nd T20I: Can India Seal the Series in Their Historic 2000th International Match at Cuttack Amid Heavy Dew and Cool Skies?",
-      "template_id": "110163934",
-      "template": "I Bet He's Thinking About Other Women",
-      "maker": "https://imgflip.com/memegenerator/110163934",
+      "context": "SCOOP! Honda Activa models likely to get ABS in 2027 / Honda Activa 110 ABS Launch in Q1 2027, Activa 125 ABS in Q2 2027 / Honda Activa to get ABS by Q1 2027 in India",
+      "template_id": "188390779",
+      "template": "Woman Yelling At Cat",
+      "maker": "https://imgflip.com/memegenerator/188390779",
       "boxes": [
-        "I bet he's thinking about other women",
-        "Will heavy dew destroy the run chase in Cuttack?"
+        "You do not need ABS for a school run!",
+        "I need it for the pothole season"
       ],
-      "caption": "Priorities during night matches are serious.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Cricket fans obsessing over exact match details late into the night.",
+      "caption": "Safety first when hitting that Bengaluru crater.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Waiting years for basic features while dodging craters.",
       "score": 9.0,
-      "editor": "Perfect execution of the format and highly relatable for cricket fans watching the match.",
+      "editor": "Classic format used brilliantly for Indian scooter and pothole realities.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "road conditions mn",
+      "trend": "weather in chicago",
       "where": "US",
       "pool": "US",
-      "context": "Live updates on Minnesota weather: Snow emergencies, road conditions, blizzard warning / Minnesota's 1st major winter storm underway: Latest forecast, travel impacts and more / The latest: Minnesota is ‘white and windy’ as snowstorm continues",
-      "template_id": "354700819",
-      "template": "Two guys on a bus",
-      "maker": "https://imgflip.com/memegenerator/354700819",
+      "context": "Chicago weather forecast: Mild weather gives Chicago a holiday reprieve, temperatures drop ahead of Christmas amid travel rush / Tornadoes, damaging winds threaten Chicago area on one of busiest holiday travel days / Christmas Eve: Continued bluster with snow showers",
+      "template_id": "87743020",
+      "template": "Two Buttons",
+      "maker": "https://imgflip.com/memegenerator/87743020",
       "boxes": [
-        "Driving in Minnesota weather",
-        "Working from home in sweatpants"
+        "Stay home for Christmas",
+        "Drive through the blizzard",
+        "Holiday travelers"
       ],
-      "caption": "Staying inside is the real winter emergency plan.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "The brutal contrast between commuting in a blizzard and WFH safety.",
-      "score": 9.0,
-      "editor": "Spot-on contrast of miserable blizzard commuting versus WFH comfort.",
+      "caption": "The annual tradition of making terrible transport decisions\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "The classic holiday travel dilemma where both options are painful.",
+      "score": 8.0,
+      "editor": "Spot-on holiday travel dilemma for Chicago winter weather.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "tax",
+      "title": "sk83",
       "where": "IN"
     },
     {
-      "title": "kn 655 lottery result",
+      "title": "honda activa abs launch timeline",
       "where": "IN"
     },
     {
-      "title": "india vs sri lanka (dec 24, 2026) international cricket council pre match breakdown and analysis",
-      "where": "IN"
-    },
-    {
-      "title": "nothing phone 4c",
-      "where": "IN"
-    },
-    {
-      "title": "sensex moneycontrol",
-      "where": "IN"
-    },
-    {
-      "title": "yashasvi jaiswal",
-      "where": "IN"
-    },
-    {
-      "title": "florida",
+      "title": "buffalo weather",
       "where": "US"
     },
     {
-      "title": "to",
+      "title": "weather in chicago",
       "where": "US"
     },
     {
-      "title": "road conditions mn",
+      "title": "sydney kings",
       "where": "US"
     },
     {
-      "title": "pittsburgh weather",
+      "title": "bel powley",
       "where": "US"
     },
     {
-      "title": "peco",
+      "title": "nick frost",
       "where": "US"
     },
     {
-      "title": "jennifer aniston",
-      "where": "US"
-    },
-    {
-      "title": "twilight",
-      "where": "US"
-    },
-    {
-      "title": "power outage near me",
+      "title": "terremoto",
       "where": "US"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 9/10 (Hilarious format match capturing a tiny party balloon taking down an entire power grid.): A train hitting a school bus, One stray party balloon / The local power grid",
-    "editor 9/10 (Flawless Tuxedo Pooh usage turning rewatching Twilight into high cinema.): Tuxedo Winnie The Pooh, Watching Twilight again / Re-evaluating 2008 cinematic masterpiece",
-    "editor 8/10 (Uses the exit ramp format correctly to mock impulse buying transparent tech.): Left Exit 12 Off Ramp, Keep my working phone / Buy Nothing Phone 4c / Me on launch day",
-    "editor 7/10 (Relatable gully cricket comparison, though format traditionally compares past vs present.): Buff Doge vs. Cheems, Yashasvi Jaiswal / Scores a century every single match / Me playing gully cricke",
-    "editor 3/10 (Misuses Gru's Plan; step 3 needs a flaw or unexpected bad outcome for the double-take to work.): Gru's Plan, Buy a 40 rupee lottery ticket / Check the Karunya Plus result / Plan how to spen",
-    "editor 3/10 (Bases a US meme on UK mortgage news and rate-reset mechanics (£ currency).): Clown Applying Makeup, My fixed mortgage rate was low / The fixed term ends this month / The new rate d"
+    "editor 8/10 (Relatable lottery humor, hits the exact local format and mood.): Two Buttons, Check the lottery result / Keep living on hope / Me every single week",
+    "editor 8/10 (Accurate, funny lake-effect snow exaggeration that plays well.): Woman Yelling At Cat, It is just a little lake-effect snow! / The snow is now taller than my front doo",
+    "editor 4/10 (A bit wordy, and Nick Frost/Hagrid diet connection is a stretch.): Tuxedo Winnie The Pooh, Going on a diet / Consuming magical creature proportions of cabbage",
+    "editor 3/10 (NBL Christmas game in the US doesn't carry enough weight for general followers.): Sleeping Shaq, A family dinner conversation / The Christmas Day NBL score"
   ]
 }
