@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "trend": "Inference Economics: Clearly Explained",
-    "template_id": "322841258"
-  },
-  {
-    "date": "2026-11-26",
-    "trend": "Much shorter version of GRH Lean verification from Anthropic",
-    "template_id": "181913649"
-  },
-  {
-    "date": "2026-11-26",
-    "trend": "houston thanksgiving parade",
-    "template_id": "99683372"
-  },
-  {
     "date": "2026-11-27",
     "trend": "Claude sabotaging SOTA ML research tasks",
     "template_id": "188390779"
@@ -353,5 +338,15 @@
     "date": "2026-12-25",
     "trend": "weather in chicago",
     "template_id": "87743020"
+  },
+  {
+    "date": "2026-12-26",
+    "trend": "h-1b registrations plunge infosys tcs",
+    "template_id": "247113703"
+  },
+  {
+    "date": "2026-12-26",
+    "trend": "what time does walmart open today",
+    "template_id": "124822590"
   }
 ]

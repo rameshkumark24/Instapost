@@ -1628,8 +1628,9 @@
    "MIDDLE SEAT"
   ],
   "score": 8.0,
-  "status": "pending",
-  "drafted_at": "2026-12-20T10:08:01+00:00"
+  "status": "sent",
+  "drafted_at": "2026-12-20T10:08:01+00:00",
+  "sent_at": "2026-12-26T10:58:47+00:00"
  },
  {
   "concept": "cool-down",
@@ -1726,5 +1727,53 @@
   "score": 7.0,
   "status": "pending",
   "drafted_at": "2026-12-23T11:20:49+00:00"
+ },
+ {
+  "concept": "window-seat",
+  "term": "WINDOW SEAT",
+  "domain": "travel",
+  "text": "Everyone fights for your attention, but I just want the WINDOW SEAT.",
+  "terms": [
+   "WINDOW SEAT"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-26T10:58:45+00:00"
+ },
+ {
+  "concept": "impulse-buy",
+  "term": "IMPULSE BUY",
+  "domain": "shopping",
+  "text": "You picked me up on a whim and left me on the shelf. I was just an IMPULSE BUY.",
+  "terms": [
+   "IMPULSE BUY"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-26T10:58:45+00:00"
+ },
+ {
+  "concept": "spin-off",
+  "term": "SPIN-OFF",
+  "domain": "films",
+  "text": "I was just a side character in your life, but I'm ready for a SPIN-OFF.",
+  "terms": [
+   "SPIN-OFF"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-26T10:58:45+00:00"
+ },
+ {
+  "concept": "april-fools",
+  "term": "APRIL FOOLS",
+  "domain": "holidays",
+  "text": "You said you love me today, but I'm not falling for APRIL FOOLS.",
+  "terms": [
+   "APRIL FOOLS"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-26T10:58:45+00:00"
  }
 ]
