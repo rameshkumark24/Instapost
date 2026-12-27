@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "trend": "Claude sabotaging SOTA ML research tasks",
-    "template_id": "188390779"
-  },
-  {
-    "date": "2026-11-27",
-    "trend": "I Got Two AI Agents Talking. Then I Found Out They Weren't Hearing Each Other.",
-    "template_id": "180190441"
-  },
-  {
-    "date": "2026-11-27",
-    "trend": "Your Side Project Is Probably Staying in Development Too Long",
-    "template_id": "93895088"
-  },
-  {
     "date": "2026-11-28",
     "trend": "RAG Explained Simply: How AI Reads a 700-Page Book to Answer Your Question",
     "template_id": "100777631"
@@ -348,5 +333,15 @@
     "date": "2026-12-26",
     "trend": "what time does walmart open today",
     "template_id": "124822590"
+  },
+  {
+    "date": "2026-12-27",
+    "trend": "will sutherland",
+    "template_id": "181913649"
+  },
+  {
+    "date": "2026-12-27",
+    "trend": "frank ocean",
+    "template_id": "99683372"
   }
 ]

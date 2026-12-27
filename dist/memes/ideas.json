@@ -1,105 +1,116 @@
 {
-  "date": "2026-12-26",
-  "built_at": "2026-12-26T10:51:22+00:00",
-  "daily_at": "2026-12-26T10:51:22+00:00",
+  "date": "2026-12-27",
+  "built_at": "2026-12-27T11:00:59+00:00",
+  "daily_at": "2026-12-27T11:00:59+00:00",
   "ideas": [
     {
-      "trend": "h-1b registrations plunge infosys tcs",
+      "trend": "will sutherland",
       "where": "IN",
       "pool": "IN",
-      "context": "Infosys, TCS H-1B registrations nosedive over 90% after US imposes steep fee despite rise in FY26 approvals / Approved H-1B visa petitions and denial rates for new hirings by Amazon, Google, TCS, Infosys, Tesla and / Amazon leads H-1B approval for new employment with 6,000 petitions among 25 companies: Check full list",
-      "template_id": "247113703",
-      "template": "A train hitting a school bus",
-      "maker": "https://imgflip.com/memegenerator/247113703",
+      "context": "Live Cricket Score, Schedule, Latest News, Stats & Videos / Full Scorecard of Melbourne Renegades vs Hobart Hurricanes, Big Bash League 2026, 11th Match - Score Report / Cricket match player highlights | MLR vs HBH, 11th Match, Big Bash League 2026-27",
+      "template_id": "181913649",
+      "template": "Drake Hotline Bling",
+      "maker": "https://imgflip.com/memegenerator/181913649",
       "boxes": [
-        "New US visa fee hike",
-        "Indian IT onsite dreams"
+        "Sleeping through the night",
+        "Checking Big Bash live scores at 3 AM"
       ],
-      "caption": "Pack your bags back to the bench.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Indian techies watching IT majors drop H-1B filings after steep fee hikes.",
+      "caption": "Peak cricket insomnia\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "The absurdity of following domestic leagues halfway across the world at weird hours.",
       "score": 8.0,
-      "editor": "Hits the exact pain point of Indian IT onsite aspirants facing the US fee hike.",
+      "editor": "relatable cricket insomnia, used format right",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "what time does walmart open today",
+      "trend": "frank ocean",
       "where": "US",
       "pool": "US",
-      "context": "What's open and closed on Christmas Day 2026? Fast food, grocery stores, Walmart, Costco, Kroger, and more / Stores open on Christmas 2026: Where to find last-minute groceries and gifts / Columbus-area shopping hours for 2026: What’s open and closed on Christmas",
-      "template_id": "124822590",
-      "template": "Left Exit 12 Off Ramp",
-      "maker": "https://imgflip.com/memegenerator/124822590",
+      "context": "A Camo Prada America’s Cup With Frank Ocean’s Homer Branding Surfaces / Homer x Prada America's Cup Camo Sneaker: First Look, Details and Release Status / Is Frank Ocean Dropping a New Album on Christmas Day? Here’s What We Know",
+      "template_id": "99683372",
+      "template": "Sleeping Shaq",
+      "maker": "https://imgflip.com/memegenerator/99683372",
       "boxes": [
-        "Buying gifts early",
-        "Googling Walmart today",
-        "Half of America"
+        "A brand new Prada sneaker drop",
+        "A rumor that Frank Ocean is dropping an album"
       ],
-      "caption": "Every single year without fail.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Millions panicking on Christmas morning to check store hours for forgotten items.",
+      "caption": "Don't give us hope like this on Christmas.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Playing on the eternal cycle of Frank Ocean album rumors vs actual merch drops.",
       "score": 9.0,
-      "editor": "Perfect capture of the US holiday panic of forgetting things and Googling store hours.",
+      "editor": "spot on for Frank Ocean fandom pain",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "h-1b registrations plunge infosys tcs",
+      "title": "will sutherland",
       "where": "IN"
     },
     {
-      "title": "sta vs sco",
+      "title": "india vs sri lanka (dec 27, 2026) international cricket council pre match breakdown and analysis",
       "where": "IN"
     },
     {
-      "title": "alanna panday",
+      "title": "gold price forecast 2027",
       "where": "IN"
     },
     {
-      "title": "oppo a7 ultra battery specs",
+      "title": "weather varanasi",
       "where": "IN"
     },
     {
-      "title": "philadelphia phillies",
+      "title": "nikin jose",
+      "where": "IN"
+    },
+    {
+      "title": "megan fox",
       "where": "US"
     },
     {
-      "title": "what time does walmart open today",
+      "title": "frank ocean",
       "where": "US"
     },
     {
-      "title": "nfl games yesterday",
+      "title": "browns vs ravens",
       "where": "US"
     },
     {
-      "title": "kate beckinsale",
+      "title": "nvidia stocks",
       "where": "US"
     },
     {
-      "title": "artificial intelligence",
+      "title": "invincible",
       "where": "US"
     },
     {
-      "title": "x-men",
+      "title": "music city bowl",
       "where": "US"
     },
     {
-      "title": "sa vs eng",
+      "title": "elizabeth holmes attorneys drop case",
       "where": "US"
     },
     {
-      "title": "noah jupe",
+      "title": "space exploration technologies corp",
+      "where": "US"
+    },
+    {
+      "title": "prison break",
+      "where": "US"
+    },
+    {
+      "title": "khloe kardashian new kittens",
       "where": "US"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 8/10 (Great sports meme format used correctly for a specific NFL controversy.): Gru's Plan, Play your final home game / Need one catch for the record / Get zero targets all",
-    "editor 7/10 (Relatable family group chat dynamics around celebrity baby news.): Distracted Boyfriend, Alanna Panday baby updates / My mom / Our family group chat",
-    "editor 7/10 (Funny jab at Marvel casting and fan expectations for X-Men cameos.): Always Has Been, Wait, the classic X-Men aren't back? / Always has been",
-    "editor 6/10 (Decent phone battery exaggeration, though the specific model is a bit niche.): Tuxedo Winnie The Pooh, Buying a phone with 12000mAh battery / Carrying a power bank that happens to mak",
-    "editor 3/10 (BBL is Australian cricket, not a big trend in India, and the context doesn't quite fit a local vibe.): Sleeping Shaq, Important work emails on Boxing Day / BBL afternoon match at 1:45 PM",
-    "editor 2/10 (Cricket test matches are not a US trend; this fails the country relevance test entirely.): Roll Safe Think About It, Can't be late for work / If you watch Test cricket at 4 AM"
+    "editor 8/10 (classic late-night match routine, perfect fit): Distracted Boyfriend, Another record chase / Me / My sleep schedule",
+    "editor 7/10 (funny vocabulary inflation for gold trend): Tuxedo Winnie The Pooh, Buying gold now / Acquiring yellow metal before the projected 2027 rebound",
+    "editor 6/10 (decent joke about the massive cast crossover): They're The Same Picture, Invincible Season 5 cast / The Avengers",
+    "editor 6/10 (good local bowl game travel joke): Two guys on a bus, Penn State fans in Nashville / Kentucky fans in Nashville",
+    "editor 5/10 (niche domestic cricket, bit wordy): Sleeping Shaq, Official office emails / Nikin Jose hitting a century in the Vijay Hazare Trophy",
+    "editor 4/10 (odd comparison, billionaires and Khloe don't quite fit the format): Epic Handshake, Billionaires / Khloe Kardashian / Getting two new kittens for Christmas"
   ]
 }
