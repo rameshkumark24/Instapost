@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "trend": "RAG Explained Simply: How AI Reads a 700-Page Book to Answer Your Question",
-    "template_id": "100777631"
-  },
-  {
-    "date": "2026-11-28",
-    "trend": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-    "template_id": "247113703"
-  },
-  {
-    "date": "2026-11-28",
-    "trend": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "template_id": "178591752"
-  },
-  {
     "date": "2026-11-29",
     "trend": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
     "template_id": "87743020"
@@ -343,5 +328,15 @@
     "date": "2026-12-27",
     "trend": "frank ocean",
     "template_id": "99683372"
+  },
+  {
+    "date": "2026-12-28",
+    "trend": "lok sabha reply 8th pay",
+    "template_id": "178591752"
+  },
+  {
+    "date": "2026-12-28",
+    "trend": "49ers loss impacts detroit lions",
+    "template_id": "112126428"
   }
 ]
