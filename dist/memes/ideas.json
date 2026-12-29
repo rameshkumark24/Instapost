@@ -1,97 +1,75 @@
 {
-  "date": "2026-12-28",
-  "built_at": "2026-12-28T12:52:25+00:00",
-  "daily_at": "2026-12-28T12:52:25+00:00",
+  "date": "2026-12-29",
+  "built_at": "2026-12-29T12:02:31+00:00",
+  "daily_at": "2026-12-29T12:02:31+00:00",
   "ideas": [
     {
-      "trend": "lok sabha reply 8th pay",
-      "where": "IN",
-      "pool": "IN",
-      "context": "8th Pay Commission: Pension included in panel's mandate; Govt replies in Lok Sabha / 8th Pay Commission salary: How ₹35,000 basic pay could rise to ₹1.34 lakh under different fitment factor scenarios / 8th Pay Commission: Are pensioners excluded? Centre clarifies position in Lok Sabha",
-      "template_id": "178591752",
-      "template": "Tuxedo Winnie The Pooh",
-      "maker": "https://imgflip.com/memegenerator/178591752",
-      "boxes": [
-        "Waiting for a salary increment",
-        "Calculating 8th Pay Commission fitment factors"
-      ],
-      "caption": "Govt employees on Excel sheets all day.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Highlights how central govt employees calculate prospective salary hikes.",
-      "score": 9.0,
-      "editor": "Spot-on execution of Tuxedo Pooh for Indian news followers reacting to 8th Pay Commission jargon.",
-      "scored": true,
-      "drawn": true
-    },
-    {
-      "trend": "49ers loss impacts detroit lions",
+      "trend": "eversource power outage",
       "where": "US",
       "pool": "US",
-      "context": "What 49ers loss to Chiefs means for chances at getting NFC No. 1 seed / Where 49ers sit in NFC playoff picture after being overwhelmed by Chiefs in loss / What’s the NFC playoff picture look like behind the 49ers after Sunday?",
-      "template_id": "112126428",
-      "template": "Distracted Boyfriend",
-      "maker": "https://imgflip.com/memegenerator/112126428",
+      "context": "Nor'easter wreaks havoc on Hampton Beach, Seacoast with fallen trees, power outages / Emergency crews respond to thousands of outages, road closures across NH / Eversource crews brace for another storm after Christmas Eve outages",
+      "template_id": "226297822",
+      "template": "Panik Kalm Panik",
+      "maker": "https://imgflip.com/memegenerator/226297822",
       "boxes": [
-        "The NFC Number 1 Seed",
-        "Lions fans",
-        "Just making the playoffs"
+        "Power outage during the holidays",
+        "Backup generator will keep us warm",
+        "It's the generator for the neighbor's house"
       ],
-      "caption": "One 49ers loss and everyone starts calculating home field advantage.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Shows how quickly NFL fans shift ambition to the top seed after rival losses.",
-      "score": 8.0,
-      "editor": "Perfect match between the Distracted Boyfriend format and typical NFL fanbase behavior.",
+      "caption": "When the backup plan is just as broken.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Eversource outage jokes",
+      "score": 7.0,
+      "editor": "Panik-Kalm-Panik format used correctly; funny and relatable scenario during a winter storm outage.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "sonamarg",
+      "title": "tamil nadu vs vidarbha",
       "where": "IN"
     },
     {
-      "title": "lok sabha reply 8th pay",
-      "where": "IN"
-    },
-    {
-      "title": "hardik pandya doubtful ipl 2027",
-      "where": "IN"
-    },
-    {
-      "title": "ryan rickelton",
-      "where": "IN"
-    },
-    {
-      "title": "49ers loss impacts detroit lions",
+      "title": "nieve",
       "where": "US"
     },
     {
-      "title": "wake forest demon deacons football",
+      "title": "new southwest airlines routes list",
       "where": "US"
     },
     {
-      "title": "when does the new congress get sworn in",
+      "title": "trump approval rating",
       "where": "US"
     },
     {
-      "title": "waymo cars lined up florida",
+      "title": "watch what happens live",
       "where": "US"
     },
     {
-      "title": "military bowl",
+      "title": "ohio lottery",
       "where": "US"
     },
     {
-      "title": "globo",
+      "title": "michael hawkins west virginia football",
+      "where": "US"
+    },
+    {
+      "title": "eversource power outage",
+      "where": "US"
+    },
+    {
+      "title": "marilee fiebig",
       "where": "US"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 8/10 (Fits the format cleanly and captures the classic Indian cricket fan's overthinking mindset.): I Bet He's Thinking About Other Women, I bet he is thinking about other women / Who will be our key allrounder for 2027",
-    "editor 7/10 (Captures the bizarre 2 AM Waymo news story well with a funny, fitting reaction.): Monkey Puppet, Looking outside at 2am and seeing 30 Waymos lined up at your house",
-    "editor 6/10 (Relatable Kashmir snow situation, though the first panel setup is slightly weak for the Panik format.): Panik Kalm Panik, It finally snows in Kashmir / You take 500 aesthetic photos / Your car disappear",
-    "editor 5/10 (Uses the format correctly, but the premise is too mild to get a big laugh from casual followers.): Epic Handshake, Texas fans / Wake Forest fans / Hyped for Bevo at Rose Bowl",
-    "editor 3/10 (Niche cricket trend for a general feed and mostly retells the headline without a strong joke.): Always Has Been, Wait it's all about proper defensive shots? / Always has been",
-    "editor 3/10 (Misuses Gru's Plan for an external event cancellation rather than a self-defeating plan step.): Gru's Plan, Travel to the Military Bowl / Watch Army play Virginia Tech / The parade gets ca"
+    "Left Exit 12 Off Ramp: 'the sensible way, straight on' runs to 31 characters, limit 24",
+    "Epic Handshake: 'what they agree on (the grip)' runs to 39 characters, limit 30",
+    "Roll Safe Think About It takes 2 boxes, got 3",
+    "editor 3/10 (Confusing disconnect between the rain-delay punchline and the caption about stream freezing; Vijay Hazare Trophy domesti): Woman Yelling At Cat, Tamil Nadu will crush Vidarbha! / Did they forget the rain-delay?",
+    "editor 3/10 (Uses the format lazily without landing a sharp joke on the actual headline drama.): Always Has Been, Wait, the gossip is about T.J. Holmes? / Always has been",
+    "editor 2/10 (Makes no sense logically—you cannot check a ticket before buying it, misusing the decision-button format.): Two Buttons, Check ticket before buying / Buy ticket, hope for jackpot / Me after the Ohio Po",
+    "editor 1/10 (Factually contradictory and confusing: references July for a New Year's Eve (Nochevieja) winter storm trend in Spain.): Is This A Pigeon, Me planning New Year's Eve / Freezing night in Spain / Is this winter?"
   ]
 }

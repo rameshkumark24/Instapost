@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "trend": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-    "template_id": "87743020"
-  },
-  {
-    "date": "2026-11-29",
-    "trend": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
-    "template_id": "131940431"
-  },
-  {
-    "date": "2026-11-29",
-    "trend": "anna faris",
-    "template_id": "247375501"
-  },
-  {
     "date": "2026-11-30",
     "trend": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
     "template_id": "135256802"
@@ -338,5 +323,10 @@
     "date": "2026-12-28",
     "trend": "49ers loss impacts detroit lions",
     "template_id": "112126428"
+  },
+  {
+    "date": "2026-12-29",
+    "trend": "eversource power outage",
+    "template_id": "226297822"
   }
 ]
