@@ -1680,8 +1680,9 @@
    "NEXT EPISODE"
   ],
   "score": 8.0,
-  "status": "pending",
-  "drafted_at": "2026-12-21T11:42:47+00:00"
+  "status": "sent",
+  "drafted_at": "2026-12-21T11:42:47+00:00",
+  "sent_at": "2026-12-30T11:46:41+00:00"
  },
  {
   "concept": "auto-meter",
@@ -1778,5 +1779,41 @@
   "score": 8.0,
   "status": "pending",
   "drafted_at": "2026-12-26T10:58:45+00:00"
+ },
+ {
+  "concept": "leap-year",
+  "term": "LEAP YEAR",
+  "domain": "holidays",
+  "text": "You only text me back once every four years. Is this a LEAP YEAR?",
+  "terms": [
+   "LEAP YEAR"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2026-12-30T11:46:39+00:00"
+ },
+ {
+  "concept": "bgm",
+  "term": "BGM",
+  "domain": "films",
+  "text": "You didn't just walk into my life, you made an entry with your own BGM.",
+  "terms": [
+   "BGM"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-30T11:46:39+00:00"
+ },
+ {
+  "concept": "groundhog-day",
+  "term": "GROUNDHOG DAY",
+  "domain": "holidays",
+  "text": "Same late text, same mixed signals. Loving you is starting to feel like GROUNDHOG DAY.",
+  "terms": [
+   "GROUNDHOG DAY"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2026-12-30T11:46:39+00:00"
  }
 ]

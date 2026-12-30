@@ -1,75 +1,67 @@
 {
-  "date": "2026-12-29",
-  "built_at": "2026-12-29T12:02:31+00:00",
-  "daily_at": "2026-12-29T12:02:31+00:00",
+  "date": "2026-12-30",
+  "built_at": "2026-12-30T11:38:04+00:00",
+  "daily_at": "2026-12-30T11:38:04+00:00",
   "ideas": [
     {
-      "trend": "eversource power outage",
+      "trend": "mortgage rates today",
       "where": "US",
       "pool": "US",
-      "context": "Nor'easter wreaks havoc on Hampton Beach, Seacoast with fallen trees, power outages / Emergency crews respond to thousands of outages, road closures across NH / Eversource crews brace for another storm after Christmas Eve outages",
-      "template_id": "226297822",
-      "template": "Panik Kalm Panik",
-      "maker": "https://imgflip.com/memegenerator/226297822",
+      "context": "Mortgage Rates Move Modestly Higher / Homebuyers are cringing at a 7% interest rate, and their parents can’t relate. Why it’s so hard to afford a home now / Mortgage Rates Today: December 30, 2026 – Rates Move Up",
+      "template_id": "188390779",
+      "template": "Woman Yelling At Cat",
+      "maker": "https://imgflip.com/memegenerator/188390779",
       "boxes": [
-        "Power outage during the holidays",
-        "Backup generator will keep us warm",
-        "It's the generator for the neighbor's house"
+        "You keep complaining about 7% rates!",
+        "Your four-bedroom house was $40,000"
       ],
-      "caption": "When the backup plan is just as broken.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Eversource outage jokes",
-      "score": 7.0,
-      "editor": "Panik-Kalm-Panik format used correctly; funny and relatable scenario during a winter storm outage.",
+      "caption": "Bought with a summer job and a firm handshake.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Boomer parents bringing up their 1980s interest rates while ignoring that their home cost pocket change.",
+      "score": 9.0,
+      "editor": "spot-on generational clash, instantly recognizable and funny",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "tamil nadu vs vidarbha",
+      "title": "kaaka",
       "where": "IN"
     },
     {
-      "title": "nieve",
+      "title": "power outages sacramento",
       "where": "US"
     },
     {
-      "title": "new southwest airlines routes list",
+      "title": "nathan fillion",
       "where": "US"
     },
     {
-      "title": "trump approval rating",
+      "title": "kick",
       "where": "US"
     },
     {
-      "title": "watch what happens live",
+      "title": "mongolian buddhist leader",
       "where": "US"
     },
     {
-      "title": "ohio lottery",
+      "title": "anthony hill jr",
       "where": "US"
     },
     {
-      "title": "michael hawkins west virginia football",
+      "title": "dina ruiz",
       "where": "US"
     },
     {
-      "title": "eversource power outage",
-      "where": "US"
-    },
-    {
-      "title": "marilee fiebig",
+      "title": "mortgage rates today",
       "where": "US"
     }
   ],
   "problems": [],
   "rejects": [
-    "Left Exit 12 Off Ramp: 'the sensible way, straight on' runs to 31 characters, limit 24",
-    "Epic Handshake: 'what they agree on (the grip)' runs to 39 characters, limit 30",
-    "Roll Safe Think About It takes 2 boxes, got 3",
-    "editor 3/10 (Confusing disconnect between the rain-delay punchline and the caption about stream freezing; Vijay Hazare Trophy domesti): Woman Yelling At Cat, Tamil Nadu will crush Vidarbha! / Did they forget the rain-delay?",
-    "editor 3/10 (Uses the format lazily without landing a sharp joke on the actual headline drama.): Always Has Been, Wait, the gossip is about T.J. Holmes? / Always has been",
-    "editor 2/10 (Makes no sense logically—you cannot check a ticket before buying it, misusing the decision-button format.): Two Buttons, Check ticket before buying / Buy ticket, hope for jackpot / Me after the Ohio Po",
-    "editor 1/10 (Factually contradictory and confusing: references July for a New Year's Eve (Nochevieja) winter storm trend in Spain.): Is This A Pigeon, Me planning New Year's Eve / Freezing night in Spain / Is this winter?"
+    "editor 6/10 (decent dilemma for Tollywood fans, though a bit niche to Telugu cinema): Two Buttons, Make a mass masala film / Cast Chiranjeevi as a dad / Bobby Kolli",
+    "editor 3/10 (gets the premise wrong since Jay Ellis is the new lead): They're The Same Picture, Nathan Fillion in The Rookie / Nathan Fillion in the next spin-off",
+    "editor 3/10 (flat premise and slightly awkward tone given the context of a death): Sleeping Shaq, Clint Eastwood headlines / His ex-wife calling it magical",
+    "editor 2/10 (niche Korean variety show headline with a weak punchline): Epic Handshake, Idols at red carpets / Football players in gowns / Absolute confusion"
   ]
 }
