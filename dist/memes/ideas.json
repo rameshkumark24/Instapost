@@ -1,67 +1,102 @@
 {
-  "date": "2026-12-30",
-  "built_at": "2026-12-30T11:38:04+00:00",
-  "daily_at": "2026-12-30T11:38:04+00:00",
+  "date": "2026-12-31",
+  "built_at": "2026-12-31T11:58:16+00:00",
+  "daily_at": "2026-12-31T11:58:16+00:00",
   "ideas": [
     {
-      "trend": "mortgage rates today",
+      "trend": "haris rauf",
+      "where": "IN",
+      "pool": "IN",
+      "context": "కొంప‌ముంచిన BBL.. హారిస్ రవూఫ్ పై పాకిస్తాన్ జీవిత కాల నిషేధం!",
+      "template_id": "99683372",
+      "template": "Sleeping Shaq",
+      "maker": "https://imgflip.com/memegenerator/99683372",
+      "boxes": [
+        "Regular cricket news",
+        "Fresh Pakistan cricket board drama"
+      ],
+      "caption": "Nothing unites cricket Twitter like board drama.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Fans immediately waking up whenever PCB contract disputes or league bans make news.",
+      "score": 8.0,
+      "editor": "PCB drama is legendary entertainment for Indian cricket social media; format fits cleanly.",
+      "scored": true,
+      "drawn": true
+    },
+    {
+      "trend": "beyonce",
       "where": "US",
       "pool": "US",
-      "context": "Mortgage Rates Move Modestly Higher / Homebuyers are cringing at a 7% interest rate, and their parents can’t relate. Why it’s so hard to afford a home now / Mortgage Rates Today: December 30, 2026 – Rates Move Up",
-      "template_id": "188390779",
-      "template": "Woman Yelling At Cat",
-      "maker": "https://imgflip.com/memegenerator/188390779",
+      "context": "Beyoncé 'Act III' album speculation is growing for 2027: Here's why / From Cowboy Carter to Paisley Park? Whispers Claim Beyoncé Re-Recorded Prince's 'Adore' for Act III / Beyoncé Has An Early Christmas Present For Fans With Latest Act III Clue",
+      "template_id": "195515965",
+      "template": "Clown Applying Makeup",
+      "maker": "https://imgflip.com/memegenerator/195515965",
       "boxes": [
-        "You keep complaining about 7% rates!",
-        "Your four-bedroom house was $40,000"
+        "Beyonce posts a photo",
+        "The background color is a clue",
+        "Act III drops tonight",
+        "Staying up until 3 AM for nothing"
       ],
-      "caption": "Bought with a summer job and a firm handshake.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Boomer parents bringing up their 1980s interest rates while ignoring that their home cost pocket change.",
+      "caption": "The BeyHive detective unit never rests.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Fans overanalyzing every single social post for unannounced album release clues.",
       "score": 9.0,
-      "editor": "spot-on generational clash, instantly recognizable and funny",
+      "editor": "Spot-on clown makeup format capturing delusional stan culture; instantly shareable.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "kaaka",
+      "title": "adelaide strikers vs melbourne stars standings",
       "where": "IN"
     },
     {
-      "title": "power outages sacramento",
+      "title": "government of jammu and kashmir",
+      "where": "IN"
+    },
+    {
+      "title": "haris rauf",
+      "where": "IN"
+    },
+    {
+      "title": "mcc",
+      "where": "IN"
+    },
+    {
+      "title": "blueface",
       "where": "US"
     },
     {
-      "title": "nathan fillion",
+      "title": "seth rogen wife",
       "where": "US"
     },
     {
-      "title": "kick",
+      "title": "steelers release michael badgley",
       "where": "US"
     },
     {
-      "title": "mongolian buddhist leader",
+      "title": "tahiti",
       "where": "US"
     },
     {
-      "title": "anthony hill jr",
+      "title": "kristen bell",
       "where": "US"
     },
     {
-      "title": "dina ruiz",
+      "title": "beyonce",
       "where": "US"
     },
     {
-      "title": "mortgage rates today",
+      "title": "saudi pro league",
       "where": "US"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 6/10 (decent dilemma for Tollywood fans, though a bit niche to Telugu cinema): Two Buttons, Make a mass masala film / Cast Chiranjeevi as a dad / Bobby Kolli",
-    "editor 3/10 (gets the premise wrong since Jay Ellis is the new lead): They're The Same Picture, Nathan Fillion in The Rookie / Nathan Fillion in the next spin-off",
-    "editor 3/10 (flat premise and slightly awkward tone given the context of a death): Sleeping Shaq, Clint Eastwood headlines / His ex-wife calling it magical",
-    "editor 2/10 (niche Korean variety show headline with a weak punchline): Epic Handshake, Idols at red carpets / Football players in gowns / Absolute confusion"
+    "editor 7/10 (Accurate, funny take on classic Indian bureaucratic euphemisms that fits the format well.): Tuxedo Winnie The Pooh, Getting fired from your job / Compulsory retirement in the public interest",
+    "editor 7/10 (Fun pop culture timeline drama captured well with an impactful format.): A train hitting a school bus, Seth Rogen's mom on Twitter / Joyce Carol Oates",
+    "editor 7/10 (Good spin on Dax and Kristen's oversharing; universally relatable sleep-divorce joke.): Drake Hotline Bling, Sharing a blanket all night / Sleeping in two separate beds",
+    "editor 5/10 (Relatable to medical students, but too niche for a general audience and stretches the Two Buttons dilemma.): Two Buttons, Lower the percentile / Extend the deadline / MCC during counselling",
+    "editor 5/10 (Proper use of Gru's plan, but practice squad kicker movement is too niche for casual followers.): Gru's Plan, Sign with an NFL team / Fly out and get your jersey / Released forty-eight hours",
+    "editor 3/10 (BBL matches happen during daytime IST, and casual Indian fans do not skip NYE parties for Australian domestic cricket.): Left Exit 12 Off Ramp, Going to a NYE party / Watching the BBL match / Cricket fans"
   ]
 }
