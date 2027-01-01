@@ -1,102 +1,108 @@
 {
-  "date": "2026-12-31",
-  "built_at": "2026-12-31T11:58:16+00:00",
-  "daily_at": "2026-12-31T11:58:16+00:00",
+  "date": "2027-01-01",
+  "built_at": "2027-01-01T12:16:18+00:00",
+  "daily_at": "2027-01-01T12:16:18+00:00",
   "ideas": [
     {
-      "trend": "haris rauf",
+      "trend": "new ott releases",
       "where": "IN",
       "pool": "IN",
-      "context": "కొంప‌ముంచిన BBL.. హారిస్ రవూఫ్ పై పాకిస్తాన్ జీవిత కాల నిషేధం!",
-      "template_id": "99683372",
-      "template": "Sleeping Shaq",
-      "maker": "https://imgflip.com/memegenerator/99683372",
+      "context": "New OTT releases to watch this weekend: 10 new movies & shows on Netflix, Amazon Prime Video & more / OTT Releases This Week: Hello Kadhal, Phule, Frankenstein / New OTT Releases This Week (December 28, 2026 to January 3, 2027): Alias Rukmini, Hello Kadhal, Mayan, Appa and More",
+      "template_id": "124822590",
+      "template": "Left Exit 12 Off Ramp",
+      "maker": "https://imgflip.com/memegenerator/124822590",
       "boxes": [
-        "Regular cricket news",
-        "Fresh Pakistan cricket board drama"
+        "Go to sleep early",
+        "Start a new 10-episode series",
+        "Me"
       ],
-      "caption": "Nothing unites cricket Twitter like board drama.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Fans immediately waking up whenever PCB contract disputes or league bans make news.",
-      "score": 8.0,
-      "editor": "PCB drama is legendary entertainment for Indian cricket social media; format fits cleanly.",
+      "caption": "The weekend watchlist got out of hand again.\n\n#indianmemes #desimemes #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "New OTT releases dropping right when everyone plans to sleep.",
+      "score": 9.0,
+      "editor": "instantly relatable weekend binge-watching universal truth using the exit ramp format perfectly.",
       "scored": true,
       "drawn": true
     },
     {
-      "trend": "beyonce",
+      "trend": "is the stock market open today",
       "where": "US",
       "pool": "US",
-      "context": "Beyoncé 'Act III' album speculation is growing for 2027: Here's why / From Cowboy Carter to Paisley Park? Whispers Claim Beyoncé Re-Recorded Prince's 'Adore' for Act III / Beyoncé Has An Early Christmas Present For Fans With Latest Act III Clue",
-      "template_id": "195515965",
-      "template": "Clown Applying Makeup",
-      "maker": "https://imgflip.com/memegenerator/195515965",
+      "context": "Is the stock market open on New Year's Eve and New Year's Day? Trading hours heading into 2027. / Is the Stock Market Open Today? Here Are the Trading Hours for New Year’s Eve and New Year’s Day. / Is the stock market open New Year's Day 2027? See NYSE trading hours",
+      "template_id": "178591752",
+      "template": "Tuxedo Winnie The Pooh",
+      "maker": "https://imgflip.com/memegenerator/178591752",
       "boxes": [
-        "Beyonce posts a photo",
-        "The background color is a clue",
-        "Act III drops tonight",
-        "Staying up until 3 AM for nothing"
+        "Checking if the stock market is open",
+        "Consulting global financial astrology charts"
       ],
-      "caption": "The BeyHive detective unit never rests.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
-      "why": "Fans overanalyzing every single social post for unannounced album release clues.",
+      "caption": "Nobody knows what day of the week it is between Christmas and New Year.\n\n#americanmemes #usa #memes #funnymemes #relatable #memesdaily #trending",
+      "why": "Massive search volume on whether the stock market is open during the holidays.",
       "score": 9.0,
-      "editor": "Spot-on clown makeup format capturing delusional stan culture; instantly shareable.",
+      "editor": "hilarious and accurate capture of the confused holiday limbo week between Christmas and New Year.",
       "scored": true,
       "drawn": true
     }
   ],
   "trends": [
     {
-      "title": "adelaide strikers vs melbourne stars standings",
+      "title": "bevon jacobs",
       "where": "IN"
     },
     {
-      "title": "government of jammu and kashmir",
+      "title": "new ott releases",
       "where": "IN"
     },
     {
-      "title": "haris rauf",
+      "title": "rr",
       "where": "IN"
     },
     {
-      "title": "mcc",
+      "title": "iulia vantur",
       "where": "IN"
     },
     {
-      "title": "blueface",
+      "title": "millwall vs wolves",
       "where": "US"
     },
     {
-      "title": "seth rogen wife",
+      "title": "prince harry",
       "where": "US"
     },
     {
-      "title": "steelers release michael badgley",
+      "title": "1980s shopping mall closing january",
       "where": "US"
     },
     {
-      "title": "tahiti",
+      "title": "is the stock market open today",
       "where": "US"
     },
     {
-      "title": "kristen bell",
+      "title": "hubert hurkacz",
       "where": "US"
     },
     {
-      "title": "beyonce",
+      "title": "ms rachel",
       "where": "US"
     },
     {
-      "title": "saudi pro league",
+      "title": "playstation plus january 2027 games",
+      "where": "US"
+    },
+    {
+      "title": "local news",
+      "where": "US"
+    },
+    {
+      "title": "home prices",
       "where": "US"
     }
   ],
   "problems": [],
   "rejects": [
-    "editor 7/10 (Accurate, funny take on classic Indian bureaucratic euphemisms that fits the format well.): Tuxedo Winnie The Pooh, Getting fired from your job / Compulsory retirement in the public interest",
-    "editor 7/10 (Fun pop culture timeline drama captured well with an impactful format.): A train hitting a school bus, Seth Rogen's mom on Twitter / Joyce Carol Oates",
-    "editor 7/10 (Good spin on Dax and Kristen's oversharing; universally relatable sleep-divorce joke.): Drake Hotline Bling, Sharing a blanket all night / Sleeping in two separate beds",
-    "editor 5/10 (Relatable to medical students, but too niche for a general audience and stretches the Two Buttons dilemma.): Two Buttons, Lower the percentile / Extend the deadline / MCC during counselling",
-    "editor 5/10 (Proper use of Gru's plan, but practice squad kicker movement is too niche for casual followers.): Gru's Plan, Sign with an NFL team / Fly out and get your jersey / Released forty-eight hours",
-    "editor 3/10 (BBL matches happen during daytime IST, and casual Indian fans do not skip NYE parties for Australian domestic cricket.): Left Exit 12 Off Ramp, Going to a NYE party / Watching the BBL match / Cricket fans"
+    "editor 8/10 (great nostalgia hit for anyone who misses classic 80s malls and food court fountains.): Two guys on a bus, Going to a modern glass mall / Walking through a 1980s food court",
+    "editor 8/10 (classic gamer dilemma that hits home on the first of every month.): Two Buttons, Finish backlog games / Download PS Plus freebies / Me on the first of the month",
+    "editor 7/10 (fun pop culture crossover for Salman Khan fans and gossip pages analyzing New Year photos.): Epic Handshake, Salman Khan fans / Internet gossip pages / Analyzing one New Year photo",
+    "editor 6/10 (solid cricket joke about T20 hitting style, though slightly niche within PSL chatter.): Drake Hotline Bling, Hitting proper cricket shots / Just smashing every ball for six",
+    "editor 4/10 (slightly dry real estate headline dressed up as an astronaut meme; a bit wordy.): Always Has Been, Wait, are housing prices actually going down? / Always has been"
   ]
 }

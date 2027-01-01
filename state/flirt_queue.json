@@ -1706,8 +1706,9 @@
    "WAKE-UP CALL"
   ],
   "score": 9.0,
-  "status": "pending",
-  "drafted_at": "2026-12-23T11:20:49+00:00"
+  "status": "sent",
+  "drafted_at": "2026-12-23T11:20:49+00:00",
+  "sent_at": "2027-01-01T12:17:46+00:00"
  },
  {
   "concept": "leg-day",

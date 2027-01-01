@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "trend": "Ty 1.0: Fast Python type checker and language server",
-    "template_id": "110163934"
-  },
-  {
-    "date": "2026-12-02",
-    "trend": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
-    "template_id": "178591752"
-  },
-  {
-    "date": "2026-12-02",
-    "trend": "2011 nba finals",
-    "template_id": "322841258"
-  },
-  {
-    "date": "2026-12-02",
-    "trend": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
-    "template_id": "131940431"
-  },
-  {
-    "date": "2026-12-02",
-    "trend": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-    "template_id": "181913649"
-  },
-  {
-    "date": "2026-12-02",
-    "trend": "Amazon releases its first open-weight model, Ergo",
-    "template_id": "124822590"
-  },
-  {
     "date": "2026-12-03",
     "trend": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
     "template_id": "195515965"
@@ -328,5 +298,15 @@
     "date": "2026-12-31",
     "trend": "beyonce",
     "template_id": "195515965"
+  },
+  {
+    "date": "2027-01-01",
+    "trend": "new ott releases",
+    "template_id": "124822590"
+  },
+  {
+    "date": "2027-01-01",
+    "trend": "is the stock market open today",
+    "template_id": "178591752"
   }
 ]
