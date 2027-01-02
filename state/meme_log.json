@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "trend": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-    "template_id": "195515965"
-  },
-  {
-    "date": "2026-12-03",
-    "trend": "AWS is making Anthropic Claude available on-premises for the first time",
-    "template_id": "252600902"
-  },
-  {
-    "date": "2026-12-03",
-    "trend": "salesforce share price",
-    "template_id": "99683372"
-  },
-  {
     "date": "2026-12-04",
     "trend": "Deploying Apache Kafka with Strimzi on Kubernetes as a Self-Hosted Azure Event Hubs Alternative",
     "template_id": "247113703"
@@ -308,5 +293,15 @@
     "date": "2027-01-01",
     "trend": "is the stock market open today",
     "template_id": "178591752"
+  },
+  {
+    "date": "2027-01-02",
+    "trend": "will malajczuk",
+    "template_id": "100777631"
+  },
+  {
+    "date": "2027-01-02",
+    "trend": "ai chat",
+    "template_id": "252600902"
   }
 ]

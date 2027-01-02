@@ -1719,8 +1719,9 @@
    "LEG DAY"
   ],
   "score": 8.0,
-  "status": "pending",
-  "drafted_at": "2026-12-23T11:20:49+00:00"
+  "status": "sent",
+  "drafted_at": "2026-12-23T11:20:49+00:00",
+  "sent_at": "2027-01-02T11:18:09+00:00"
  },
  {
   "concept": "result-day",
@@ -1817,5 +1818,74 @@
   "score": 8.0,
   "status": "pending",
   "drafted_at": "2026-12-30T11:46:39+00:00"
+ },
+ {
+  "concept": "cheat-day",
+  "term": "CHEAT DAY",
+  "domain": "food",
+  "text": "I promised myself I wouldn't indulge in you again, but you are my favorite CHEAT DAY.",
+  "terms": [
+   "CHEAT DAY"
+  ],
+  "score": 9.0,
+  "status": "pending",
+  "drafted_at": "2027-01-02T11:18:07+00:00"
+ },
+ {
+  "concept": "carpool",
+  "term": "CARPOOL",
+  "domain": "travel",
+  "text": "We're headed the exact same way, but you keep driving alone. Let's CARPOOL.",
+  "terms": [
+   "CARPOOL"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2027-01-02T11:18:07+00:00"
+ },
+ {
+  "concept": "checkmate",
+  "term": "CHECKMATE",
+  "domain": "games",
+  "text": "Every move you make just traps me deeper. This is CHECKMATE.",
+  "terms": [
+   "CHECKMATE"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2027-01-02T11:18:07+00:00"
+ },
+ {
+  "concept": "conditions-apply",
+  "term": "CONDITIONS APPLY",
+  "domain": "shopping",
+  "text": "You said you'd be mine forever. Seems CONDITIONS APPLY.",
+  "terms": [
+   "CONDITIONS APPLY"
+  ],
+  "score": 8.0,
+  "status": "pending",
+  "drafted_at": "2027-01-02T11:18:07+00:00"
+ },
+ {
+  "concept": "two-minute-warning",
+  "term": "TWO-MINUTE WARNING",
+  "domain": "american football",
+  "text": "We are out of time to fix this mess. That is your TWO-MINUTE WARNING.",
+  "terms": [
+   "TWO-MINUTE WARNING"
+  ],
+  "score": 7.0,
+  "status": "pending",
+  "drafted_at": "2027-01-02T11:18:07+00:00"
+ },
+ {
+  "concept": "antakshari",
+  "term": "ANTAKSHARI",
+  "domain": "games",
+  "text": "",
+  "terms": [],
+  "status": "skipped",
+  "drafted_at": "2027-01-02T11:18:07+00:00"
  }
 ]
